@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-30",
+  "product": "GPT × Codex Atlas Academy",
+  "mode": "TAS v1.0",
+  "verdict": "NO MATERIAL DELIVERY CHANGE / REVIEW PACKAGE DELIVERED",
+  "primary_gap": "P0-B: real HTTP-origin browser First Win and reload, Codex E2E",
+  "source": {
+    "path": "/mnt/data/Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip",
+    "sha256": "82fde8295f2c4116cbdc065a67592dc938fcb858fcda791a65b47809d5467712",
+    "zip_entries": 502,
+    "crc": "PASS",
+    "index_sha256": "f5325bbbe64838378de7f2cc8fbe32ad2b39abeaf92f75142d21281c07772b94",
+    "edition": "109 (confirmed in index)",
+    "progress_schema": "v24 (confirmed in index)"
+  },
+  "delivery": {
+    "path": "/mnt/data/Atlas_Academy_SHOWCASE_20261030.zip",
+    "sha256": "63540ef6c362585e8dfdb72df6e81362d2c3d2c589f94a1f5b665d9e3d732c01",
+    "zip_entries": 3,
+    "crc": "PASS",
+    "index_matches_source": true,
+    "core_visualization": "/mnt/data/Atlas_Academy_SHOWCASE_20261030/atlas-core-visualization.html",
+    "core_sha256": "f86228930b4b1ff1941bb04ce90c8bf001453c669d4cdf8a8e4356752895c4cb",
+    "core_is_concept_only": true,
+    "google_drive_folder": "https://drive.google.com/drive/folders/1Rz9bjM6kBCpa0xjf1QuvJBz8FzXvFg9D",
+    "google_drive_folder_visibility": "OWNER ONLY, verified via Google Drive metadata after move",
+    "google_drive_uploaded_files": 4,
+    "source_of_truth": "original runtime ZIP; review package is NOT a second SSOT"
+  },
+  "tests": [
+    {
+      "command": "node tests/test_tas_showcase_to_artifact.cjs index.html",
+      "status": "PASS",
+      "assertions": 26,
+      "scope": "real generator functions, VM; NOT browser"
+    },
+    {
+      "command": "node tests/test_tas_p0a_style_preserves_text_undo.cjs index.html",
+      "status": "PASS",
+      "assertions": 16,
+      "scope": "simulated DOM/storage; NOT browser"
+    },
+    {
+      "command": "node tests/test_tas_p0a_track_unsaved_retry_guard_20261030.cjs index.html",
+      "status": "PASS",
+      "assertions": 46,
+      "scope": "real route handlers, simulated storage; NOT browser"
+    }
+  ],
+  "negative_tests": "style stale-proof mutation covered by first test, no new mutation this run",
+  "browser_e2e": "BLOCKED/HOLD historical Chromium admin policy, not retried",
+  "codex_e2e": "NOT TESTED",
+  "owner_verified": false,
+  "verified_green": false,
+  "limitations": [
+    "Google Drive HTML preview does not establish executable browser acceptance",
+    "No actual UI screenshots produced",
+    "Original separate curriculum.json and PDF generators SOURCE_UNAVAILABLE",
+    "Review ZIP is 3 files, not full source runtime; 19 PDF links absent from compact runtime"
+  ],
+  "security_note": "Initial inherited anyone-writer Drive permissions were detected. Folder moved to private ChatGPT parent; initial child uploads deleted and reuploaded. Folder and all four new files verified owner-only."
+}

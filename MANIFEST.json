@@ -1,0 +1,53 @@
+{
+  "schema": "atlas-recovery-v1",
+  "date": "2026-11-16",
+  "repo": "Vutovk31/Atlas-Academy-",
+  "branch": "recovery/atlas-academy-20261116",
+  "source_folder": "https://drive.google.com/drive/folders/1Rz9bjM6kBCpa0xjf1QuvJBz8FzXvFg9D",
+  "owner_verified": false,
+  "webgl_verified": false,
+  "missing": [
+    "MAESTRO_V126_original_bytes",
+    "full_runtime_502_member_zip",
+    "curriculum_json",
+    "pdf_generators"
+  ],
+  "files": [
+    {
+      "path": "preview/index.html",
+      "bytes": 1686607,
+      "sha256": "f5325bbbe64838378de7f2cc8fbe32ad2b39abeaf92f75142d21281c07772b94",
+      "google_id": "1VU80ahJpSZwOhHtnUVBl51p3O3TOVXfT"
+    },
+    {
+      "path": "archive/2026-10-30/Atlas_Academy_SHOWCASE_20261030.zip",
+      "bytes": 371190,
+      "sha256": "63540ef6c362585e8dfdb72df6e81362d2c3d2c589f94a1f5b665d9e3d732c01",
+      "google_id": "1dXPoGi4G5Fsy03ZKm6Hk49f6b77isTlL"
+    },
+    {
+      "path": "archive/2026-10-30/atlas-core-visualization.html",
+      "bytes": 3940,
+      "sha256": "f86228930b4b1ff1941bb04ce90c8bf001453c669d4cdf8a8e4356752895c4cb",
+      "google_id": "1cmN9nmNDTSZyEwW3JiuawdrMQDBD6RXj"
+    },
+    {
+      "path": "archive/2026-10-30/README.txt",
+      "bytes": 625,
+      "sha256": "43d89cd81dcf2344a71d8ee30ccec84eb8acfee958266813c68114788ba3ab46",
+      "google_id": "1d4JZK31JeLkkeY1aYESw23aVM9TGfT8m"
+    },
+    {
+      "path": "evidence/2026-10-30/STATE_HANDOFF_TAS_REVIEW_PACKAGE_DRIVE_DELIVERY_20261030.md",
+      "bytes": 2359,
+      "sha256": "15308e7376f6aeee01dc9fe1a0bcf4c257c72d8628067fb32f51e257c745e8be",
+      "google_id": "1rM7xGa2L2O_ls8z33e_OQPucH4DYioXp"
+    },
+    {
+      "path": "evidence/2026-10-30/TAS_QA_REVIEW_PACKAGE_DRIVE_DELIVERY_20261030.json",
+      "bytes": 2881,
+      "sha256": "9262319db7e01cc154fb67f827820cf9e312445d56811730e18c94701233fbee",
+      "google_id": "14fOS8BlR3I_KeUrw5Rj1hk1gcstYEVIn"
+    }
+  ]
+}

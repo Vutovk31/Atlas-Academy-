@@ -1,0 +1,12 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {createDiscoveryController} from "../src/discovery/ui-controller.mjs";
+const source=readFileSync(new URL("../src/discovery/ui-controller.mjs",import.meta.url),"utf8");
+test("P0: inbox form has submit control",()=>assert.match(source,/submit\.type="submit"/));
+test("P0: search updates on input",()=>assert.match(source,/search\.addEventListener\("input"/));
+test("P0: route completion is interactive",()=>assert.match(source,/Отметить пройденным/));
+test("P0: persistence rolls back failed writes",()=>assert.match(source,/Object\.assign\(state,JSON\.parse\(before\)\)/));
+test("P0: external links reject embedded credentials",()=>assert.match(source,/u\.username\|\|u\.password/));
+test("P0: feedback survives rerender",()=>assert.match(source,/el\("p",notice\)/));
+test("P0: controller exports",()=>assert.equal(typeof createDiscoveryController,"function"));

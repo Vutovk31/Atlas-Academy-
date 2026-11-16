@@ -1,0 +1,24 @@
+name: Atlas Discovery Domain Tests
+on:
+  push:
+    branches: [feat/functional-discovery-20261116]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  node-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check syntax
+        run: |
+          node --check src/discovery/domain.mjs
+          node --check src/discovery/extension.mjs
+          node --check src/discovery/orchestration.mjs
+          node --check src/discovery/ui-controller.mjs
+      - name: Run discovery tests
+        run: node --test tests/discovery-*.test.mjs

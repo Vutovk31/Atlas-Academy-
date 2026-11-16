@@ -3,13 +3,16 @@
 ## Status
 - Repository: `Vutovk31/Atlas-Academy-` (private).
 - Working branch: `recovery/atlas-academy-20261116`; production/main untouched beyond bootstrap README.
-- Recovered: original Google Drive **2026-10-30 review package** (6 files, including ZIP and HTML).
+- Recovered: original Google Drive **2026-10-30 review package** (6 files, including ZIP and HTML) plus one distinct **2026-11-01 uploaded interactive preview** (7 source files total).
 - Source does **not** represent the latest MAESTRO UI.
 - Historical `MAESTRO V126` HTML/ZIP/QA/diff/provenance artifacts are visible in the chat history but their backing bytes were not available for download. **V126 NOT RECOVERED**.
 - Full 502-member verified runtime ZIP `Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip` was referenced in 2026-10-30 handoff but has not been located in the available Drive folder; the 3-member review ZIP is *not* equivalent to this runtime archive.
 - Standalone curriculum JSON and PDF generators: SOURCE UNAVAILABLE per original handoff.
 - Owner acceptance: **NO**. Live Windows Chrome/Edge 390×844 and 1440×900 GPU WebGL evidence: **NOT VERIFIED**.
 - The HTML found in Drive has **no WebGL/Maestro implementation**; do not substitute it for V126.
+
+## Additional recovered preview
+- `archive/2026-11-01/index(20261101-174426).html`: 402,078 bytes, SHA-256 `7f4012c4c6ecb43582efbe4e6ced93880d3f6659bded40c218ab950d6b250dc9`, original conversation upload; inline JavaScript syntax 3/3 PASS using Node.js. It contains no WebGL implementation and is a separate UI snapshot, not a replacement for the full runtime or the missing V126 checkpoint.
 
 ## Verified source artifacts
 Drive folder: https://drive.google.com/drive/folders/1Rz9bjM6kBCpa0xjf1QuvJBz8FzXvFg9D

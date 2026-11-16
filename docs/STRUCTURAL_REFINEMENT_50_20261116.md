@@ -1,0 +1,62 @@
+# Atlas Academy — 50 structural refinements (owner direction, 2026-11-16)
+
+Scope: **existing Atlas Academy** only. No new features, content, services, routes, accounts or progress changes. Screenshot observations: inconsistent section width, horizontal clipping, oversized whitespace, and 'Ещё разделы' dropdown not visible. These are reported defects, not proven root causes.
+
+## P0: geometry and navigation (01–20)
+1. One shared max-width container
+2. Consistent section side gutters
+3. Fix overflow at offending element, do not mask it
+4. Align headings with cards
+5. Consistent First Win and other section widths
+6. Shared desktop 12-column grid
+7. Tablet grid transitions
+8. Readable text measure
+9. Aligned section boundaries
+10. Stable HTML preview dimensions
+11. Stable header logo/menu
+12. Consistent header height
+13. Dropdown positioning
+14. Remove dropdown ancestor clipping
+15. Dropdown stacking/z-index
+16. Narrow viewport header layout
+17. Consistent nav target dimensions
+18. Active nav visual state
+19. Progress indicator positioning
+20. Primary/secondary navigation grouping
+
+## P1: composition and component system (21–40)
+21. Vertical spacing scale
+22. Reduce unnecessary whitespace
+23. Section heading top offsets
+24. Eyebrow/subtitle rhythm
+25. Heading/action alignment
+26. Card inner padding
+27. Card gutters
+28. Equal height for comparable cards
+29. Route card proportions
+30. Hero visual hierarchy
+31. Typography scale
+32. Heading wraps
+33. Line heights
+34. Font weight hierarchy
+35. Button/link dimensions
+36. Corner radius tokens
+37. Borders and dividers
+38. Badges and labels
+39. List/table row rhythm
+40. Text contrast hierarchy
+
+## P2: responsive and resilience (41–50)
+41. 320px viewport
+42. 390px viewport
+43. 768px viewport
+44. 1024px viewport
+45. 1440px viewport
+46. 1920px viewport
+47. Fixed overlays avoid content
+48. Touch target dimensions
+49. Browser zoom 125–200%
+50. Scoped shared CSS tokens, regression resistance
+
+## Prompt VN contract
+RESTORE → AUDIT → HYPOTHESIS → CHANGE BATCH → VERIFY → EVIDENCE → NEXT ACTION. Target five distinct changes per cycle **only if safely implementable**. Maintain unique IDs and statuses TODO/IN_PROGRESS/VERIFIED/BLOCKED. Verify screenshot before/after, measured scrollWidth/clientWidth, dropdown bounds, responsive and keyboard, regression on existing First Win/100 practices/10 levels/Codex/progress. Tests must show PASS/FAIL/NOT_RUN. Do not count CSS edits as verified until browser acceptance; avoid global overflow clipping as false fix. No production/main/Beta changes. Publish diff, preview, commit SHA, rollback and owner feedback. Design redesign is out of scope; structural consistency is in scope.

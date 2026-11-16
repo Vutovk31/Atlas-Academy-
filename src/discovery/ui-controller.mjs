@@ -33,10 +33,10 @@ export function createDiscoveryController({root,storage,catalog=[],onNavigate}){
     const main=el("section");main.setAttribute("aria-label",state.section);root.append(main);
     if(state.section==="library"||state.section==="skills"){
       const search=el("input");search.type="search";search.placeholder="Поиск материалов и навыков";search.setAttribute("aria-label","Поиск материалов");
-      search.value=query;search.addEventListener("input",()=>{query=search.value;render()});main.append(search);
+      search.value=query;search.addEventListener("change",()=>{query=search.value;render()});main.append(search);
       const rows=filterResources(catalog,{query}).slice(0,100);const summary=el("p","Найдено: "+rows.length);main.append(summary);
       for(const r of rows){const article=el("article");article.append(el("h3",r.title));
-        const link=el("a","Открыть источник");link.href=r.source_url;link.target="_blank";link.rel="noopener noreferrer";article.append(link);
+        const link=el("a","Открыть источник");try{link.href=new URL(r.source_url).protocol==="https:"?r.source_url:"#"}catch{link.href="#"}link.target="_blank";link.rel="noopener noreferrer";article.append(link);
         article.append(button("В избранное",()=>learn(r.id,"favorite")));
         article.append(button("Пройдено",()=>learn(r.id,"complete")));main.append(article)}
     }else if(state.section==="routes"){

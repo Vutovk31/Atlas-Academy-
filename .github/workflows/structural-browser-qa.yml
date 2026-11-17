@@ -1,0 +1,33 @@
+name: Atlas Structural Browser QA
+on:
+  push:
+    branches: [feat/functional-discovery-20261116]
+    paths:
+      - 'preview/index.html'
+      - 'tests/structural-browser.mjs'
+      - '.github/workflows/structural-browser-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  responsive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install isolated Playwright
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Browser responsive baseline (S41-S46)
+        run: node tests/structural-browser.mjs
+      - name: Upload evidence, including failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-structural-browser-evidence
+          path: artifacts/structural/
+          if-no-files-found: warn

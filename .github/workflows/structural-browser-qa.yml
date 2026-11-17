@@ -24,8 +24,9 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Browser responsive baseline (S41-S46)
         run: node tests/structural-browser.mjs
-      - name: Upload evidence, including failures
+      - name: Upload evidence, including failures (quota-dependent)
         if: always()
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: atlas-structural-browser-evidence

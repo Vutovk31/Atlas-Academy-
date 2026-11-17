@@ -20,6 +20,11 @@ for(const width of widths){
 await browser.close();
 await writeFile('artifacts/structural/metrics.json',JSON.stringify(report,null,2));
 const failures=report.checks.filter(x=>!x.pass);
+const esc=(value)=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const htmlRows=report.checks.map(x=>'<tr class="'+(x.pass?'pass':'fail')+'"><td>'+x.width+'</td><td>'+Math.round(x.zoom*100)+'%</td><td>'+x.scrollWidth+'</td><td>'+x.clientWidth+'</td><td>'+(x.pass?'PASS':'FAIL')+'</td><td><pre>'+esc(JSON.stringify(x.overflow.slice(0,5),null,2))+'</pre></td></tr>').join('');
+const htmlReport='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas Structural Browser QA</title><style>body{font:14px system-ui,sans-serif;margin:2rem;background:#101523;color:#f2f4ff}table{border-collapse:collapse;width:100%}td,th{border:1px solid #566078;padding:9px;text-align:left;vertical-align:top}.fail{background:#52282f}.pass{background:#173d32}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:500px}a{color:#a5d4ff}</style></head><body><h1>Atlas Structural Browser QA</h1><p>Source: '+esc(report.source)+'; checks: '+report.checks.length+'; failures: '+failures.length+'; browser errors: '+report.errors.length+'</p><table><thead><tr><th>Width</th><th>Zoom</th><th>scrollWidth</th><th>clientWidth</th><th>Result</th><th>Offenders (top 5)</th></tr></thead><tbody>'+htmlRows+'</tbody></table><h2>Browser errors</h2><pre>'+esc(JSON.stringify(report.errors,null,2))+'</pre></body></html>';
+await writeFile('artifacts/structural/report.html',htmlReport);
+console.log('STRUCTURAL_REPORT: artifacts/structural/report.html; checks='+report.checks.length+' failures='+failures.length+' errors='+report.errors.length);
 for(const x of failures){console.log('STRUCTURAL_FAIL '+JSON.stringify({width:x.width,zoom:x.zoom,scrollWidth:x.scrollWidth,clientWidth:x.clientWidth,delta:x.scrollWidth-x.clientWidth,offenders:x.overflow}));}
 if(!failures.length)console.log('STRUCTURAL_PASS: no document overflow in 24 width/zoom combinations');
 console.log(JSON.stringify({checks:report.checks.length,failures:failures.length,errors:report.errors.length,failedChecks:failures,errorsDetail:report.errors},null,2));

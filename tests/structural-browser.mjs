@@ -11,15 +11,16 @@ for(const width of widths){
   await page.screenshot({path:`artifacts/structural/${width}.png`,fullPage:true});
   for(const zoom of zooms){
    await page.evaluate(z=>{document.documentElement.style.zoom=String(z)},zoom);
-   const m=await page.evaluate(()=>({scrollWidth:document.documentElement.scrollWidth,clientWidth:document.documentElement.clientWidth,overflow:[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.right>document.documentElement.clientWidth+1||r.left< -1)}).slice(0,15).map(e=>({tag:e.tagName,id:e.id,classes:String(e.className).slice(0,90)}))}));
+   const m=await page.evaluate(()=>{const root=document.documentElement, vw=root.clientWidth; const candidates=[...document.querySelectorAll('body *')].map(e=>{const r=e.getBoundingClientRect(), cs=getComputedStyle(e);return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className.slice(0,90):'',left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),position:cs.position,overflowX:cs.overflowX,display:cs.display};}).filter(x=>x.width>0 && (x.right>vw+1||x.left< -1));return {scrollWidth:root.scrollWidth,clientWidth:vw,overflow:candidates.sort((a,b)=>b.right-a.right).slice(0,20)};});
    report.checks.push({width,zoom,pass:m.scrollWidth<=m.clientWidth,...m});
+   if(m.scrollWidth>m.clientWidth){await page.screenshot({path:`artifacts/structural/fail-${width}-${Math.round(zoom*100)}.png`,fullPage:false});}
   }
  }catch(e){report.errors.push({width,error:String(e)});}finally{await page.close();}
 }
 await browser.close();
 await writeFile('artifacts/structural/metrics.json',JSON.stringify(report,null,2));
 const failures=report.checks.filter(x=>!x.pass);
-for(const x of failures){console.log('STRUCTURAL_FAIL '+JSON.stringify({width:x.width,zoom:x.zoom,scrollWidth:x.scrollWidth,clientWidth:x.clientWidth,delta:x.scrollWidth-x.clientWidth,offenders:x.overflow}));}
+for(const x of failures){console.log('STRUCTURAL_FAIL +JSON.stringify({width:x.width,zoom:x.zoom,scrollWidth:x.scrollWidth,clientWidth:x.clientWidth,delta:x.scrollWidth-x.clientWidth,offenders:x.overflow}));}
 if(!failures.length)console.log('STRUCTURAL_PASS: no document overflow in 24 width/zoom combinations');
 console.log(JSON.stringify({checks:report.checks.length,failures:failures.length,errors:report.errors.length,failedChecks:failures,errorsDetail:report.errors},null,2));
 if(process.env.GITHUB_STEP_SUMMARY){const {appendFileSync}=await import('node:fs');appendFileSync(process.env.GITHUB_STEP_SUMMARY,'## Structural browser QA baseline\n\nChecks: '+report.checks.length+'; failed: '+failures.length+'; errors: '+report.errors.length+'\n\n| Width | Zoom | scrollWidth | clientWidth | Result |\n|---:|---:|---:|---:|---|\n'+report.checks.map(x=>'| '+x.width+' | '+x.zoom+' | '+x.scrollWidth+' | '+x.clientWidth+' | '+(x.pass?'PASS':'FAIL')+' |').join('\n')+'\n');}

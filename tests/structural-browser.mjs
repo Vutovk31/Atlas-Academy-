@@ -19,5 +19,6 @@ for(const width of widths){
 await browser.close();
 await writeFile('artifacts/structural/metrics.json',JSON.stringify(report,null,2));
 const failures=report.checks.filter(x=>!x.pass);
-console.log(JSON.stringify({checks:report.checks.length,failures:failures.length,errors:report.errors.length},null,2));
+console.log(JSON.stringify({checks:report.checks.length,failures:failures.length,errors:report.errors.length,failedChecks:failures,errorsDetail:report.errors},null,2));
+if(process.env.GITHUB_STEP_SUMMARY){const {appendFileSync}=await import('node:fs');appendFileSync(process.env.GITHUB_STEP_SUMMARY,'## Structural browser QA baseline\\n\\nChecks: '+report.checks.length+'; failed: '+failures.length+'; errors: '+report.errors.length+'\\n\\n| Width | Zoom | scrollWidth | clientWidth | Result |\\n|---:|---:|---:|---:|---|\\n'+report.checks.map(x=>'| '+x.width+' | '+x.zoom+' | '+x.scrollWidth+' | '+x.clientWidth+' | '+(x.pass?'PASS':'FAIL')+' |').join('\\n')+'\\n');}
 if(failures.length||report.errors.length||report.checks.length!==24)process.exitCode=1;

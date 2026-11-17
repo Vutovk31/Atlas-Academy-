@@ -24,4 +24,20 @@ for(const x of failures){console.log('STRUCTURAL_FAIL '+JSON.stringify({width:x.
 if(!failures.length)console.log('STRUCTURAL_PASS: no document overflow in 24 width/zoom combinations');
 console.log(JSON.stringify({checks:report.checks.length,failures:failures.length,errors:report.errors.length,failedChecks:failures,errorsDetail:report.errors},null,2));
 if(process.env.GITHUB_STEP_SUMMARY){const {appendFileSync}=await import('node:fs');appendFileSync(process.env.GITHUB_STEP_SUMMARY,'## Structural browser QA baseline\n\nChecks: '+report.checks.length+'; failed: '+failures.length+'; errors: '+report.errors.length+'\n\n| Width | Zoom | scrollWidth | clientWidth | Result |\n|---:|---:|---:|---:|---|\n'+report.checks.map(x=>'| '+x.width+' | '+x.zoom+' | '+x.scrollWidth+' | '+x.clientWidth+' | '+(x.pass?'PASS':'FAIL')+' |').join('\n')+'\n');}
+if(process.env.GITHUB_STEP_SUMMARY){
+ const {appendFileSync}=await import('node:fs');
+ const lines=['','### Overflow offender diagnostics',''];
+ for(const x of failures){
+  lines.push('#### '+x.width+'px at '+Math.round(x.zoom*100)+'%: overflow '+(x.scrollWidth-x.clientWidth)+'px');
+  lines.push('| Element | Left | Right | Width | Position | overflow-x |','|---|---:|---:|---:|---|---|');
+  for(const e of x.overflow.slice(0,5)){
+   const name=[e.tag,e.id?'#'+e.id:'',e.classes?'.'+e.classes.trim().split(/\s+/).join('.'):''].join('').replaceAll('|','/');
+   lines.push('| '+name+' | '+e.left+' | '+e.right+' | '+e.width+' | '+e.position+' | '+e.overflowX+' |');
+  }
+  if(!x.overflow.length)lines.push('No element bounding box matched; inspect root sizing.');
+  lines.push('');
+ }
+ for(const e of report.errors)lines.push('Browser error at '+e.width+'px: '+e.error.replaceAll('\n',' '));
+ appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
+}
 if(failures.length||report.errors.length||report.checks.length!==24)process.exitCode=1;

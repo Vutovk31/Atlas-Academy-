@@ -17,6 +17,26 @@ for(const width of widths){
   }
  }catch(e){report.errors.push({width,error:String(e)});}finally{await page.close();}
 }
+// S13-S15: inspect actual dropdown geometry and keyboard behaviour at desktop widths.
+report.menuChecks=[];
+for(const width of [1024,1440,1920]){
+ const page=await browser.newPage({viewport:{width,height:900}});
+ try{
+  await page.goto('file://'+process.cwd()+'/preview/index.html',{waitUntil:'domcontentloaded'});
+  const details=page.locator('#nav-more'), summary=details.locator('summary'), list=details.locator('.nav-more-list');
+  await summary.focus();
+  await page.keyboard.press('Enter');
+  const opened=await details.evaluate(e=>e.open);
+  const metrics=await list.evaluate(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return {left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,display:s.display,zIndex:s.zIndex,visible:r.width>0&&r.height>0}});
+  const inBounds=metrics.left>=-1&&metrics.right<=width+1;
+  await page.keyboard.press('Escape');
+  const closed=!(await details.evaluate(e=>e.open));
+  const check={width,opened,closed,inBounds,metrics,pass:opened&&closed&&inBounds&&metrics.visible};
+  report.menuChecks.push(check);
+  console.log('MENU_CHECK: '+JSON.stringify(check));
+ }catch(e){report.menuChecks.push({width,pass:false,error:String(e)});console.log('MENU_ERROR: '+width+' '+String(e));}
+ finally{await page.close();}
+}
 await browser.close();
 await writeFile('artifacts/structural/metrics.json',JSON.stringify(report,null,2));
 const failures=report.checks.filter(x=>!x.pass);
@@ -45,4 +65,4 @@ if(process.env.GITHUB_STEP_SUMMARY){
  for(const e of report.errors)lines.push('Browser error at '+e.width+'px: '+e.error.replaceAll('\n',' '));
  appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
 }
-if(failures.length||report.errors.length||report.checks.length!==24)process.exitCode=1;
+if(failures.length||report.errors.length||report.checks.length!==24||report.menuChecks.some(x=>!x.pass))process.exitCode=1;

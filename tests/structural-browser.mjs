@@ -37,6 +37,27 @@ for(const width of [1024,1440,1920]){
  }catch(e){report.menuChecks.push({width,pass:false,error:String(e)});console.log('MENU_ERROR: '+width+' '+String(e));}
  finally{await page.close();}
 }
+// S47/S48: inspect fixed overlays and touch targets without altering account state.
+report.interactionChecks=[];
+for(const width of [320,390,768,1024,1440,1920]){
+ const page=await browser.newPage({viewport:{width,height:900},isMobile:false,hasTouch:true});
+ try{
+  await page.goto('file://'+process.cwd()+'/preview/index.html',{waitUntil:'domcontentloaded'});
+  const result=await page.evaluate(()=>{
+   const vw=document.documentElement.clientWidth,vh=innerHeight;
+   const visible=e=>{const c=getComputedStyle(e),r=e.getBoundingClientRect();return c.display!=='none'&&c.visibility!=='hidden'&&Number(c.opacity)>0&&r.width>0&&r.height>0&&r.bottom>0&&r.top<vh&&r.right>0&&r.left<vw};
+   const info=e=>{const r=e.getBoundingClientRect(),c=getComputedStyle(e);return {tag:e.tagName,id:e.id,classes:typeof e.className==='string'?e.className.slice(0,60):'',width:Math.round(r.width),height:Math.round(r.height),left:Math.round(r.left),right:Math.round(r.right),top:Math.round(r.top),bottom:Math.round(r.bottom),position:c.position,zIndex:c.zIndex}};
+   const targets=[...document.querySelectorAll('a,button,summary,input,select,textarea,[role="button"]')].filter(visible);
+   const small=targets.filter(e=>{const r=e.getBoundingClientRect();return r.width<44||r.height<44}).map(info);
+   const fixed=[...document.querySelectorAll('body *')].filter(e=>{const c=getComputedStyle(e);return (c.position==='fixed'||c.position==='sticky')&&visible(e)}).map(info);
+   const offscreen=fixed.filter(e=>e.left< -1||e.right>vw+1);
+   return {visibleTargets:targets.length,smallTargetCount:small.length,smallTargets:small.slice(0,12),fixed,offscreen};
+  });
+  report.interactionChecks.push({width,...result,pass:result.offscreen.length===0});
+  console.log('INTERACTION_CHECK: '+JSON.stringify({width,...result,pass:result.offscreen.length===0}));
+ }catch(e){report.interactionChecks.push({width,pass:false,error:String(e)});console.log('INTERACTION_ERROR: '+width+' '+String(e));}
+ finally{await page.close();}
+}
 await browser.close();
 await writeFile('artifacts/structural/metrics.json',JSON.stringify(report,null,2));
 const failures=report.checks.filter(x=>!x.pass);
@@ -65,4 +86,4 @@ if(process.env.GITHUB_STEP_SUMMARY){
  for(const e of report.errors)lines.push('Browser error at '+e.width+'px: '+e.error.replaceAll('\n',' '));
  appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
 }
-if(failures.length||report.errors.length||report.checks.length!==24||report.menuChecks.some(x=>!x.pass))process.exitCode=1;
+if(failures.length||report.errors.length||report.checks.length!==24||report.menuChecks.some(x=>!x.pass)||report.interactionChecks.some(x=>!x.pass))process.exitCode=1;

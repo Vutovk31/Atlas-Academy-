@@ -1,0 +1,71 @@
+/* ATLAS ACADEMY — ROAD 5000 WARM BETA / DESIGN BRIDGE
+   Theme only; canonical interface and original app runtime retained.
+   Source: ROAD5000_WARM_BETA.html, 2026-11-17. */
+:root{--paper:#fff8f4;--white:#fffdfb;--ink:#341a25;--ink2:#50303a;--muted:#907982;--line:#efdbd5;--coral:#ff9a61;--mint:#fff0e8;--lav:#f6e5ee;--butter:#fff2e9;--sky:#faebe7;--rose:#f8dce4;--acid:#ffd7bd;--focus:#b13e18;--shadow:0 18px 50px rgba(101,40,56,.09);--orange:#ff641b;--orange2:#f0410d;--plum:#732a65;--magenta:#b1538f}
+body{background:radial-gradient(ellipse 850px 680px at 85% 15%,#f8d2dc7b,transparent 75%),radial-gradient(ellipse 800px 800px at 6% 2%,#ffe2cb8f,transparent 73%),var(--paper);color:var(--ink);font-family:'Manrope','DM Sans',Inter,'Segoe UI',system-ui,sans-serif}
+body::before{background:radial-gradient(circle at 84% 14%,#f9e3dc80,transparent 35%),radial-gradient(circle at 9% 25%,#fff1de90,transparent 36%)}
+.top{background:rgba(255,248,244,.9);border-color:rgba(209,151,147,.28);backdrop-filter:blur(20px)}
+.logo{letter-spacing:-.055em;color:var(--ink)}
+.logo-mark{background:linear-gradient(140deg,var(--orange),var(--orange2));color:#fff;border-radius:12px;transform:rotate(-5deg);box-shadow:0 8px 22px #ff641b37}
+.logo sup{color:var(--orange2)}
+.nav a,.nav-more summary{color:#694b58}
+.nav a:hover,.nav a.active,.nav-more[open]>summary{background:#ffede5;color:var(--plum)}
+.nav-more-list{background:var(--white);border:1px solid var(--line);box-shadow:0 20px 50px #732a6520}
+.top-actions .progress-track,.progress-track{background:#efdcd6}
+.progress-track>span{background:linear-gradient(90deg,var(--orange),var(--magenta))}
+.btn{background:var(--orange);border-color:var(--orange);color:white;border-radius:14px;box-shadow:0 5px 12px rgba(240,65,13,.11)}
+.btn:hover{background:var(--orange2);border-color:var(--orange2);box-shadow:0 12px 28px rgba(240,65,13,.19)}
+.btn.outline{background:rgba(255,253,251,.7);color:var(--ink);border-color:#e6c9bf;box-shadow:none}
+.btn.outline:hover{background:#fff0e8;color:var(--ink);border-color:#ff9a61}
+.btn.white{background:#fffdfb;color:var(--ink);border-color:#fffdfb}
+.btn.cor{background:var(--orange);border-color:var(--orange);color:#fff}
+.pill.soft,.pill{border-color:#f0d9d1}
+.eyebrow{color:var(--orange2)}
+#view-home .hero{position:relative;isolation:isolate;margin:24px 0 0;padding:clamp(24px,4vw,56px);border:1px solid #f1dbd3;border-radius:32px;background:radial-gradient(ellipse 60% 75% at 93% 9%,#f6cddca8,transparent 81%),radial-gradient(ellipse 73% 86% at 5% 9%,#ffe2ca9c,transparent 80%),linear-gradient(145deg,#fff8f4,#fff1e9);box-shadow:0 25px 75px rgba(101,40,56,.075);gap:clamp(24px,3vw,48px)}
+#view-home .hero-copy>.pill{background:#fff2e9;border:1px solid #f3c6b3;color:#a94b2a;letter-spacing:.14em}
+#view-home .hero-copy h1{color:var(--ink);letter-spacing:-.077em}
+#view-home .hero-copy h1 .serif,.section h2 .serif,.pagehead h1 .serif{color:var(--plum);font-family:Georgia,'Times New Roman',serif;font-weight:500;font-style:italic}
+#view-home .hero-copy>p:not(.hero-secondary){color:#765562}
+#view-home .hero-secondary,.hero-cta-hint{color:#907982}
+#view-home .hero-secondary a{color:var(--plum);text-decoration:underline;text-decoration-color:#c99bae}
+#view-home .hero-cta .btn:first-child{background:var(--orange);border-color:var(--orange);color:#fff}
+#view-home .hero-cta .btn:first-child:hover{background:var(--orange2);border-color:var(--orange2)}
+#view-home .hero-proof{border-top-color:#eacac4}
+#view-home .hero-proof b{color:var(--ink)}
+#view-home .hero-proof small{color:var(--muted)}
+#view-home .hero-art{filter:drop-shadow(0 25px 44px rgba(115,42,101,.09))}
+.firstwin-hero-visual{border-color:#eacbc9;box-shadow:0 22px 65px rgba(115,42,101,.11)}
+.firstwin-hero-top{background:#fff4ef;color:var(--plum)}
+.firstwin-hero-browser{border-color:#edd5cf}
+.firstwin-hero-page{background:radial-gradient(circle at 90% 12%,#f8dde3,transparent 55%),linear-gradient(125deg,#fff8f4,#ffe8db)}
+.firstwin-hero-page-content em,.firstwin-hero-page-brand span{color:var(--plum)}
+#view-home .hero .atlas-showcase-choice[aria-pressed="true"]{background:var(--plum);color:white}
+.hero-tail{border-color:#eddbd4;color:#785b65}
+.hero-tail b{color:var(--plum)}
+.mission-ribbon{background:linear-gradient(100deg,#fff1e6,#f9e3e9);border-color:#e8c3bd;color:var(--ink)}
+.mission-ribbon:hover{border-color:var(--orange)}
+.home-showcase-link{border-color:#eacac4;background:var(--white)}
+.section-head h2,.pagehead h1{color:var(--ink)}
+.section-head p,.pagehead p{color:#7f6370}
+.track-card,.level-tile,.lesson-chip,.panel,.settings-row,.today,.mission-step,.prereq-coach{border-color:#ead6d1;background-color:var(--white);box-shadow:0 8px 26px rgba(101,40,56,.04)}
+.track-card:hover,.level-tile:hover{border-color:#ecab94;box-shadow:0 15px 36px rgba(115,42,101,.09)}
+.level-tile small,.lesson-chip small{color:var(--muted)}
+.motivation{background:linear-gradient(125deg,#58243f,var(--plum));color:#fff}
+.motivation .eyebrow{color:#ffd2bd!important}
+.today{background:#fff9f5}
+.today-ring{color:var(--plum)}
+.prereq-coach{background:linear-gradient(125deg,#fff2e9,#fae8e8)}
+.footer{background:linear-gradient(120deg,#341a25,#5e2b4b);color:#fffdfb}
+.footer p,.footer small{color:#edcbd7}
+.toast{background:#50243c;color:white}
+.atlas-road-teaser{display:flex;align-items:center;gap:16px;min-width:0;padding:15px 18px;margin:20px 0 0;border:1px solid #efc4b0;border-radius:18px;background:linear-gradient(110deg,#fff5ec,#fbe7ec);color:var(--ink);box-shadow:0 14px 32px #732a6510;transition:border-color .2s,transform .2s}
+.atlas-road-teaser:hover{border-color:var(--orange);transform:translateY(-2px)}
+.atlas-road-teaser .art-icon{width:45px;height:45px;flex:0 0 45px;border-radius:13px;background:linear-gradient(125deg,#ff7f39,#b1538f);display:grid;place-items:center;color:#fff;font-size:20px}
+.atlas-road-teaser .art-copy{display:flex;flex:1;min-width:0;flex-direction:column}
+.atlas-road-teaser .art-copy strong{font-size:14px;letter-spacing:-.02em}
+.atlas-road-teaser .art-copy small{font-size:11px;color:var(--muted)}
+.atlas-road-teaser .art-link{font-weight:800;color:var(--orange2);font-size:12px;white-space:nowrap}
+@media(max-width:760px){#view-home .hero{margin-top:12px;padding:24px 18px;border-radius:22px}#view-home .hero-copy h1{font-size:clamp(43px,9vw,68px)}.atlas-road-teaser{flex-wrap:wrap}.atlas-road-teaser .art-link{width:100%;padding-left:61px}}
+@media(max-width:390px){.atlas-road-teaser{padding:13px}.atlas-road-teaser .art-link{padding-left:0}.atlas-road-teaser .art-copy strong{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.atlas-road-teaser{transition:none}.atlas-road-teaser:hover{transform:none}}
+@media print{#view-home .hero{background:white;box-shadow:none}.atlas-road-teaser{display:none}}

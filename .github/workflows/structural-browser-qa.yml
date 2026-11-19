@@ -4,6 +4,7 @@ on:
     branches: [feat/functional-discovery-20261116]
     paths:
       - 'preview/index.html'
+      - 'preview/warm-canon.css'
       - 'tests/structural-browser.mjs'
       - '.github/workflows/structural-browser-qa.yml'
   workflow_dispatch:

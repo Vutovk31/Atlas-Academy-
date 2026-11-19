@@ -98,6 +98,28 @@ report.learningChecks=[];
  }catch(e){report.learningChecks.push({kind:'learning-journey',pass:false,error:String(e)});console.log('LEARNING_ERROR: '+String(e));}
  finally{await page.close();}
 }
+// Isolated persistence smoke: never reuse an actual learner profile or account.
+report.persistenceChecks=[];
+{
+ const context=await browser.newContext({viewport:{width:390,height:900}});
+ const page=await context.newPage();
+ try{
+  await page.goto('file://'+process.cwd()+'/preview/index.html',{waitUntil:'domcontentloaded'});
+  await page.evaluate(()=>{location.hash='step-1'});
+  await page.waitForTimeout(150);
+  const before=await page.locator('#lesson-status').innerText();
+  if(!before.includes('Не начато'))throw Error('Expected fresh isolated profile, got '+before);
+  await page.locator('#mark-done').click();
+  const marked=await page.locator('#lesson-status').innerText();
+  const saved=await page.evaluate(()=>localStorage.getItem('gpt-codex-atlas-academy-v24')!==null);
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.waitForTimeout(150);
+  const after=await page.locator('#lesson-status').innerText();
+  const check={kind:'isolated-progress-reload',before,marked,after,saved,pass:saved&&marked.includes('Отмечено пройденным')&&after.includes('Отмечено пройденным')};
+  report.persistenceChecks.push(check);console.log('PERSISTENCE_CHECK: '+JSON.stringify(check));
+ }catch(e){report.persistenceChecks.push({kind:'isolated-progress-reload',pass:false,error:String(e)});console.log('PERSISTENCE_ERROR: '+String(e));}
+ finally{await context.close();}
+}
 await browser.close();
 await writeFile('artifacts/structural/metrics.json',JSON.stringify(report,null,2));
 const failures=report.checks.filter(x=>!x.pass);
@@ -126,4 +148,4 @@ if(process.env.GITHUB_STEP_SUMMARY){
  for(const e of report.errors)lines.push('Browser error at '+e.width+'px: '+e.error.replaceAll('\n',' '));
  appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
 }
-if(failures.length||report.errors.length||report.checks.length!==24||report.menuChecks.some(x=>!x.pass)||report.interactionChecks.some(x=>!x.pass)||report.routeChecks.some(x=>!x.pass)||report.learningChecks.some(x=>!x.pass))process.exitCode=1;
+if(failures.length||report.errors.length||report.checks.length!==24||report.menuChecks.some(x=>!x.pass)||report.interactionChecks.some(x=>!x.pass)||report.routeChecks.some(x=>!x.pass)||report.learningChecks.some(x=>!x.pass)||report.persistenceChecks.some(x=>!x.pass))process.exitCode=1;

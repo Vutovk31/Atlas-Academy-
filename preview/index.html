@@ -1610,6 +1610,9 @@ a[data-runtime-pdf="missing"]{text-decoration-style:dotted}
 @media(max-width:390px){#view-lesson .lesson-optional>summary{padding:14px;flex-wrap:wrap;font-size:15px}#view-lesson .lesson-optional>summary small{margin-left:0}#view-lesson .lesson-optional .prereq-panel,#view-lesson .lesson-optional .acceptance-pack{margin:0 8px 8px}}
 @media(forced-colors:active){#view-lesson .lesson-optional{border:1px solid CanvasText}#view-lesson .lesson-optional>summary:focus-visible{outline:3px solid Highlight}}
 @media print{#view-lesson .lesson-optional-group{display:block}#view-lesson .lesson-optional{break-inside:avoid}#view-lesson .lesson-optional:not([open])>:not(summary){display:block!important}}
+
+/* Structural QA: logo link touch target (S48), Chromium 30–35px before fix. */
+.top-inner > a.logo { min-height:44px; }
 </style><style id="atlas-showcase-styles">
 /* One contained visual First Win slice; no change to generator or progress state. */
 .atlas-showcase-controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:12px 0 5px}

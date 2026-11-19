@@ -69,3 +69,14 @@ body::before{background:radial-gradient(circle at 84% 14%,#f9e3dc80,transparent 
 @media(max-width:390px){.atlas-road-teaser{padding:13px}.atlas-road-teaser .art-link{padding-left:0}.atlas-road-teaser .art-copy strong{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.atlas-road-teaser{transition:none}.atlas-road-teaser:hover{transform:none}}
 @media print{#view-home .hero{background:white;box-shadow:none}.atlas-road-teaser{display:none}}
+
+/* Zoom-200 regression repair (320px): keep old hero's usable inline width.
+   The warm padded hero squeezed the existing first-win browser and new library teaser. */
+@media(max-width:390px){
+#view-home .hero{padding-inline:0;border-left:0;border-right:0;box-shadow:none}
+.atlas-road-teaser{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:12px}
+.atlas-road-teaser .art-icon{display:none}
+.atlas-road-teaser .art-copy{min-width:0;overflow-wrap:anywhere}
+.atlas-road-teaser .art-copy strong,.atlas-road-teaser .art-copy small{white-space:normal;min-width:0;overflow-wrap:anywhere;word-break:normal}
+.atlas-road-teaser .art-link{width:auto;padding-left:0;white-space:normal}
+}

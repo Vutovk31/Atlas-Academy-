@@ -31,7 +31,8 @@ for(const width of [1024,1440,1920]){
   const inBounds=metrics.left>=-1&&metrics.right<=width+1;
   await page.keyboard.press('Escape');
   const closed=!(await details.evaluate(e=>e.open));
-  const check={width,opened,closed,inBounds,metrics,pass:opened&&closed&&inBounds&&metrics.visible};
+  const focusReturned=await summary.evaluate(e=>document.activeElement===e);
+  const check={width,opened,closed,focusReturned,inBounds,metrics,pass:opened&&closed&&focusReturned&&inBounds&&metrics.visible};
   report.menuChecks.push(check);
   console.log('MENU_CHECK: '+JSON.stringify(check));
  }catch(e){report.menuChecks.push({width,pass:false,error:String(e)});console.log('MENU_ERROR: '+width+' '+String(e));}

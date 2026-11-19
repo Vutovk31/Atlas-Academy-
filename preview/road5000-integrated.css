@@ -1,0 +1,139 @@
+/* ROAD 5000: native Atlas Academy integration.
+   Scoped to #view-road5000; canon ROAD5000_WARM_BETA.html, original hero art. */
+#view-road5000{--road-ink:#341a25;--road-sub:#907982;--road-border:#efdbd5;--road-orange:#ff641b;--road-plum:#732a65;color:var(--road-ink)}
+#view-road5000 [hidden]{display:none!important}
+#view-road5000 button{font:inherit;cursor:pointer}
+#view-road5000 :is(button,input,select,textarea,a):focus-visible{outline:3px solid #b13e18;outline-offset:3px}
+#view-road5000 .road-shell{max-width:1500px;margin:0 auto;padding:0 32px 90px}
+#view-road5000 .road-hero{margin:26px 0 24px;min-width:0;min-height:430px;position:relative;display:grid;grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr);align-items:center;gap:20px;overflow:hidden;padding:clamp(24px,4.7vw,70px);border:1px solid #f0c9bd;border-radius:32px;background:radial-gradient(ellipse 80% 110% at 94% 50%,#f5c8db,transparent 84%),linear-gradient(125deg,#fff3e8 0%,#ffdcc9 58%,#f8d7e0 100%);box-shadow:0 24px 72px #732a6518}
+#view-road5000 .road-hero-copy{position:relative;z-index:2;min-width:0}
+#view-road5000 .road-eyebrow{display:inline-flex;max-width:100%;font-size:11px;letter-spacing:.15em;font-weight:800;text-transform:uppercase;color:#a44630;line-height:1.6}
+#view-road5000 .road-hero h1{font-size:clamp(45px,5.8vw,90px);line-height:.98;letter-spacing:-.075em;font-weight:850;max-width:13ch;margin:24px 0;color:var(--road-ink)}
+#view-road5000 .road-hero h1 em{font-family:Georgia,serif;font-style:italic;font-weight:500;color:#732a65;letter-spacing:-.07em}
+#view-road5000 .road-hero-lead{font-size:clamp(15px,1.3vw,18px);line-height:1.6;max-width:53ch;margin:0 0 22px;color:#674555}
+#view-road5000 .road-hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+#view-road5000 .road-primary{border:1px solid #f0410d;background:linear-gradient(110deg,#ff641b,#f0410d);color:#fff;border-radius:13px;min-height:48px;padding:10px 18px;font-weight:800;box-shadow:0 11px 25px #f0410d24}
+#view-road5000 .road-primary:hover{filter:brightness(.95)}
+#view-road5000 .road-secondary{border:1px solid #e9bbae;background:#fff8f3de;color:#6f3157;border-radius:13px;min-height:48px;padding:10px 16px;font-weight:800}
+#view-road5000 .road-secondary:hover{background:#fffdfb}
+#view-road5000 .road-hero-image{position:relative;z-index:1;min-width:0;align-self:stretch;background:radial-gradient(circle at 52% 50%,#f8d0bf,transparent 63%);border-radius:22px;overflow:hidden}
+#view-road5000 .road-hero-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:20px;mix-blend-mode:multiply;opacity:.88}
+#view-road5000 .road-hero-image:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#ffe6d4dd,transparent 27%);pointer-events:none}
+#view-road5000 .road-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}
+#view-road5000 .road-stat{min-width:0;padding:18px 19px;border:1px solid #eedbd5;border-radius:19px;background:#fffdfb;box-shadow:0 8px 24px #732a6509}
+#view-road5000 .road-stat strong{display:block;font:800 clamp(24px,3vw,36px)/1.1 Georgia,serif;color:#732a65;font-variant-numeric:tabular-nums;letter-spacing:-.055em}
+#view-road5000 .road-stat span{display:block;margin-top:7px;color:#907982;font-size:12px;line-height:1.35}
+#view-road5000 .road-progress{margin:0 0 26px;padding:14px 19px;background:#fff6ef;border:1px solid #f0d6cb;border-radius:17px}
+#view-road5000 .road-progress-head{display:flex;gap:12px;justify-content:space-between;font-size:13px;font-weight:750;line-height:1.4}
+#view-road5000 .road-progress-head span:last-child{color:#a54b39}
+#view-road5000 .road-progress-track{height:7px;margin-top:11px;background:#ead7d1;border-radius:20px;overflow:hidden}
+#view-road5000 .road-progress-track span{height:100%;display:block;width:0;background:linear-gradient(90deg,#ff641b,#b1538f);transition:width .3s ease}
+#view-road5000 .road-tabs{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:24px 0 22px;padding-bottom:8px;border-bottom:1px solid #e8d2cf}
+#view-road5000 .road-tab{border:1px solid transparent;background:transparent;color:#735a64;min-height:44px;padding:10px 16px;border-radius:99px;font-weight:800;font-size:13px;line-height:1.25}
+#view-road5000 .road-tab:hover,#view-road5000 .road-tab.active{background:#fff0e8;border-color:#ffd0bd;color:#a63b1a}
+#view-road5000 .road-heading{display:flex;gap:20px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin:20px 0}
+#view-road5000 .road-heading h2{font-size:clamp(29px,3vw,48px);letter-spacing:-.06em;margin:0;font-weight:830;line-height:1.1}
+#view-road5000 .road-heading p{margin:8px 0 0;color:#806674;font-size:14px;line-height:1.5}
+#view-road5000 .road-controls{padding:20px;border:1px solid #ead6ce;border-radius:22px;background:#fffdfb;box-shadow:0 12px 40px #732a6508}
+#view-road5000 .road-filter-grid{display:grid;grid-template-columns:minmax(230px,1.65fr) repeat(3,minmax(120px,1fr));gap:10px}
+#view-road5000 :is(.road-filter-grid input,.road-filter-grid select,.road-filter-tools select){width:100%;min-width:0;min-height:46px;padding:10px 13px;border:1px solid #e8d1c8;border-radius:12px;background:#fff9f5;color:#341a25;font-size:13px}
+#view-road5000 .road-filter-tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+#view-road5000 .road-filter-tools select{width:auto;min-width:150px;max-width:100%}
+#view-road5000 .road-check{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 8px;color:#745565;font-size:13px;font-weight:700}
+#view-road5000 .road-check input{accent-color:#ef551d;width:18px;height:18px}
+#view-road5000 .road-reset{border:1px solid #efdbd5;background:#fff5f0;border-radius:12px;padding:9px 13px;min-height:44px;color:#8a425f;font-size:12px;font-weight:800}
+#view-road5000 .road-resultbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:24px 0 14px;color:#907982;font-size:13px}
+#view-road5000 .road-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;align-items:stretch}
+#view-road5000 .road-card{display:flex;min-width:0;flex-direction:column;border:1px solid #eedbd5;border-radius:22px;background:#fffdfb;overflow:hidden;box-shadow:0 14px 36px #732a650a;transition:transform .2s,box-shadow .2s}
+#view-road5000 .road-card:hover{transform:translateY(-3px);box-shadow:0 20px 43px #732a6519}
+#view-road5000 .road-cover{height:130px;display:flex;flex-direction:column;justify-content:space-between;padding:16px 18px;color:#602b4d;background:linear-gradient(128deg,#ffebda,#f6cdd5);position:relative;overflow:hidden}
+#view-road5000 .road-cover:after{content:'';position:absolute;width:170px;height:170px;right:-44px;top:-65px;border:34px solid #ffffff56;border-radius:50%;transform:rotate(-23deg)}
+#view-road5000 .road-cover>span{font:italic 500 37px/1 Georgia,serif;letter-spacing:-.08em}
+#view-road5000 .road-cover>i{max-width:90%;font:800 11px/1.2 system-ui;letter-spacing:.08em;text-transform:uppercase;font-style:normal;white-space:normal;overflow-wrap:anywhere}
+#view-road5000 .road-cover-1{background:linear-gradient(110deg,#f8d8e8,#e4cee2)}
+#view-road5000 .road-cover-2{background:linear-gradient(110deg,#fce7ca,#ffc69e)}
+#view-road5000 .road-cover-3{background:linear-gradient(110deg,#e6d3ea,#ffd7e1)}
+#view-road5000 .road-cover-4{background:linear-gradient(110deg,#f7d7cf,#fdeeb8)}
+#view-road5000 .road-cover-5{background:linear-gradient(110deg,#fad3e0,#ffe8d4)}
+#view-road5000 .road-card-main{padding:21px 19px 19px;display:flex;flex:1;flex-direction:column;min-width:0}
+#view-road5000 .road-card-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#a35763;font-weight:800;font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+#view-road5000 .road-card h3{font-size:18px;line-height:1.24;letter-spacing:-.035em;margin:14px 0 7px;overflow-wrap:anywhere;color:#341a25}
+#view-road5000 .road-author{margin:0 0 12px;font-size:12px;color:#a07e88}
+#view-road5000 .road-card-description{margin:0 0 18px;font-size:13px;line-height:1.45;color:#6f5560;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#view-road5000 .road-tagline{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;margin-bottom:16px}
+#view-road5000 .road-tagline span{display:inline-flex;align-items:center;max-width:100%;padding:5px 10px;border-radius:99px;background:#fff2ed;color:#904c5f;font-weight:700;font-size:11px;overflow-wrap:anywhere}
+#view-road5000 .road-card-actions{display:flex;flex-wrap:wrap;gap:6px}
+#view-road5000 .road-action{min-height:44px;padding:8px 10px;border-radius:11px;border:1px solid #eddbd7;background:#fff9f5;color:#75455c;font-size:11px;font-weight:800;flex:1 1 auto;min-width:0}
+#view-road5000 .road-action:hover{background:#ffede7}
+#view-road5000 .road-action-primary{background:#ff641b;border-color:#ff641b;color:#fff}
+#view-road5000 .road-action-primary:hover{background:#f0410d}
+#view-road5000 .road-showmore{display:flex;flex-direction:column;align-items:center;gap:11px;margin:26px 0}
+#view-road5000 .road-empty{padding:35px 25px;border:1px dashed #dfb5ad;border-radius:18px;background:#fffaf6;text-align:center;color:#886872}
+#view-road5000 .road-route-grid,#view-road5000 .road-topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+#view-road5000 .road-route,#view-road5000 .road-topic-tile{display:flex;align-items:center;text-align:left;gap:12px;min-width:0;min-height:105px;padding:16px;background:#fffdfb;border:1px solid #eedbd5;border-radius:18px;color:#341a25}
+#view-road5000 .road-route:hover,#view-road5000 .road-topic-tile:hover{border-color:#ff9a61;background:#fff5ee}
+#view-road5000 .road-route-number{font:italic 500 32px Georgia,serif;color:#b1538f;flex:0 0 42px}
+#view-road5000 .road-route strong,#view-road5000 .road-topic-tile strong{min-width:0;overflow-wrap:anywhere;font-size:14px;letter-spacing:-.02em}
+#view-road5000 .road-route small,#view-road5000 .road-topic-tile small{font-size:11px;color:#997b84;line-height:1.4}
+#view-road5000 .road-route{display:grid;grid-template-columns:42px minmax(0,1fr) 16px;grid-template-rows:auto auto;column-gap:9px}
+#view-road5000 .road-route .road-route-number{grid-row:1/3}
+#view-road5000 .road-route small{grid-column:2}
+#view-road5000 .road-route>span:last-child{grid-row:1/3;grid-column:3;color:#fa6c39}
+#view-road5000 .road-topic-tile{flex-direction:column;align-items:flex-start;justify-content:center}
+#view-road5000 .road-data-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:30px;padding:18px 0;border-top:1px solid #edd4ca}
+#view-road5000 .road-data-tools .road-secondary{min-height:44px;font-size:12px;padding:10px 14px}
+#view-road5000 .road-feedback{min-height:22px;font-size:12px;color:#7b5269;margin:10px 0}
+#view-road5000 .road-feedback[data-error="true"]{color:#a32a1f}
+#view-road5000 .road-disclaimer{font-size:12px;color:#907982;line-height:1.6;max-width:95ch}
+#road-dialog{border:0;border-radius:23px;width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;background:#fffaf7;box-shadow:0 30px 100px #341a2540;color:#341a25}
+#road-dialog::backdrop{background:#25172599;backdrop-filter:blur(5px)}
+#road-dialog .road-modal-content{padding:clamp(18px,4vw,32px);max-height:calc(100dvh - 24px);overflow-y:auto}
+#road-dialog .road-modal-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+#road-dialog h2{font-size:clamp(25px,3.5vw,38px);letter-spacing:-.05em;margin:12px 0;line-height:1.15;overflow-wrap:anywhere}
+#road-dialog .road-modal-meta{font-size:12px;color:#93566b;line-height:1.6}
+#road-dialog .road-modal-desc{color:#785c69;font-size:14px;line-height:1.6}
+#road-dialog .road-modal-note{display:grid;gap:7px;margin:20px 0}
+#road-dialog .road-modal-note label{font-size:13px;font-weight:800;color:#633d53}
+#road-dialog textarea{width:100%;resize:vertical;min-height:90px;padding:13px;border:1px solid #e3c4bf;background:#fffdfb;border-radius:13px;color:#341a25;font:14px/1.4 inherit}
+#road-dialog .road-modal-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+#road-dialog .road-modal-actions>*{min-height:44px;flex:1 1 auto}
+#road-dialog .road-modal-verification{padding:10px 13px;margin:15px 0;border-radius:12px;background:#fff0e7;color:#a0442b;font-size:12px}
+#road-dialog .road-modal-close{border:1px solid #eccfc8;background:#fff4ed;color:#683c57;border-radius:11px;min-height:44px;min-width:44px;font-size:24px;line-height:1}
+@media(max-width:1100px){
+ #view-road5000 .road-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #view-road5000 .road-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #view-road5000 .road-filter-grid input{grid-column:1/-1}
+ #view-road5000 .road-route-grid,#view-road5000 .road-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ #view-road5000 .road-shell{padding:0 18px 60px}
+ #view-road5000 .road-hero{grid-template-columns:minmax(0,1fr);min-height:0;margin-top:12px;padding:26px 21px 0;gap:12px;border-radius:24px}
+ #view-road5000 .road-hero h1{font-size:clamp(44px,10vw,65px);margin:17px 0}
+ #view-road5000 .road-hero-image{height:210px;min-height:0}
+ #view-road5000 .road-hero-image:after{background:linear-gradient(180deg,#ffe6d4,transparent 28%)}
+ #view-road5000 .road-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #view-road5000 .road-cards,#view-road5000 .road-route-grid,#view-road5000 .road-topic-grid{grid-template-columns:minmax(0,1fr)}
+ #view-road5000 .road-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #view-road5000 .road-filter-tools{gap:6px}
+ #view-road5000 .road-tabs{gap:4px}
+ #view-road5000 .road-tab{padding:9px 12px}
+ #view-road5000 .road-cover{height:120px}
+}
+@media(max-width:420px){
+ #view-road5000 .road-shell{padding:0 10px 50px}
+ #view-road5000 .road-hero{padding:20px 13px 0}
+ #view-road5000 .road-hero h1{font-size:clamp(35px,10vw,46px)}
+ #view-road5000 .road-hero-actions{display:grid;grid-template-columns:minmax(0,1fr)}
+ #view-road5000 .road-hero-actions button{width:100%}
+ #view-road5000 .road-stats{gap:6px}
+ #view-road5000 .road-stat{padding:11px 12px}
+ #view-road5000 .road-filter-grid{grid-template-columns:minmax(0,1fr)}
+ #view-road5000 .road-filter-grid input{grid-column:1}
+ #view-road5000 .road-controls{padding:12px}
+ #view-road5000 .road-card-actions{flex-direction:column}
+ #view-road5000 .road-card-actions button{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+ #view-road5000 .road-card,#view-road5000 .road-progress-track span{transition:none!important}
+ #view-road5000 .road-card:hover{transform:none}
+}

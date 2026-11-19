@@ -5,6 +5,11 @@ on:
     paths:
       - 'preview/index.html'
       - 'preview/warm-canon.css'
+      - 'preview/road5000-integrated.css'
+      - 'preview/road5000-integrated.js'
+      - 'preview/road5000.html'
+      - 'preview/road-hero.webp'
+      - 'tests/road5000-browser.mjs'
       - 'tests/structural-browser.mjs'
       - '.github/workflows/structural-browser-qa.yml'
   workflow_dispatch:
@@ -27,6 +32,8 @@ jobs:
         run: node --check tests/structural-browser.mjs
       - name: Browser responsive baseline (S41-S46)
         run: node tests/structural-browser.mjs
+      - name: Browser ROAD 5000 native integration
+        run: node tests/road5000-browser.mjs
       - name: Upload evidence, including failures (quota-dependent)
         if: always()
         continue-on-error: true

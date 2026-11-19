@@ -99,7 +99,7 @@ function render(){
  $('road-routes-panel').hidden=page!=='routes';$('road-topics-panel').hidden=page!=='topics';
  if(page==='routes'){renderRoutes();return}if(page==='topics'){renderTopics();return}
  const matches=filtered();
- $('road-result-meta').textContent='Найдено '+n(matches.length)+' из '+n(catalog.length)+' материалов'+(page==='saved'?' · избранное':'')+(filter.group!=='all'?' · '+filter.group:'');
+ $('road-result-meta').textContent='Найдено '+n(matches.length)+' из '+n(catalog.length)+' материалов'+(page==='saved'?' · избранное':'')+(filter.topic!=='all'?' · '+filter.topic:'')+(filter.group!=='all'?' · '+filter.group:'');
  $('road-cards').innerHTML=matches.slice(0,shown).map(card).join('');
  $('road-empty').hidden=matches.length>0;
  $('road-load-more').hidden=shown>=matches.length;
@@ -108,7 +108,7 @@ function render(){
 function chooseTopic(topic){page='library';filter.topic=topic;filter.group='all';filter.q='';shown=12;$('road-search').value='';render();$('road-library-panel').scrollIntoView({block:'start',behavior:'smooth'})}
 function chooseGroup(group){page='library';filter.group=group;filter.topic='all';filter.q='';shown=12;$('road-search').value='';render();$('road-library-panel').scrollIntoView({block:'start',behavior:'smooth'})}
 function renderRoutes(){
- const groups=[...new Set(catalog.map(x=>x.sourceCategory||x.topic).filter(Boolean))].map(name=>({name,items:catalog.filter(x=>(x.sourceCategory||x.topic)===name)})).filter(g=>g.items.length>=2).sort((a,b)=>b.items.length-a.items.length).slice(0,24);
+ const groups=taxonomy.map(t=>({name:t.name,items:catalog.filter(x=>x.topic===t.name)})).filter(g=>g.items.length>=2).sort((a,b)=>b.items.length-a.items.length).slice(0,24);
  $('road-routes').innerHTML=groups.map((g,i)=>'<button type="button" class="road-route" data-road-route="'+escape(g.name)+'"><span class="road-route-number">'+String(i+1).padStart(2,'0')+'</span><strong>'+escape(g.name)+'</strong><small>'+n(g.items.length)+' материалов · выбрать тему</small><span aria-hidden="true">↗</span></button>').join('');
 }
 function renderTopics(){
@@ -144,7 +144,7 @@ function closeDialog(){const dlg=$('road-dialog');if(dlg.open&&typeof dlg.close=
 function routeClick(e){
  const button=e.target.closest('[data-road]');
  if(button){const action=button.dataset.road,id=button.dataset.id;if(!byId.has(id))return;if(action==='open')openDialog(id);if(action==='saved')updateRecord(id,{saved:!record(id).saved});if(action==='done')updateRecord(id,{done:!record(id).done});return}
- const route=e.target.closest('[data-road-route]');if(route){const group=route.dataset.roadRoute;chooseGroup(group);return}
+ const route=e.target.closest('[data-road-route]');if(route){const topic=route.dataset.roadRoute;chooseTopic(topic);return}
  const topic=e.target.closest('[data-road-topic]');if(topic)chooseTopic(topic.dataset.roadTopic);
 }
 async function importFile(file){

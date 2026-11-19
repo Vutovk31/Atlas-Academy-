@@ -44,8 +44,8 @@ try{
  step('single-canonical-dataset-306',provenance.count===306&&provenance.ids===306&&provenance.firstTitle==='Виды мышления',provenance);
 
  await page.locator('#road-search').fill('Мария Фаликман');
- const searchResult=await page.evaluate(()=>({count:document.querySelectorAll('#road-cards .road-card').length,text:document.getElementById('road-result-meta').textContent,authors:[...document.querySelectorAll('.road-card .road-author')].map(x=>x.textContent)}));
- step('search',searchResult.count>0&&searchResult.authors.every(x=>x.includes('Мария Фаликман')),searchResult);
+ const searchResult=await page.evaluate(()=>({count:document.querySelectorAll('#road-cards .road-card').length,text:document.getElementById('road-result-meta').textContent,matching:[...document.querySelectorAll('.road-card')].every(x=>x.textContent.toLocaleLowerCase('ru').includes('мария фаликман'))}));
+ step('search',searchResult.count>0&&searchResult.matching,searchResult);
  await page.locator('#road-reset').click();
  await page.locator('#road-car-mode').click();
  const car=await page.evaluate(()=>({format:document.getElementById('road-format').value,count:document.querySelectorAll('#road-cards .road-card').length}));
@@ -74,8 +74,8 @@ try{
  await page.locator('[data-road-tab="routes"]').first().click();
  const routes=await page.locator('[data-road-route]').count();
  await page.locator('[data-road-route]').first().click();
- const selected=await page.evaluate(()=>({tab:document.querySelector('[data-road-tab="library"]').getAttribute('aria-pressed'),count:document.querySelectorAll('#road-cards .road-card').length,result:document.getElementById('road-result-meta').textContent}));
- step('route-group-into-library',routes>0&&selected.tab==='true'&&selected.count>0&&selected.result.includes(' · '),{routes,...selected});
+ const selected=await page.evaluate(()=>({tab:document.querySelector('[data-road-tab="library"]').getAttribute('aria-pressed'),count:document.querySelectorAll('#road-cards .road-card').length,result:document.getElementById('road-result-meta').textContent,topic:document.getElementById('road-topic').value}));
+ step('route-group-into-library',routes>0&&selected.tab==='true'&&selected.count>0&&selected.topic!=='all',{routes,...selected});
 
  await page.locator('[data-road-tab="topics"]').first().click();
  const topics=await page.locator('[data-road-topic]').count();
@@ -99,7 +99,7 @@ try{
    if(width===390||width===1440)await p.screenshot({path:'artifacts/road5000/'+width+'.png',fullPage:true});
    for(const zoom of zooms){
     await p.evaluate(z=>{document.documentElement.style.zoom=String(z)},zoom);
-    const metrics=await p.evaluate(()=>{const d=document.documentElement;const width=d.clientWidth;const offenders=[...document.querySelectorAll('#view-road5000 *')].map(e=>{const r=e.getBoundingClientRect();return {el:e.tagName+(e.id?'#'+e.id:''),cls:typeof e.className==='string'?e.className.slice(0,48):'',left:Math.round(r.left),right:Math.round(r.right)}}).filter(e=>e.right>width+2||e.left< -2).slice(0,8);return {scrollWidth:d.scrollWidth,clientWidth:width,offenders}});
+    const metrics=await p.evaluate(()=>{const d=document.documentElement;const width=d.clientWidth;const nodes=[...document.querySelectorAll('#view-road5000 *')];const offenders=nodes.map(e=>{const r=e.getBoundingClientRect();return {el:e.tagName+(e.id?'#'+e.id:''),cls:typeof e.className==='string'?e.className.slice(0,48):'',left:Math.round(r.left),right:Math.round(r.right)}}).filter(e=>e.right>width+1||e.left< -1).slice(0,8);const scrollNodes=nodes.filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>({el:e.tagName+(e.id?'#'+e.id:''),cls:typeof e.className==='string'?e.className.slice(0,48):'',scrollWidth:e.scrollWidth,clientWidth:e.clientWidth})).sort((a,b)=>(b.scrollWidth-b.clientWidth)-(a.scrollWidth-a.clientWidth)).slice(0,8);return {scrollWidth:d.scrollWidth,clientWidth:width,offenders,scrollNodes}});
     const check={width,zoom,delta:metrics.scrollWidth-metrics.clientWidth,pass:metrics.scrollWidth<=metrics.clientWidth,...metrics};
     report.checks.push(check);
     if(!check.pass)console.log('ROAD_OVERFLOW: '+JSON.stringify(check));

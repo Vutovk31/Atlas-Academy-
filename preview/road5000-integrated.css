@@ -137,3 +137,13 @@
  #view-road5000 .road-card,#view-road5000 .road-progress-track span{transition:none!important}
  #view-road5000 .road-card:hover{transform:none}
 }
+
+/* Real Chromium 200% zoom fix: the select's previous 150px min-content width
+   exceeded the available 320px viewport after root zoom. Allow flex shrink. */
+#view-road5000 .road-filter-tools select{min-width:0;flex:1 1 150px;max-width:100%}
+#view-road5000 .road-hero h1{overflow-wrap:anywhere}
+@media(max-width:420px){
+ #view-road5000 .road-filter-tools{display:grid;grid-template-columns:minmax(0,1fr)}
+ #view-road5000 .road-filter-tools select{width:100%;min-width:0;max-width:100%}
+ #view-road5000 .road-filter-tools .road-check{min-width:0;overflow-wrap:anywhere}
+}

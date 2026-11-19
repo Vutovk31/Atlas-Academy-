@@ -29,10 +29,16 @@ for(const width of [1024,1440,1920]){
   const opened=await details.evaluate(e=>e.open);
   const metrics=await list.evaluate(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return {left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,display:s.display,zIndex:s.zIndex,visible:r.width>0&&r.height>0}});
   const inBounds=metrics.left>=-1&&metrics.right<=width+1;
+  // Keyboard sequence: first Tab must enter the visible dropdown, not skip its links.
+  await page.keyboard.press('Tab');
+  const firstLinkFocused=await list.locator('a').first().evaluate(e=>document.activeElement===e);
+  const firstLinkVisible=await list.locator('a').first().isVisible();
+  await page.keyboard.press('Shift+Tab');
+  const summaryRefocused=await summary.evaluate(e=>document.activeElement===e);
   await page.keyboard.press('Escape');
   const closed=!(await details.evaluate(e=>e.open));
   const focusReturned=await summary.evaluate(e=>document.activeElement===e);
-  const check={width,opened,closed,focusReturned,inBounds,metrics,pass:opened&&closed&&focusReturned&&inBounds&&metrics.visible};
+  const check={width,opened,closed,focusReturned,firstLinkFocused,firstLinkVisible,summaryRefocused,inBounds,metrics,pass:opened&&closed&&focusReturned&&firstLinkFocused&&firstLinkVisible&&summaryRefocused&&inBounds&&metrics.visible};
   report.menuChecks.push(check);
   console.log('MENU_CHECK: '+JSON.stringify(check));
  }catch(e){report.menuChecks.push({width,pass:false,error:String(e)});console.log('MENU_ERROR: '+width+' '+String(e));}

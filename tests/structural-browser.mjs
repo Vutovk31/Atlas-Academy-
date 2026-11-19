@@ -58,6 +58,24 @@ for(const width of [320,390,768,1024,1440,1920]){
  }catch(e){report.interactionChecks.push({width,pass:false,error:String(e)});console.log('INTERACTION_ERROR: '+width+' '+String(e));}
  finally{await page.close();}
 }
+// Non-mutating functional smoke: verify the two hero links still route to visible views.
+report.routeChecks=[];
+for(const [hash,view] of [['#mission','#view-mission'],['#map','#view-map']]){
+ const page=await browser.newPage({viewport:{width:390,height:900}});
+ try{
+  await page.goto('file://'+process.cwd()+'/preview/index.html',{waitUntil:'domcontentloaded'});
+  const link=page.locator('#view-home .hero-secondary a[href="'+hash+'"]');
+  const count=await link.count();
+  if(count!==1)throw Error('Expected exactly one home hero-secondary link to '+hash+'; found '+count);
+  await link.click();
+  await page.waitForTimeout(120);
+  const state=await page.evaluate(sel=>{const e=document.querySelector(sel);return {hash:location.hash,exists:!!e,active:!!e?.classList.contains('active'),display:e?getComputedStyle(e).display:null}},view);
+  const pass=state.hash===hash&&state.exists&&state.active&&state.display!=='none';
+  report.routeChecks.push({hash,view,pass,...state});
+  console.log('ROUTE_CHECK: '+JSON.stringify({hash,view,pass,...state}));
+ }catch(e){report.routeChecks.push({hash,view,pass:false,error:String(e)});console.log('ROUTE_ERROR: '+hash+' '+String(e));}
+ finally{await page.close();}
+}
 await browser.close();
 await writeFile('artifacts/structural/metrics.json',JSON.stringify(report,null,2));
 const failures=report.checks.filter(x=>!x.pass);
@@ -86,4 +104,4 @@ if(process.env.GITHUB_STEP_SUMMARY){
  for(const e of report.errors)lines.push('Browser error at '+e.width+'px: '+e.error.replaceAll('\n',' '));
  appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
 }
-if(failures.length||report.errors.length||report.checks.length!==24||report.menuChecks.some(x=>!x.pass)||report.interactionChecks.some(x=>!x.pass))process.exitCode=1;
+if(failures.length||report.errors.length||report.checks.length!==24||report.menuChecks.some(x=>!x.pass)||report.interactionChecks.some(x=>!x.pass)||report.routeChecks.some(x=>!x.pass))process.exitCode=1;

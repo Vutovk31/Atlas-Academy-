@@ -76,6 +76,28 @@ for(const [hash,view] of [['#mission','#view-mission'],['#map','#view-map']]){
  }catch(e){report.routeChecks.push({hash,view,pass:false,error:String(e)});console.log('ROUTE_ERROR: '+hash+' '+String(e));}
  finally{await page.close();}
 }
+// Learning journey smoke: exercise real hash navigation without changing saved progress.
+report.learningChecks=[];
+{
+ const page=await browser.newPage({viewport:{width:390,height:900}});
+ try{
+  await page.goto('file://'+process.cwd()+'/preview/index.html',{waitUntil:'domcontentloaded'});
+  const steps=[1,27,100];
+  for(const id of steps){
+   await page.evaluate(id=>{location.hash='step-'+id},id);
+   await page.waitForTimeout(150);
+   const state=await page.evaluate(()=>({hash:location.hash,visible:!!document.querySelector('#view-lesson.active')&&getComputedStyle(document.querySelector('#view-lesson')).display!=='none',bodyText:document.querySelector('#lesson-body')?.innerText?.trim().length||0}));
+   const check={kind:'lesson-route',id,...state,pass:state.hash==='#step-'+id&&state.visible&&state.bodyText>80};
+   report.learningChecks.push(check);console.log('LEARNING_CHECK: '+JSON.stringify(check));
+  }
+  await page.evaluate(()=>{location.hash='map'});
+  await page.waitForTimeout(150);
+  const map=await page.evaluate(()=>({active:!!document.querySelector('#view-map.active'),search:!!document.querySelector('#search'),levelCount:document.querySelectorAll('#home-levels > *').length}));
+  const check={kind:'curriculum',...map,pass:map.active&&map.search&&map.levelCount===10};
+  report.learningChecks.push(check);console.log('LEARNING_CHECK: '+JSON.stringify(check));
+ }catch(e){report.learningChecks.push({kind:'learning-journey',pass:false,error:String(e)});console.log('LEARNING_ERROR: '+String(e));}
+ finally{await page.close();}
+}
 await browser.close();
 await writeFile('artifacts/structural/metrics.json',JSON.stringify(report,null,2));
 const failures=report.checks.filter(x=>!x.pass);
@@ -104,4 +126,4 @@ if(process.env.GITHUB_STEP_SUMMARY){
  for(const e of report.errors)lines.push('Browser error at '+e.width+'px: '+e.error.replaceAll('\n',' '));
  appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
 }
-if(failures.length||report.errors.length||report.checks.length!==24||report.menuChecks.some(x=>!x.pass)||report.interactionChecks.some(x=>!x.pass)||report.routeChecks.some(x=>!x.pass))process.exitCode=1;
+if(failures.length||report.errors.length||report.checks.length!==24||report.menuChecks.some(x=>!x.pass)||report.interactionChecks.some(x=>!x.pass)||report.routeChecks.some(x=>!x.pass)||report.learningChecks.some(x=>!x.pass))process.exitCode=1;

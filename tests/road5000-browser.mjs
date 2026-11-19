@@ -100,7 +100,16 @@ try{
    for(const zoom of zooms){
     await p.evaluate(z=>{document.documentElement.style.zoom=String(z)},zoom);
     const metrics=await p.evaluate(()=>{const d=document.documentElement;const width=d.clientWidth;const nodes=[...document.querySelectorAll('#view-road5000 *')];const offenders=nodes.map(e=>{const r=e.getBoundingClientRect();return {el:e.tagName+(e.id?'#'+e.id:''),cls:typeof e.className==='string'?e.className.slice(0,48):'',left:Math.round(r.left),right:Math.round(r.right)}}).filter(e=>e.right>width+1||e.left< -1).slice(0,8);const scrollNodes=nodes.filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>({el:e.tagName+(e.id?'#'+e.id:''),cls:typeof e.className==='string'?e.className.slice(0,48):'',scrollWidth:e.scrollWidth,clientWidth:e.clientWidth})).sort((a,b)=>(b.scrollWidth-b.clientWidth)-(a.scrollWidth-a.clientWidth)).slice(0,8);return {scrollWidth:d.scrollWidth,clientWidth:width,offenders,scrollNodes}});
-    const check={width,zoom,delta:metrics.scrollWidth-metrics.clientWidth,pass:metrics.scrollWidth<=metrics.clientWidth,...metrics};
+    let isolation=[];
+    if(metrics.scrollWidth>metrics.clientWidth){
+     isolation=await p.evaluate(()=>{
+      const groups=['.road-hero','.road-stats','.road-progress','.road-tabs','.road-controls','.road-resultbar','.road-cards','.road-data-tools','.road-feedback','.road-disclaimer','.top','.footer'];
+      const old=document.documentElement.scrollWidth,results=[];
+      for(const selector of groups){const nodes=[...document.querySelectorAll(selector)].filter(e=>getComputedStyle(e).display!=='none');const display=nodes.map(e=>e.style.display);nodes.forEach(e=>e.style.display='none');const now=document.documentElement.scrollWidth;nodes.forEach((e,i)=>e.style.display=display[i]);results.push({selector,delta:old-now});}
+      return results.sort((a,b)=>b.delta-a.delta);
+     });
+    }
+    const check={width,zoom,delta:metrics.scrollWidth-metrics.clientWidth,pass:metrics.scrollWidth<=metrics.clientWidth,...metrics,isolation};
     report.checks.push(check);
     if(!check.pass)console.log('ROAD_OVERFLOW: '+JSON.stringify(check));
    }

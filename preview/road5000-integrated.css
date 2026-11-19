@@ -147,3 +147,10 @@
  #view-road5000 .road-filter-tools select{width:100%;min-width:0;max-width:100%}
  #view-road5000 .road-filter-tools .road-check{min-width:0;overflow-wrap:anywhere}
 }
+
+/* Chromium 320/390 at 200%: decorative cover ring contributes 81px internal
+   scroll width, while tiny columns need breakable editorial text. */
+@media(max-width:420px){
+ #view-road5000 .road-cover::after{content:none}
+ #view-road5000 .road-stat span,#view-road5000 .road-card-meta,#view-road5000 .road-route,#view-road5000 .road-tabs{overflow-wrap:anywhere}
+}

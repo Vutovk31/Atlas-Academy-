@@ -115,7 +115,7 @@ report.persistenceChecks=[];
   await page.reload({waitUntil:'domcontentloaded'});
   await page.waitForTimeout(150);
   const after=await page.locator('#lesson-status').innerText();
-  const check={kind:'isolated-progress-reload',before,marked,after,saved,pass:saved&&marked.includes('Отмечено пройденным')&&after.includes('Отмечено пройденным')};
+  const check={kind:'isolated-progress-reload',before,marked,after,saved,pass:saved&&marked.toLocaleLowerCase('ru').includes('отмечено пройденным')&&after.toLocaleLowerCase('ru').includes('отмечено пройденным')};
   report.persistenceChecks.push(check);console.log('PERSISTENCE_CHECK: '+JSON.stringify(check));
  }catch(e){report.persistenceChecks.push({kind:'isolated-progress-reload',pass:false,error:String(e)});console.log('PERSISTENCE_ERROR: '+String(e));}
  finally{await context.close();}

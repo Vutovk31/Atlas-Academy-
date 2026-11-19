@@ -108,7 +108,7 @@ report.persistenceChecks=[];
   await page.evaluate(()=>{location.hash='step-1'});
   await page.waitForTimeout(150);
   const before=await page.locator('#lesson-status').innerText();
-  if(!before.includes('Не начато'))throw Error('Expected fresh isolated profile, got '+before);
+  if(!before.toLocaleLowerCase('ru').includes('не начато'))throw Error('Expected fresh isolated profile, got '+before);
   await page.locator('#mark-done').click();
   const marked=await page.locator('#lesson-status').innerText();
   const saved=await page.evaluate(()=>localStorage.getItem('gpt-codex-atlas-academy-v24')!==null);

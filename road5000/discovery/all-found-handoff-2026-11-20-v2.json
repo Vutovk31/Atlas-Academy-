@@ -1,0 +1,2437 @@
+{
+  "schema": "road5000.discovery.handoff.v2",
+  "status": "PROVISIONAL_NOT_INTEGRATED",
+  "date": "2026-11-20",
+  "repository": "Vutovk31/Atlas-Academy-",
+  "branch": "road5000/discovery-all-found-20261120",
+  "provenance_sources": [
+    {
+      "file": "catalog-merge-urls-2026-11-20.json",
+      "entries": 82
+    },
+    {
+      "file": "staging-2026-11-20-cycle76.json",
+      "entries": 17
+    },
+    {
+      "file": "staging-2026-11-20-cycle77.json",
+      "entries": 11
+    },
+    {
+      "file": "staging-2026-11-20-cycle78.json",
+      "entries": 19
+    },
+    {
+      "file": "staging-2026-11-20-cycle79.json",
+      "entries": 11
+    },
+    {
+      "file": "stanford-cs329a-2026-11-20.json",
+      "entries": 2
+    },
+    {
+      "file": "staging-2026-11-20-harvard-cs2881.json",
+      "entries": 5
+    }
+  ],
+  "raw_entries": 147,
+  "valid_url_entries": 147,
+  "unique_staging_urls": 138,
+  "duplicate_staging_entries": 9,
+  "unresolved_urls": 0,
+  "baseline_dedupe": "NOT VERIFIED",
+  "canonical_dedupe": "NOT VERIFIED",
+  "accepted": 0,
+  "published": 0,
+  "site_build": "NOT RUN",
+  "ui_smoke": "NOT RUN",
+  "ci": "NOT VERIFIED",
+  "note": "Supersedes erroneous v1 handoff; no main or canonical changes",
+  "items": [
+    {
+      "url": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+      "platform_video_key": "rutube:46a9ff9f3fc8a0c0ed0d30bd76173058",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/c0313236ea088afd68edb4aa1a7d6352/",
+      "platform_video_key": "rutube:c0313236ea088afd68edb4aa1a7d6352",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/f1505d5933aef47c3cfef65f31cb3230/",
+      "platform_video_key": "rutube:f1505d5933aef47c3cfef65f31cb3230",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/f4299ee2a1fec62132443a137f093f73/",
+      "platform_video_key": "rutube:f4299ee2a1fec62132443a137f093f73",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/6dedb404fe410e7de4e93c90f944df54/",
+      "platform_video_key": "rutube:6dedb404fe410e7de4e93c90f944df54",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/37fb9629254b7fcc88f8212c1b779dbd/",
+      "platform_video_key": "rutube:37fb9629254b7fcc88f8212c1b779dbd",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/d13e23f29bb44030c526ea50fbcf2896/",
+      "platform_video_key": "rutube:d13e23f29bb44030c526ea50fbcf2896",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/7b19b15519a9c56b1f76af61ef2ec516/",
+      "platform_video_key": "rutube:7b19b15519a9c56b1f76af61ef2ec516",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/dfe2b7c7c6611b0c6236b576fbbbe304/",
+      "platform_video_key": "rutube:dfe2b7c7c6611b0c6236b576fbbbe304",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/4f3a10a786419e100fb6ece57c2dad9a/",
+      "platform_video_key": "rutube:4f3a10a786419e100fb6ece57c2dad9a",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e/",
+      "platform_video_key": "https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/7cb3b14593788bf23bf4b3b86cdd11d3/",
+      "platform_video_key": "rutube:7cb3b14593788bf23bf4b3b86cdd11d3",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/fdf0c28c6070e32cbd86c3b1863988c1/",
+      "platform_video_key": "rutube:fdf0c28c6070e32cbd86c3b1863988c1",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/2b57af85c45166425ce131746bc0821d/",
+      "platform_video_key": "rutube:2b57af85c45166425ce131746bc0821d",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/6fd4a9bb1d053b056d73791ed59413ff/",
+      "platform_video_key": "rutube:6fd4a9bb1d053b056d73791ed59413ff",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/94de39457721ca31bd8111549371f3c6/",
+      "platform_video_key": "rutube:94de39457721ca31bd8111549371f3c6",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/3f2c6cc71bd7b0a756e58b3237bcce14/",
+      "platform_video_key": "rutube:3f2c6cc71bd7b0a756e58b3237bcce14",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/bd7a5771ebdff9d71507142588bba360/",
+      "platform_video_key": "rutube:bd7a5771ebdff9d71507142588bba360",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/3c8f783cec13209fc1a890801ebc45af/",
+      "platform_video_key": "rutube:3c8f783cec13209fc1a890801ebc45af",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/bcae70bd99944c297373a95443072812/",
+      "platform_video_key": "rutube:bcae70bd99944c297373a95443072812",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/95989ee6865c72143f8b1532bf1bee26/",
+      "platform_video_key": "rutube:95989ee6865c72143f8b1532bf1bee26",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BspDBzAmd0g",
+      "platform_video_key": "youtube:BspDBzAmd0g",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/75754a360a9122c195b8a41bf26e77e4/",
+      "platform_video_key": "rutube:75754a360a9122c195b8a41bf26e77e4",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/46288efa644fe2bdf0d8be0f8b7ee7fd/",
+      "platform_video_key": "rutube:46288efa644fe2bdf0d8be0f8b7ee7fd",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/9209eebb62ba5df7f6ef60962aca5fba/",
+      "platform_video_key": "rutube:9209eebb62ba5df7f6ef60962aca5fba",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/528589b416592d670cf908681bbbe116/",
+      "platform_video_key": "rutube:528589b416592d670cf908681bbbe116",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/96ef19141f04dbb5b1e6ffb2fdd9bfe7/",
+      "platform_video_key": "rutube:96ef19141f04dbb5b1e6ffb2fdd9bfe7",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/2c2d0bda24b7af56e0a6c4d4a310e041/",
+      "platform_video_key": "rutube:2c2d0bda24b7af56e0a6c4d4a310e041",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/b7c628fafd9c2e37c17bea0fa0d101c4/",
+      "platform_video_key": "rutube:b7c628fafd9c2e37c17bea0fa0d101c4",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/70da312995d1501fd6b235f8374d2104/",
+      "platform_video_key": "rutube:70da312995d1501fd6b235f8374d2104",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/efef0bd4dcb79a795fa6aa1c3dfdff86/",
+      "platform_video_key": "rutube:efef0bd4dcb79a795fa6aa1c3dfdff86",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/af58b097d525e93ab7c2f2255cd77967/",
+      "platform_video_key": "rutube:af58b097d525e93ab7c2f2255cd77967",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/d3077632cb46b0411426b23eb8eb1133/",
+      "platform_video_key": "rutube:d3077632cb46b0411426b23eb8eb1133",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/7895b518da84091f26c1e648a78b6538/",
+      "platform_video_key": "rutube:7895b518da84091f26c1e648a78b6538",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/1759b0c70715cf659ad15e640abb831a/",
+      "platform_video_key": "rutube:1759b0c70715cf659ad15e640abb831a",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/e3e6ebc34aeb64ea1f686517cd27901d/",
+      "platform_video_key": "rutube:e3e6ebc34aeb64ea1f686517cd27901d",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/721d26f74ca5bdc7357593d2c7386087/",
+      "platform_video_key": "rutube:721d26f74ca5bdc7357593d2c7386087",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/2148617bc118fd128019a29a1bdfb346/",
+      "platform_video_key": "rutube:2148617bc118fd128019a29a1bdfb346",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/794006e4b241a3e0e3634d0bfbc651c5/",
+      "platform_video_key": "rutube:794006e4b241a3e0e3634d0bfbc651c5",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/fadfc51d2494ea881ab4023bb2360006/",
+      "platform_video_key": "rutube:fadfc51d2494ea881ab4023bb2360006",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/b824c0c24d035445da5e7fe2f3876624/",
+      "platform_video_key": "rutube:b824c0c24d035445da5e7fe2f3876624",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/3feffb657ed3047f0903da0ed17302f3/",
+      "platform_video_key": "rutube:3feffb657ed3047f0903da0ed17302f3",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/effb983161a092481b3aa8c1b336f3e1/",
+      "platform_video_key": "rutube:effb983161a092481b3aa8c1b336f3e1",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/3f5cdf260df59e5452b214fb9a8a59e9/",
+      "platform_video_key": "rutube:3f5cdf260df59e5452b214fb9a8a59e9",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/f258815b8231fc851a138fd6dc29b214/",
+      "platform_video_key": "rutube:f258815b8231fc851a138fd6dc29b214",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/3718d1309421bcc66460a0eb7ca76e8e/",
+      "platform_video_key": "rutube:3718d1309421bcc66460a0eb7ca76e8e",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/176bab54eebee380bdf1bc9a4cbe1dc3/",
+      "platform_video_key": "rutube:176bab54eebee380bdf1bc9a4cbe1dc3",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/c03f4b2266be549cfa659759d86e0441/",
+      "platform_video_key": "rutube:c03f4b2266be549cfa659759d86e0441",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/49d7a645ffd1a53e69b30cef2b67a056/",
+      "platform_video_key": "rutube:49d7a645ffd1a53e69b30cef2b67a056",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/f6cf8a550f2ca562ce65d119684c1608/",
+      "platform_video_key": "rutube:f6cf8a550f2ca562ce65d119684c1608",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/c1843c67b83142f496fd351827a0f188/",
+      "platform_video_key": "rutube:c1843c67b83142f496fd351827a0f188",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/9a7b0613422d6ae267dc8e6dba7e07db/",
+      "platform_video_key": "rutube:9a7b0613422d6ae267dc8e6dba7e07db",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/842efc7c7d44ae51903c2cd2c59cab64/",
+      "platform_video_key": "rutube:842efc7c7d44ae51903c2cd2c59cab64",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/4246052548509a0fb929cc5828e8588a/",
+      "platform_video_key": "rutube:4246052548509a0fb929cc5828e8588a",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/fe6cde6a435cce4f1b7ad48a44478316/",
+      "platform_video_key": "rutube:fe6cde6a435cce4f1b7ad48a44478316",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/b8300e558d9bc24cc224d55b9b646c0d/",
+      "platform_video_key": "rutube:b8300e558d9bc24cc224d55b9b646c0d",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/7f6a7e609ad69cbc36fdea21a10d3cb5/",
+      "platform_video_key": "rutube:7f6a7e609ad69cbc36fdea21a10d3cb5",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/d3aa13f38ba9137cca2b3568d1b73550/",
+      "platform_video_key": "rutube:d3aa13f38ba9137cca2b3568d1b73550",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/287f935faffb2140f333293069be6fa9/",
+      "platform_video_key": "rutube:287f935faffb2140f333293069be6fa9",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/ac6ac7a1dfc97a959f447cf89427503a/",
+      "platform_video_key": "rutube:ac6ac7a1dfc97a959f447cf89427503a",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/d80d93d1295c8381eaed5b0fd077ec86/",
+      "platform_video_key": "rutube:d80d93d1295c8381eaed5b0fd077ec86",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/da34df592bbd3abe5bb407d844379fcb/",
+      "platform_video_key": "rutube:da34df592bbd3abe5bb407d844379fcb",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/a9d869a500d38ef55cb5126ac9e74b78/",
+      "platform_video_key": "rutube:a9d869a500d38ef55cb5126ac9e74b78",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/b04445880669739c649150ecb0e94c4d/",
+      "platform_video_key": "rutube:b04445880669739c649150ecb0e94c4d",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
+      "platform_video_key": "rutube:517c7782affdae115b6de9525b1fe177",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/2c8b0938a00f340915311ce5987192ab/",
+      "platform_video_key": "rutube:2c8b0938a00f340915311ce5987192ab",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
+      "platform_video_key": "rutube:4ac5b54def244d0d1d561d43057ed15a",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
+      "platform_video_key": "rutube:024a7bd92f3cffd6749b54e731a4c8c8",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
+      "platform_video_key": "rutube:64d2e9a709bf311080fccac5a7a04ea4",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/8d4ed18828910f59243640326da7ed04/",
+      "platform_video_key": "rutube:8d4ed18828910f59243640326da7ed04",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/f33cf2556b5eed3d58a870a86266276e/",
+      "platform_video_key": "rutube:f33cf2556b5eed3d58a870a86266276e",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/5e2a8937b69a039391350f67401bc223/",
+      "platform_video_key": "rutube:5e2a8937b69a039391350f67401bc223",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
+      "platform_video_key": "rutube:07da081f4819acb5c45501ebdf3567ef",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/481662d805d312f76865862b0be852ee/",
+      "platform_video_key": "rutube:481662d805d312f76865862b0be852ee",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/fab9c210143ae6489c3aa324172ba31e/",
+      "platform_video_key": "rutube:fab9c210143ae6489c3aa324172ba31e",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/27d07afac88d61905d15b3a476b1b83a/",
+      "platform_video_key": "rutube:27d07afac88d61905d15b3a476b1b83a",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/2e03cbaf9c43583f1630d64a0d7fe0c7/",
+      "platform_video_key": "rutube:2e03cbaf9c43583f1630d64a0d7fe0c7",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+      "platform_video_key": "rutube:53455dac19655ffff63c34f87c3d4009",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/f8f79b097269afdb08e2d184b26f0bdd/",
+      "platform_video_key": "rutube:f8f79b097269afdb08e2d184b26f0bdd",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/1b549cb7b5ae83509e3c6ec8edffa26f/",
+      "platform_video_key": "rutube:1b549cb7b5ae83509e3c6ec8edffa26f",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+      "platform_video_key": "rutube:2a55da78983c76a6fcfbfb324313fc4b",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/c41fa2d46fbf14e0cdb75d48b578b6d6/",
+      "platform_video_key": "rutube:c41fa2d46fbf14e0cdb75d48b578b6d6",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "metadata": null
+    },
+    {
+      "url": "https://rutube.ru/video/a0184793e366ea045e4febcc350e13c3/",
+      "platform_video_key": "rutube:a0184793e366ea045e4febcc350e13c3",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "a0184793e366ea045e4febcc350e13c3",
+        "url": "https://rutube.ru/video/a0184793e366ea045e4febcc350e13c3/",
+        "title": "Изучи 80% Claude Code за 36 минут",
+        "author": "marketograf",
+        "duration": "00:35:42",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "AI",
+        "difficulty_assessment": 2,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/4f72c837e3c0b3f7efde70f1b8d840bb/",
+      "platform_video_key": "rutube:4f72c837e3c0b3f7efde70f1b8d840bb",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "4f72c837e3c0b3f7efde70f1b8d840bb",
+        "url": "https://rutube.ru/video/4f72c837e3c0b3f7efde70f1b8d840bb/",
+        "title": "AI-агенты в React-разработке: Claude Code + Pencil.dev",
+        "author": "PurpleSchool",
+        "duration": "00:40:54",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "programming",
+        "difficulty_assessment": 4,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/bbc75987f9a21169eb901beaf22f0d22/",
+      "platform_video_key": "rutube:bbc75987f9a21169eb901beaf22f0d22",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "bbc75987f9a21169eb901beaf22f0d22",
+        "url": "https://rutube.ru/video/bbc75987f9a21169eb901beaf22f0d22/",
+        "title": "Оптимизация запросов 1С с ИИ — Claude Code",
+        "author": "xAdmin",
+        "duration": "01:31:41",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "engineering",
+        "difficulty_assessment": 4,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/5c19c4aed2a4950d2ebd50a0700ef1b9/",
+      "platform_video_key": "rutube:5c19c4aed2a4950d2ebd50a0700ef1b9",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "5c19c4aed2a4950d2ebd50a0700ef1b9",
+        "url": "https://rutube.ru/video/5c19c4aed2a4950d2ebd50a0700ef1b9/",
+        "title": "Dynamic Workflows в Claude Code",
+        "author": "Sukhov_Live_AI",
+        "duration": "00:13:55",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "AI",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/74f11add72687708d52a20d1cd42779f/",
+      "platform_video_key": "rutube:74f11add72687708d52a20d1cd42779f",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "74f11add72687708d52a20d1cd42779f",
+        "url": "https://rutube.ru/video/74f11add72687708d52a20d1cd42779f/",
+        "title": "Нейросети для риелторов, строителей и застройщиков",
+        "author": "marketograf",
+        "duration": "00:29:42",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "business",
+        "difficulty_assessment": 2,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/a943af2a9477233b47a457e3b84a28ea/",
+      "platform_video_key": "rutube:a943af2a9477233b47a457e3b84a28ea",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json",
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "a943af2a9477233b47a457e3b84a28ea",
+        "url": "https://rutube.ru/video/a943af2a9477233b47a457e3b84a28ea/",
+        "title": "Контекстное окно Claude Code / Antigravity / Codex",
+        "author": "Острая Прошивка",
+        "duration": "00:23:50",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "AI",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/aa9e20f7e4e2174172a2edf3904d830b/",
+      "platform_video_key": "rutube:aa9e20f7e4e2174172a2edf3904d830b",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "aa9e20f7e4e2174172a2edf3904d830b",
+        "url": "https://rutube.ru/video/aa9e20f7e4e2174172a2edf3904d830b/",
+        "title": "Бесплатный курс Claude Code для новичков — урок 1",
+        "author": "Марк Николаев",
+        "duration": "00:57:23",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "programming",
+        "difficulty_assessment": 2,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/d0410763ce4069f34491f5f570f71527/",
+      "platform_video_key": "rutube:d0410763ce4069f34491f5f570f71527",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "d0410763ce4069f34491f5f570f71527",
+        "url": "https://rutube.ru/video/d0410763ce4069f34491f5f570f71527/",
+        "title": "N8N, AI-агенты и вайб-кодинг — будущее автоматизации",
+        "author": "Агатов Борис",
+        "duration": "00:17:34",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "business",
+        "difficulty_assessment": 2,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/46fbb9864692b7090cc8b4f9b364d799/",
+      "platform_video_key": "rutube:46fbb9864692b7090cc8b4f9b364d799",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "46fbb9864692b7090cc8b4f9b364d799",
+        "url": "https://rutube.ru/video/46fbb9864692b7090cc8b4f9b364d799/",
+        "title": "Как AI-агенты меняют бизнес быстрее, чем ChatGPT",
+        "author": "Агатов Борис",
+        "duration": "01:02:44",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "business",
+        "difficulty_assessment": 2,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/3533f54438cb15cccb0ccfd8d233d0ec/",
+      "platform_video_key": "rutube:3533f54438cb15cccb0ccfd8d233d0ec",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "3533f54438cb15cccb0ccfd8d233d0ec",
+        "url": "https://rutube.ru/video/3533f54438cb15cccb0ccfd8d233d0ec/",
+        "title": "Практика #3 RAG: продвинутые техники",
+        "author": "Технический университет",
+        "duration": "01:54:52",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "AI",
+        "difficulty_assessment": 4,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/a2d9429d92d620ee7c1d60fe02b0cc55/",
+      "platform_video_key": "rutube:a2d9429d92d620ee7c1d60fe02b0cc55",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "a2d9429d92d620ee7c1d60fe02b0cc55",
+        "url": "https://rutube.ru/video/a2d9429d92d620ee7c1d60fe02b0cc55/",
+        "title": "Архитектура на естественном языке",
+        "author": "justAdmin83",
+        "duration": "00:43:24",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "engineering",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/e4c04208f251ce2a3b3cf8dd0af625df/",
+      "platform_video_key": "rutube:e4c04208f251ce2a3b3cf8dd0af625df",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "e4c04208f251ce2a3b3cf8dd0af625df",
+        "url": "https://rutube.ru/video/e4c04208f251ce2a3b3cf8dd0af625df/",
+        "title": "RAG на 1С:Элементе: от документа к ответу LLM",
+        "author": "Александр Бабинок",
+        "duration": "01:08:24",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "programming",
+        "difficulty_assessment": 4,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/ffcec2d7d8f1bf6ca4a3cb0fd9a0158f/",
+      "platform_video_key": "rutube:ffcec2d7d8f1bf6ca4a3cb0fd9a0158f",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "ffcec2d7d8f1bf6ca4a3cb0fd9a0158f",
+        "url": "https://rutube.ru/video/ffcec2d7d8f1bf6ca4a3cb0fd9a0158f/",
+        "title": "ИИ-агент n8n: парсинг конкурентов и Reels",
+        "author": "Владимир Сухов | AI",
+        "duration": "00:53:15",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "marketing",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/e40b1d1bf1db955bd3429c041507f922/",
+      "platform_video_key": "rutube:e40b1d1bf1db955bd3429c041507f922",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "e40b1d1bf1db955bd3429c041507f922",
+        "url": "https://rutube.ru/video/e40b1d1bf1db955bd3429c041507f922/",
+        "title": "Почему AI-агентам нужны Skills, RAG и MCP",
+        "author": "AI Практика Pro",
+        "duration": "00:12:45",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "AI",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/435455c945068da07bca1b7686995cf4/",
+      "platform_video_key": "rutube:435455c945068da07bca1b7686995cf4",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "435455c945068da07bca1b7686995cf4",
+        "url": "https://rutube.ru/video/435455c945068da07bca1b7686995cf4/",
+        "title": "HIL-тестирование, MCP и ИИ-агенты в энергетике",
+        "author": "Центр НТИ МЭИ",
+        "duration": "00:54:32",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "engineering",
+        "difficulty_assessment": 4,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/4bf3178d61407b2a9ee05362fb3f6bee/",
+      "platform_video_key": "rutube:4bf3178d61407b2a9ee05362fb3f6bee",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "4bf3178d61407b2a9ee05362fb3f6bee",
+        "url": "https://rutube.ru/video/4bf3178d61407b2a9ee05362fb3f6bee/",
+        "title": "ИИ-агенты: экономика и стоимость токенов",
+        "author": "Кибер-Миша",
+        "duration": "00:43:32",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "business",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/6914de1d52cbbb82d7f166bfbe43c847/",
+      "platform_video_key": "rutube:6914de1d52cbbb82d7f166bfbe43c847",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "6914de1d52cbbb82d7f166bfbe43c847",
+        "url": "https://rutube.ru/video/6914de1d52cbbb82d7f166bfbe43c847/",
+        "title": "Практика #1 No-code старт: локальные модели",
+        "author": "Бытовая археология",
+        "duration": "01:36:09",
+        "language": "ru",
+        "language_evidence": "Russian title and description in indexed video page; audio not verified",
+        "primary_topic": "AI",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "direct_link_status": "indexed",
+        "anonymous_playback_verified": false,
+        "rights_status": "unknown; external link only",
+        "audio_for_driving": "not assessed",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified_from_search",
+        "accepted": false,
+        "published": false,
+        "provenance": "web search indexed RUTUBE page 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/df8e451ae62db75950994b3235278e8f/",
+      "platform_video_key": "rutube:df8e451ae62db75950994b3235278e8f",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "df8e451ae62db75950994b3235278e8f",
+        "url": "https://rutube.ru/video/df8e451ae62db75950994b3235278e8f/",
+        "title": "ИИ-агенты и RAG-агенты в бизнесе",
+        "author": "Борис Агатов",
+        "duration": "00:58:06",
+        "primary_topic": "business",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/d8ba86e84319a13a0ab16a02f6131d56/",
+      "platform_video_key": "rutube:d8ba86e84319a13a0ab16a02f6131d56",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "d8ba86e84319a13a0ab16a02f6131d56",
+        "url": "https://rutube.ru/video/d8ba86e84319a13a0ab16a02f6131d56/",
+        "title": "Как строить RAG-агента правильно: от кода до оценки качества",
+        "author": "AI.Dialogs",
+        "duration": "00:59:36",
+        "primary_topic": "artificial_intelligence",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/f5362b9b849bf19111ed468b837493ed/",
+      "platform_video_key": "rutube:f5362b9b849bf19111ed468b837493ed",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "f5362b9b849bf19111ed468b837493ed",
+        "url": "https://rutube.ru/video/f5362b9b849bf19111ed468b837493ed/",
+        "title": "LangGraph: строим мультиагентные системы с LLM",
+        "author": "Технический бар",
+        "duration": "00:50:00",
+        "primary_topic": "programming",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/3917d2139a3612d779099505c1acd406/",
+      "platform_video_key": "rutube:3917d2139a3612d779099505c1acd406",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json",
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "3917d2139a3612d779099505c1acd406",
+        "url": "https://rutube.ru/video/3917d2139a3612d779099505c1acd406/",
+        "title": "Введение в AI Agents на базе LangGraph",
+        "author": "Бытовые волшебники",
+        "duration": "01:35:53",
+        "primary_topic": "artificial_intelligence",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/20361708ed9f053c27371816a41ffd8a/",
+      "platform_video_key": "rutube:20361708ed9f053c27371816a41ffd8a",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "20361708ed9f053c27371816a41ffd8a",
+        "url": "https://rutube.ru/video/20361708ed9f053c27371816a41ffd8a/",
+        "title": "AEO-SEO-GEO AI мультиагентный пайплайн",
+        "author": "Пишем Скрипты",
+        "duration": "00:15:28",
+        "primary_topic": "marketing",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/5ff647bff20f54c61ae2d80b0dcc899c/",
+      "platform_video_key": "rutube:5ff647bff20f54c61ae2d80b0dcc899c",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "5ff647bff20f54c61ae2d80b0dcc899c",
+        "url": "https://rutube.ru/video/5ff647bff20f54c61ae2d80b0dcc899c/",
+        "title": "ИИ в 1С: оптимизация контекста с Code Index",
+        "author": "Ремонтные гениальности",
+        "duration": "01:32:59",
+        "primary_topic": "engineering",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/7f8d393b577944b87cf6190161eebf4a/",
+      "platform_video_key": "rutube:7f8d393b577944b87cf6190161eebf4a",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "7f8d393b577944b87cf6190161eebf4a",
+        "url": "https://rutube.ru/video/7f8d393b577944b87cf6190161eebf4a/",
+        "title": "Как MCP делает LLM умнее: память, файлы и интернет",
+        "author": "Техническая волшебница",
+        "duration": "00:25:08",
+        "primary_topic": "artificial_intelligence",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/079e556d6735eec14214379cf708dd19/",
+      "platform_video_key": "rutube:079e556d6735eec14214379cf708dd19",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json",
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "079e556d6735eec14214379cf708dd19",
+        "url": "https://rutube.ru/video/079e556d6735eec14214379cf708dd19/",
+        "title": "От Junior до Senior: ML/AI роадмап",
+        "author": "Ремонтный куб",
+        "duration": "00:18:16",
+        "primary_topic": "career",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/e56a78b8dc985b61eb7766ac58ee7558/",
+      "platform_video_key": "rutube:e56a78b8dc985b61eb7766ac58ee7558",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "e56a78b8dc985b61eb7766ac58ee7558",
+        "url": "https://rutube.ru/video/e56a78b8dc985b61eb7766ac58ee7558/",
+        "title": "Wordstat + ChatGPT MCP-агент: семантическое ядро",
+        "author": "Нейросети для работы и бизнеса / Ковчег",
+        "duration": "00:26:35",
+        "primary_topic": "marketing",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/8fc464be0772d1690d794fad52726b9f/",
+      "platform_video_key": "rutube:8fc464be0772d1690d794fad52726b9f",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json",
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "8fc464be0772d1690d794fad52726b9f",
+        "url": "https://rutube.ru/video/8fc464be0772d1690d794fad52726b9f/",
+        "title": "Microsoft Foundry: технический обзор ИИ-экосистемы",
+        "author": "В мире Утилиты",
+        "duration": "00:07:19",
+        "primary_topic": "engineering",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/a9bd7c1429ce0f1464b2684241e6e41d/",
+      "platform_video_key": "rutube:a9bd7c1429ce0f1464b2684241e6e41d",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json",
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "platform": "rutube",
+        "video_id": "a9bd7c1429ce0f1464b2684241e6e41d",
+        "url": "https://rutube.ru/video/a9bd7c1429ce0f1464b2684241e6e41d/",
+        "title": "Мультиагентные системы для решения сложных задач",
+        "author": "AI.Dialogs",
+        "duration": "00:35:44",
+        "primary_topic": "artificial_intelligence",
+        "language": "ru (indexed page; audio not verified)",
+        "difficulty_assessment": 3,
+        "format": "educational video",
+        "why_useful": "Technical or applied learning relevant to Atlas Academy",
+        "driving_audio_assessment": "not tested",
+        "metadata_verified": true,
+        "anonymous_playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/3225f3c93fd9641a0bb7717df4ac08e9/",
+      "platform_video_key": "rutube:3225f3c93fd9641a0bb7717df4ac08e9",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json",
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/3225f3c93fd9641a0bb7717df4ac08e9/",
+        "platform": "rutube",
+        "video_id": "3225f3c93fd9641a0bb7717df4ac08e9",
+        "title": "Pi Coding Agent + Archon: AI coding workflow",
+        "author": "AI Практика Pro",
+        "duration": "00:18:08",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "programming"
+        ],
+        "primary_topic": "programming",
+        "priority": "P1",
+        "difficulty_assessment": 3,
+        "format": "video",
+        "why_useful": "Pi and Archon workflow",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/05e650e745ee4bd3a34d7dbbec9f5e82/",
+      "platform_video_key": "rutube:05e650e745ee4bd3a34d7dbbec9f5e82",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json",
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/05e650e745ee4bd3a34d7dbbec9f5e82/",
+        "platform": "rutube",
+        "video_id": "05e650e745ee4bd3a34d7dbbec9f5e82",
+        "title": "6 команд для ИИ-агентов: память и контекст",
+        "author": "Igor Zuevich",
+        "duration": "00:16:32",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "artificial_intelligence"
+        ],
+        "primary_topic": "artificial_intelligence",
+        "priority": "P1",
+        "difficulty_assessment": 2,
+        "format": "video",
+        "why_useful": "Agent memory and checkpoints",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/d8fa3e0820abd27d83ed542f9aec60d2/",
+      "platform_video_key": "rutube:d8fa3e0820abd27d83ed542f9aec60d2",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json",
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/d8fa3e0820abd27d83ed542f9aec60d2/",
+        "platform": "rutube",
+        "video_id": "d8fa3e0820abd27d83ed542f9aec60d2",
+        "title": "Obsidian + Claude Code: агент-библиотекарь",
+        "author": "Igor Zuevich",
+        "duration": "00:20:26",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "artificial_intelligence"
+        ],
+        "primary_topic": "artificial_intelligence",
+        "priority": "P1",
+        "difficulty_assessment": 3,
+        "format": "video",
+        "why_useful": "Knowledge and context organization",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/1114d58d2f2e4c952586e51fcf3cbb10/",
+      "platform_video_key": "rutube:1114d58d2f2e4c952586e51fcf3cbb10",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json",
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/1114d58d2f2e4c952586e51fcf3cbb10/",
+        "platform": "rutube",
+        "video_id": "1114d58d2f2e4c952586e51fcf3cbb10",
+        "title": "Agent Teams в Claude Code",
+        "author": "Igor Zuevich",
+        "duration": "00:21:04",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "engineering"
+        ],
+        "primary_topic": "engineering",
+        "priority": "P1",
+        "difficulty_assessment": 3,
+        "format": "video",
+        "why_useful": "Multi-agent orchestration",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/971ca8ccd15eb71ba53bfa8668544fff/",
+      "platform_video_key": "rutube:971ca8ccd15eb71ba53bfa8668544fff",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/971ca8ccd15eb71ba53bfa8668544fff/",
+        "platform": "rutube",
+        "video_id": "971ca8ccd15eb71ba53bfa8668544fff",
+        "title": "Открытая лекция по Context Engineering",
+        "author": "Паша и Апдейт",
+        "duration": "02:25:10",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "engineering"
+        ],
+        "primary_topic": "engineering",
+        "priority": "P1",
+        "difficulty_assessment": 5,
+        "format": "lecture_or_webinar",
+        "why_useful": "Deep context, cache and agent loops",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/804c09efbe3612c4a65c36a1f3d780a8/",
+      "platform_video_key": "rutube:804c09efbe3612c4a65c36a1f3d780a8",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/804c09efbe3612c4a65c36a1f3d780a8/",
+        "platform": "rutube",
+        "video_id": "804c09efbe3612c4a65c36a1f3d780a8",
+        "title": "Вайб-кодинг в CRM-решениях",
+        "author": "Ингруппа",
+        "duration": "01:53:48",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "business"
+        ],
+        "primary_topic": "business",
+        "priority": "P2",
+        "difficulty_assessment": 3,
+        "format": "lecture_or_webinar",
+        "why_useful": "AI implementation in CRM",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/b016b19e071086bf5998b0da291075e8/",
+      "platform_video_key": "rutube:b016b19e071086bf5998b0da291075e8",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/b016b19e071086bf5998b0da291075e8/",
+        "platform": "rutube",
+        "video_id": "b016b19e071086bf5998b0da291075e8",
+        "title": "Полный курс LangGraph для начинающих",
+        "author": "Kitsune",
+        "duration": "03:09:24",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "programming"
+        ],
+        "primary_topic": "programming",
+        "priority": "P1",
+        "difficulty_assessment": 4,
+        "format": "lecture_or_webinar",
+        "why_useful": "LangGraph Python course",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/77bd09fa8c126a48fd61b4b076c1ab6b/",
+      "platform_video_key": "rutube:77bd09fa8c126a48fd61b4b076c1ab6b",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/77bd09fa8c126a48fd61b4b076c1ab6b/",
+        "platform": "rutube",
+        "video_id": "77bd09fa8c126a48fd61b4b076c1ab6b",
+        "title": "Карьера в эпоху ИИ — ODS",
+        "author": "Гармоничное сочетание",
+        "duration": "01:58:28",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "career_productivity"
+        ],
+        "primary_topic": "career_productivity",
+        "priority": "P2",
+        "difficulty_assessment": 3,
+        "format": "lecture_or_webinar",
+        "why_useful": "Career strategy for AI",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/0900da7438f3441afee3cc267a7364a2/",
+      "platform_video_key": "rutube:0900da7438f3441afee3cc267a7364a2",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/0900da7438f3441afee3cc267a7364a2/",
+        "platform": "rutube",
+        "video_id": "0900da7438f3441afee3cc267a7364a2",
+        "title": "CrewAI: полный курс",
+        "author": "Электронная хирургия",
+        "duration": "01:09:51",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "programming"
+        ],
+        "primary_topic": "programming",
+        "priority": "P1",
+        "difficulty_assessment": 4,
+        "format": "lecture_or_webinar",
+        "why_useful": "CrewAI agent orchestration",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/a053caf4eb3eade0a70f588b025556c9/",
+      "platform_video_key": "rutube:a053caf4eb3eade0a70f588b025556c9",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/a053caf4eb3eade0a70f588b025556c9/",
+        "platform": "rutube",
+        "video_id": "a053caf4eb3eade0a70f588b025556c9",
+        "title": "Context Engineering и Context Rot",
+        "author": "Ремонтные гениальные идеи",
+        "duration": "00:10:52",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "artificial_intelligence"
+        ],
+        "primary_topic": "artificial_intelligence",
+        "priority": "P1",
+        "difficulty_assessment": 3,
+        "format": "video",
+        "why_useful": "Context management",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/c38d6074a388e0331b24dfa7ecff54a0/",
+      "platform_video_key": "rutube:c38d6074a388e0331b24dfa7ecff54a0",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/c38d6074a388e0331b24dfa7ecff54a0/",
+        "platform": "rutube",
+        "video_id": "c38d6074a388e0331b24dfa7ecff54a0",
+        "title": "AI Mindset: экспертно об ИИ и автоматизации",
+        "author": "Юниверс Дата",
+        "duration": "00:40:22",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "critical_thinking"
+        ],
+        "primary_topic": "critical_thinking",
+        "priority": "P2",
+        "difficulty_assessment": 3,
+        "format": "video",
+        "why_useful": "AI mindset and engineering discipline",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/b2957145ea931f58a0f5fbe1de485598/",
+      "platform_video_key": "rutube:b2957145ea931f58a0f5fbe1de485598",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/b2957145ea931f58a0f5fbe1de485598/",
+        "platform": "rutube",
+        "video_id": "b2957145ea931f58a0f5fbe1de485598",
+        "title": "Claude Code в разработке 1С: практический опыт",
+        "author": "ПРАКТИКА ИИ-БИЗНЕСА Алексея Кудинова",
+        "duration": "01:06:13",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "engineering"
+        ],
+        "primary_topic": "engineering",
+        "priority": "P1",
+        "difficulty_assessment": 4,
+        "format": "lecture_or_webinar",
+        "why_useful": "Project skills and agent orchestration",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/2edb093922599d17912659987de94fcc/",
+      "platform_video_key": "rutube:2edb093922599d17912659987de94fcc",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/2edb093922599d17912659987de94fcc/",
+        "platform": "rutube",
+        "video_id": "2edb093922599d17912659987de94fcc",
+        "title": "Промпт- и контекст-инжиниринг в 2026",
+        "author": "Уголок Апдейта",
+        "duration": "00:25:36",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "artificial_intelligence"
+        ],
+        "primary_topic": "artificial_intelligence",
+        "priority": "P1",
+        "difficulty_assessment": 2,
+        "format": "video",
+        "why_useful": "Harness and context concepts",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/fd40d7f9b152e6de918ae6fd64a7ce51/",
+      "platform_video_key": "rutube:fd40d7f9b152e6de918ae6fd64a7ce51",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/fd40d7f9b152e6de918ae6fd64a7ce51/",
+        "platform": "rutube",
+        "video_id": "fd40d7f9b152e6de918ae6fd64a7ce51",
+        "title": "Как сделать промпт-инжиниринг навыком сотрудника",
+        "author": "TEAMLY",
+        "duration": "00:12:43",
+        "language_evidence": "Russian title and description on indexed RUTUBE page; audio not independently checked",
+        "language": "ru_probable",
+        "topics": [
+          "management"
+        ],
+        "primary_topic": "management",
+        "priority": "P2",
+        "difficulty_assessment": 2,
+        "format": "video",
+        "why_useful": "Corporate AI education",
+        "audio_for_driving": "unverified; likely requires screen for practical examples",
+        "direct_link_status": "indexed_public_page",
+        "anonymous_playback_verified": false,
+        "views": null,
+        "likes": null,
+        "rights": "unknown",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "provenance": "Public RUTUBE indexed page, web search 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/",
+      "platform_video_key": "rutube:886d89904a7a2179f88e81fa03e18efb",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/",
+        "platform": "rutube",
+        "video_id": "886d89904a7a2179f88e81fa03e18efb",
+        "title": "Мозг + компьютер",
+        "language": "ru",
+        "language_evidence": "Russian indexed page title/description",
+        "primary_topic": "neuroscience",
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "provenance": "Public indexed RUTUBE page; 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/",
+      "platform_video_key": "rutube:3e222f58eaa2e315efb45d65b227d826",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/",
+        "platform": "rutube",
+        "video_id": "3e222f58eaa2e315efb45d65b227d826",
+        "title": "Физиология сенсорных систем",
+        "language": "ru",
+        "language_evidence": "Russian indexed page title/description",
+        "primary_topic": "neuroscience",
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "provenance": "Public indexed RUTUBE page; 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/9ad01966b6a81ba24e7eaff4d65a91bf/",
+      "platform_video_key": "rutube:9ad01966b6a81ba24e7eaff4d65a91bf",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/9ad01966b6a81ba24e7eaff4d65a91bf/",
+        "platform": "rutube",
+        "video_id": "9ad01966b6a81ba24e7eaff4d65a91bf",
+        "title": "Нарушение корпоративного договора",
+        "language": "ru",
+        "language_evidence": "Russian indexed page title/description",
+        "primary_topic": "business",
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "provenance": "Public indexed RUTUBE page; 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/",
+      "platform_video_key": "rutube:75e7c2d233ec1e7ded56913202d4695b",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/",
+        "platform": "rutube",
+        "video_id": "75e7c2d233ec1e7ded56913202d4695b",
+        "title": "Нейробиология взросления",
+        "language": "ru",
+        "language_evidence": "Russian indexed page title/description",
+        "primary_topic": "neuroscience",
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "provenance": "Public indexed RUTUBE page; 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/",
+      "platform_video_key": "rutube:18ccce50ef2a902aee6d259ee3159c42",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/",
+        "platform": "rutube",
+        "video_id": "18ccce50ef2a902aee6d259ee3159c42",
+        "title": "Негативные эмоции",
+        "language": "ru",
+        "language_evidence": "Russian indexed page title/description",
+        "primary_topic": "neuroscience",
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "provenance": "Public indexed RUTUBE page; 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/",
+      "platform_video_key": "rutube:3f4b0e75c7442c368b996b19abc38bab",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/",
+        "platform": "rutube",
+        "video_id": "3f4b0e75c7442c368b996b19abc38bab",
+        "title": "Нейрофизиология воображения",
+        "language": "ru",
+        "language_evidence": "Russian indexed page title/description",
+        "primary_topic": "neuroscience",
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "provenance": "Public indexed RUTUBE page; 2026-11-20"
+      }
+    },
+    {
+      "url": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/",
+      "platform_video_key": "rutube:2b49440c1bff9e13773f9192d80e7ef9",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "metadata": {
+        "url": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/",
+        "platform": "rutube",
+        "video_id": "2b49440c1bff9e13773f9192d80e7ef9",
+        "title": "Стресс и пищевое поведение",
+        "language": "ru",
+        "language_evidence": "Russian indexed page title/description",
+        "primary_topic": "neuroscience",
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false,
+        "rights": "unknown",
+        "provenance": "Public indexed RUTUBE page; 2026-11-20"
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6YnLB0XbTnI",
+      "platform_video_key": "youtube:6YnLB0XbTnI",
+      "source_files": [
+        "stanford-cs329a-2026-11-20.json"
+      ],
+      "metadata": {
+        "platform": "youtube",
+        "video_id": "6YnLB0XbTnI",
+        "url": "https://www.youtube.com/watch?v=6YnLB0XbTnI",
+        "title": "Part 1 | Course Overview",
+        "author": "Stanford Online",
+        "duration": "01:09:42",
+        "duration_source": "user screenshot",
+        "language": "en",
+        "difficulty_assessment": 4,
+        "format": "lecture",
+        "direct_link_status": "indexed video page",
+        "metadata_verified": true,
+        "playback_verified": false,
+        "driving_audio_assessment": "possible; not tested",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=AyO6wyu4DEg",
+      "platform_video_key": "youtube:AyO6wyu4DEg",
+      "source_files": [
+        "stanford-cs329a-2026-11-20.json"
+      ],
+      "metadata": {
+        "platform": "youtube",
+        "video_id": "AyO6wyu4DEg",
+        "url": "https://www.youtube.com/watch?v=AyO6wyu4DEg",
+        "title": "Part 9 | Future Research Areas",
+        "author": "Stanford Online",
+        "duration": null,
+        "language": "en",
+        "difficulty_assessment": 5,
+        "format": "lecture",
+        "direct_link_status": "indexed video page",
+        "metadata_verified": true,
+        "playback_verified": false,
+        "driving_audio_assessment": "possible; not tested",
+        "views": null,
+        "likes": null,
+        "verification_state": "metadata_verified"
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=j4WSktB5Ni0",
+      "platform_video_key": "youtube:j4WSktB5Ni0",
+      "source_files": [
+        "staging-2026-11-20-harvard-cs2881.json"
+      ],
+      "metadata": {
+        "url": "https://www.youtube.com/watch?v=j4WSktB5Ni0",
+        "platform": "youtube",
+        "video_id": "j4WSktB5Ni0",
+        "title": "AI Safety (CS 2881) Fall 2026: Introduction",
+        "author_channel": "Boaz Barak",
+        "language": "en",
+        "language_evidence": "English titles and official English-language course materials; spoken language not independently audited",
+        "primary_topic": "AI",
+        "topics": [
+          "AI safety",
+          "alignment",
+          "AI"
+        ],
+        "priority": "P1",
+        "difficulty": 5,
+        "format": "university lecture",
+        "duration_seconds": null,
+        "lecture_date": "2026-09-03",
+        "why_useful": "Primary-source graduate lecture on AI safety and alignment",
+        "audio_for_driving": "not_assessed",
+        "direct_link_status": "official_course_link_resolved",
+        "anonymous_playback_tested": false,
+        "rights": "unknown",
+        "provenance": "https://boazbk.github.io/mltheoryseminar/",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Lp_e8Ts5-nE",
+      "platform_video_key": "youtube:Lp_e8Ts5-nE",
+      "source_files": [
+        "staging-2026-11-20-harvard-cs2881.json"
+      ],
+      "metadata": {
+        "url": "https://www.youtube.com/watch?v=Lp_e8Ts5-nE",
+        "platform": "youtube",
+        "video_id": "Lp_e8Ts5-nE",
+        "title": "AI Safety (CS 2881) Fall 2026: Modern LLM Training and Inference",
+        "author_channel": "Boaz Barak",
+        "language": "en",
+        "language_evidence": "English titles and official English-language course materials; spoken language not independently audited",
+        "primary_topic": "AI",
+        "topics": [
+          "AI safety",
+          "alignment",
+          "AI"
+        ],
+        "priority": "P1",
+        "difficulty": 5,
+        "format": "university lecture",
+        "duration_seconds": null,
+        "lecture_date": "2026-09-17",
+        "why_useful": "Primary-source graduate lecture on AI safety and alignment",
+        "audio_for_driving": "not_assessed",
+        "direct_link_status": "official_course_link_resolved",
+        "anonymous_playback_tested": false,
+        "rights": "unknown",
+        "provenance": "https://boazbk.github.io/mltheoryseminar/",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iezRKFkyjVY",
+      "platform_video_key": "youtube:iezRKFkyjVY",
+      "source_files": [
+        "staging-2026-11-20-harvard-cs2881.json"
+      ],
+      "metadata": {
+        "url": "https://www.youtube.com/watch?v=iezRKFkyjVY",
+        "platform": "youtube",
+        "video_id": "iezRKFkyjVY",
+        "title": "AI Safety (CS 2881) Fall 2026: Economic Impact of AI",
+        "author_channel": "Boaz Barak",
+        "language": "en",
+        "language_evidence": "English titles and official English-language course materials; spoken language not independently audited",
+        "primary_topic": "business",
+        "topics": [
+          "AI safety",
+          "alignment",
+          "business"
+        ],
+        "priority": "P1",
+        "difficulty": 5,
+        "format": "university lecture",
+        "duration_seconds": null,
+        "lecture_date": "2026-10-01",
+        "why_useful": "Primary-source graduate lecture on AI safety and alignment",
+        "audio_for_driving": "not_assessed",
+        "direct_link_status": "official_course_link_resolved",
+        "anonymous_playback_tested": false,
+        "rights": "unknown",
+        "provenance": "https://boazbk.github.io/mltheoryseminar/",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0L-DGRn52Q0",
+      "platform_video_key": "youtube:0L-DGRn52Q0",
+      "source_files": [
+        "staging-2026-11-20-harvard-cs2881.json"
+      ],
+      "metadata": {
+        "url": "https://www.youtube.com/watch?v=0L-DGRn52Q0",
+        "platform": "youtube",
+        "video_id": "0L-DGRn52Q0",
+        "title": "AI Safety (CS 2881) Fall 2026: Open Language Models (Nathan Lambert)",
+        "author_channel": "Boaz Barak",
+        "language": "en",
+        "language_evidence": "English titles and official English-language course materials; spoken language not independently audited",
+        "primary_topic": "AI",
+        "topics": [
+          "AI safety",
+          "alignment",
+          "AI"
+        ],
+        "priority": "P1",
+        "difficulty": 5,
+        "format": "university lecture",
+        "duration_seconds": null,
+        "lecture_date": "2026-10-22",
+        "why_useful": "Primary-source graduate lecture on AI safety and alignment",
+        "audio_for_driving": "not_assessed",
+        "direct_link_status": "official_course_link_resolved",
+        "anonymous_playback_tested": false,
+        "rights": "unknown",
+        "provenance": "https://boazbk.github.io/mltheoryseminar/",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false
+      }
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zAiSb2K-bNo",
+      "platform_video_key": "youtube:zAiSb2K-bNo",
+      "source_files": [
+        "staging-2026-11-20-harvard-cs2881.json"
+      ],
+      "metadata": {
+        "url": "https://www.youtube.com/watch?v=zAiSb2K-bNo",
+        "platform": "youtube",
+        "video_id": "zAiSb2K-bNo",
+        "title": "AI Safety (CS 2881) Fall 2026: AI Welfare (Jeff Sebo)",
+        "author_channel": "Boaz Barak",
+        "language": "en",
+        "language_evidence": "English titles and official English-language course materials; spoken language not independently audited",
+        "primary_topic": "AI",
+        "topics": [
+          "AI safety",
+          "alignment",
+          "AI"
+        ],
+        "priority": "P1",
+        "difficulty": 5,
+        "format": "university lecture",
+        "duration_seconds": null,
+        "lecture_date": "2026-11-05",
+        "why_useful": "Primary-source graduate lecture on AI safety and alignment",
+        "audio_for_driving": "not_assessed",
+        "direct_link_status": "official_course_link_resolved",
+        "anonymous_playback_tested": false,
+        "rights": "unknown",
+        "provenance": "https://boazbk.github.io/mltheoryseminar/",
+        "discovered": true,
+        "metadata_verified": true,
+        "playback_verified": false,
+        "accepted": false,
+        "published": false
+      }
+    }
+  ]
+}

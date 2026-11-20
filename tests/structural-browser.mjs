@@ -29,6 +29,23 @@ for(const width of [1024,1440,1920]){
   const opened=await details.evaluate(e=>e.open);
   const metrics=await list.evaluate(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return {left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,display:s.display,zIndex:s.zIndex,visible:r.width>0&&r.height>0}});
   const inBounds=metrics.left>=-1&&metrics.right<=width+1;
+  // S13-S15: detect real clipping ancestors and hit-test the opened dropdown.
+  const occlusion=await list.evaluate(e=>{
+   const r=e.getBoundingClientRect(),ancestors=[];let p=e.parentElement;
+   while(p&&p!==document.documentElement){
+    const c=getComputedStyle(p),b=p.getBoundingClientRect();
+    if(['hidden','clip','scroll','auto'].includes(c.overflowX)||['hidden','clip','scroll','auto'].includes(c.overflowY)){
+     ancestors.push({tag:p.tagName,id:p.id,overflowX:c.overflowX,overflowY:c.overflowY,
+      left:b.left,right:b.right,top:b.top,bottom:b.bottom,
+      clips:r.left<b.left-1||r.right>b.right+1||r.top<b.top-1||r.bottom>b.bottom+1});
+    }
+    p=p.parentElement;
+   }
+   const links=[...e.querySelectorAll('a')].filter(a=>{const b=a.getBoundingClientRect();return b.width>0&&b.height>0});
+   const hits=links.map(a=>{const b=a.getBoundingClientRect(),x=Math.max(0,Math.min(innerWidth-1,b.left+b.width/2)),y=Math.max(0,Math.min(innerHeight-1,b.top+b.height/2));
+    const top=document.elementFromPoint(x,y);return {text:(a.textContent||'').trim().slice(0,40),x,y,hit:!!top&&(top===a||a.contains(top)),topTag:top?.tagName,topId:top?.id};});
+   return {ancestors,hits,clipped:ancestors.some(a=>a.clips),occluded:hits.some(h=>!h.hit),testedLinks:hits.length};
+  });
   // Keyboard sequence: first Tab must enter the visible dropdown, not skip its links.
   await page.keyboard.press('Tab');
   const firstLinkFocused=await list.locator('a').first().evaluate(e=>document.activeElement===e);
@@ -38,7 +55,7 @@ for(const width of [1024,1440,1920]){
   await page.keyboard.press('Escape');
   const closed=!(await details.evaluate(e=>e.open));
   const focusReturned=await summary.evaluate(e=>document.activeElement===e);
-  const check={width,opened,closed,focusReturned,firstLinkFocused,firstLinkVisible,summaryRefocused,inBounds,metrics,pass:opened&&closed&&focusReturned&&firstLinkFocused&&firstLinkVisible&&summaryRefocused&&inBounds&&metrics.visible};
+  const check={width,opened,closed,focusReturned,firstLinkFocused,firstLinkVisible,summaryRefocused,inBounds,metrics,occlusion,pass:opened&&closed&&focusReturned&&firstLinkFocused&&firstLinkVisible&&summaryRefocused&&inBounds&&metrics.visible&&!occlusion.clipped&&!occlusion.occluded&&occlusion.testedLinks>0};
   report.menuChecks.push(check);
   console.log('MENU_CHECK: '+JSON.stringify(check));
  }catch(e){report.menuChecks.push({width,pass:false,error:String(e)});console.log('MENU_ERROR: '+width+' '+String(e));}

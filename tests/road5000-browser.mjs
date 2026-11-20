@@ -118,10 +118,10 @@ try{
  }
  // Beta B1: audit actual local downloads in the shipped repository, not just hash routes.
  // Missing resources are diagnostics, not falsely counted as ROAD functional PASS.
- const {readdir,stat}=await import('node:fs/promises');
+ const {stat}=await import('node:fs/promises');
  const {resolve:resolvePath}=await import('node:path');
  const html=await readFile(resolve(root,'index.html'),'utf8');
- const localRefs=[...new Set([...html.matchAll(/<a\\b[^>]*href=(["'])(.*?)\\1/gi)].map(m=>m[2].split('#')[0]).filter(x=>x&&!x.startsWith('#')&&!/^(?:https?:|mailto:|tel:|javascript:|data:|\\$\\{)/i.test(x)))];
+ const localRefs=[...new Set([...html.matchAll(/<a\b[^>]*href=(["'])(.*?)\1/gi)].map(m=>m[2].split('#')[0]).filter(x=>x&&!x.startsWith('#')&&!/^(?:https?:|mailto:|tel:|javascript:|data:|\$\{)/i.test(x)))];
  const missing=[];
  for(const href of localRefs){
   try{

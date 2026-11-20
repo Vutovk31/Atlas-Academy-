@@ -94,3 +94,33 @@ body::before{background:radial-gradient(circle at 84% 14%,#f9e3dc80,transparent 
 #view-home #home-tracks .track-card :is(a,button):focus-visible{outline:3px solid #424b32;outline-offset:4px}
 #view-home #home-tracks .track-card :is(a,button){min-height:44px}
 @media(prefers-reduced-motion:reduce){#home-tracks .track-card:hover{transform:none}}
+
+/* Skill W design tokens v2 — shared within the mission chapter, never ROAD/Atlas.
+   Warm family: khaki / olive / sage / skin / paper. */
+#view-home #home-tracks{
+  --skillw-forest:#424b32;
+  --skillw-olive:#697653;
+  --skillw-sage:#a4ad86;
+  --skillw-skin:#d5b8a6;
+  --skillw-paper:#e7e1d2;
+  --skillw-action:#35442b;
+  --skillw-focus:#35442b;
+}
+#view-home #home-tracks .section-head h2,
+#view-home #home-tracks .section-head h2 .serif{color:var(--skillw-forest)}
+#view-home #home-tracks .section-head h2 .serif{font-family:Georgia,'Times New Roman',serif;font-style:italic}
+#view-home #home-tracks .track-card{border-color:var(--skillw-sage);background:linear-gradient(155deg,#fffdf7,#f3f0e5);color:var(--skillw-forest)}
+#view-home #home-tracks .track-card::before{background:radial-gradient(circle,rgba(164,173,134,.28),rgba(213,184,166,.08) 60%,transparent 72%)}
+#view-home #home-tracks .track-card :is(a,button){min-height:44px}
+#view-home #home-tracks .track-card :is(a,button):focus-visible{outline:3px solid var(--skillw-focus);outline-offset:3px}
+#view-home #home-tracks .track-card :is(a,button).btn{background:var(--skillw-action);border-color:var(--skillw-action);color:#fff}
+#view-home #home-tracks .track-card :is(a,button).btn:hover{background:#526345;border-color:#526345}
+@media(max-width:390px){
+  #view-home #home-tracks{padding-inline:12px}
+  #view-home #home-tracks .track-grid{grid-template-columns:minmax(0,1fr)}
+  #view-home #home-tracks .track-card{min-width:0;overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){
+  #view-home #home-tracks .track-card,
+  #view-home #home-tracks .track-card *{animation:none!important;transition:none!important}
+}

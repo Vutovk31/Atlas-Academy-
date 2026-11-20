@@ -44,7 +44,7 @@ for(const width of [1024,1440,1920]){
     p=p.parentElement;
    }
    const links=[...e.querySelectorAll('a')].filter(a=>{const b=a.getBoundingClientRect();return b.width>0&&b.height>0});
-   const hits=links.map(a=>{const b=a.getBoundingClientRect(),x=Math.max(0,Math.min(innerWidth-1,b.left+b.width/2)),y=Math.max(0,Math.min(innerHeight-1,b.top+b.height/2));
+   const hits=links.map(a=>{a.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});const b=a.getBoundingClientRect(),x=Math.max(0,Math.min(innerWidth-1,b.left+b.width/2)),y=Math.max(0,Math.min(innerHeight-1,b.top+b.height/2));
     const top=document.elementFromPoint(x,y);return {text:(a.textContent||'').trim().slice(0,40),x,y,hit:!!top&&(top===a||a.contains(top)),topTag:top?.tagName,topId:top?.id};});
    return {ancestors,hits,clipped:ancestors.some(a=>a.clips),occluded:hits.some(h=>!h.hit),testedLinks:hits.length};
   });

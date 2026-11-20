@@ -5,6 +5,7 @@ on:
     paths:
       - 'preview/index.html'
       - 'preview/warm-canon.css'
+      - 'preview/nav-more-fit.js'
       - 'preview/road5000-integrated.css'
       - 'preview/road5000-integrated.js'
       - 'preview/road5000.html'

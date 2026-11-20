@@ -20,6 +20,7 @@ for(const width of widths){
 // S13-S15: inspect actual dropdown geometry and keyboard behaviour at desktop widths.
 report.menuChecks=[];
 for(const width of [1024,1440,1920]){
+ for(const zoom of [1,1.25,1.5,2]){
  const page=await browser.newPage({viewport:{width,height:900}});
  try{
   await page.goto('file://'+process.cwd()+'/preview/index.html',{waitUntil:'domcontentloaded'});
@@ -58,7 +59,7 @@ for(const width of [1024,1440,1920]){
   const check={width,opened,closed,focusReturned,firstLinkFocused,firstLinkVisible,summaryRefocused,inBounds,metrics,occlusion,pass:opened&&closed&&focusReturned&&firstLinkFocused&&firstLinkVisible&&summaryRefocused&&inBounds&&metrics.visible&&!occlusion.clipped&&!occlusion.occluded&&occlusion.testedLinks>0};
   report.menuChecks.push(check);
   console.log('MENU_CHECK: '+JSON.stringify(check));
- }catch(e){report.menuChecks.push({width,pass:false,error:String(e)});console.log('MENU_ERROR: '+width+' '+String(e));}
+ }catch(e){report.menuChecks.push({width,zoom,pass:false,error:String(e)});console.log('MENU_ERROR: '+width+' '+String(e));}
  finally{await page.close();}
 }
 // S47/S48: inspect fixed overlays and touch targets without altering account state.

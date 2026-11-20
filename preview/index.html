@@ -542,6 +542,8 @@ button.print-secondary:focus-visible{outline:3px solid #2855a4;outline-offset:4p
 @media print{.prereq-controls,.prereq-action{break-inside:avoid}.prereq-coach{box-shadow:none;background:white}}
 /* Edition 57 — prevent a two-line desktop header without hiding navigation. */
 @media(min-width:921px){.top-inner{gap:14px}.nav{flex-wrap:nowrap;gap:1px;min-width:0;overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav a{white-space:nowrap;padding:8px 8px;font-size:11px}.logo{font-size:17px}.top-actions{gap:7px}.top-actions .btn{padding:8px 10px}}
+/* S14: allow the expanded desktop dropdown to escape the horizontally scrollable navigation; keep horizontal scrolling while closed. */
+@media(min-width:921px){.top-inner>.nav:has(> #nav-more[open]){overflow:visible}}
 /* Structural QA: header must not force document overflow at 1024px / 200% zoom. */ @media(min-width:921px) and (max-width:1100px){.top-inner{flex-wrap:wrap;justify-content:space-between}.top-inner>.nav{flex:1 1 100%;order:3;margin-left:0;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}.top-inner>.top-actions{flex:0 1 auto;max-width:100%;margin-left:auto;min-width:0}.top-inner>.top-actions .btn{white-space:normal;overflow-wrap:anywhere}} /* Structural QA: keep Today's CTA and content within their flex row at 200% zoom. */
 @media(max-width:920px){.today{flex-wrap:wrap;min-width:0}.today>div:not(.today-ring){min-width:0;flex:1 1 240px;overflow-wrap:anywhere}.today #today-go{flex:1 1 100%;min-width:0;max-width:100%;margin-left:0;white-space:normal;overflow-wrap:anywhere}}
 /* Edition 57 — zoom 200% at narrow widths: constrain native select intrinsic sizes. */

@@ -1,0 +1,11 @@
+import test from "node:test";import assert from "node:assert/strict";import {prepareRadarReview} from "../src/discovery/radar-adapter.mjs";
+const item={repo_identity_hint:"owner/repo",canonical_url:"https://github.com/owner/repo",title:"Tool",source_provenance:"https://news.example.org/post",summary:"A signal",evidence_level:"UNKNOWN",integration_status:"BLOCKED",adoption:"WATCH",synapse_score:null,review_required:true,ssot_eligible:false,github_immutable_id:null};
+const wrap=items=>({schema:"radar-g02-226-review-v1",items});
+test("read-only, blocked",()=>{const x=prepareRadarReview(wrap([item]));assert.equal(x.count,1);assert.equal(x.canConnect,false);assert.equal(x.cards[0].connectPreparationAllowed,false);assert.equal(x.writesPerformed,0)});
+test("dedup",()=>assert.equal(prepareRadarReview(wrap([item,item])).count,1));
+test("reject VERIFIED",()=>assert.throws(()=>prepareRadarReview(wrap([{...item,evidence_level:"VERIFIED"}]))));
+test("reject score",()=>assert.throws(()=>prepareRadarReview(wrap([{...item,synapse_score:100}]))));
+test("reject bad URL",()=>assert.throws(()=>prepareRadarReview(wrap([{...item,canonical_url:"https://evil.com/a/b"}]))));
+test("reject extra privilege",()=>assert.throws(()=>prepareRadarReview(wrap([{...item,authorized:true}]))));
+test("reject HTTP provenance",()=>assert.throws(()=>prepareRadarReview(wrap([{...item,source_provenance:"http://localhost/"}]))));
+test("bounded",()=>assert.throws(()=>prepareRadarReview(wrap(Array(51).fill(item)))));

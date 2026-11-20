@@ -1698,7 +1698,20 @@ a[data-runtime-pdf="missing"]{text-decoration-style:dotted}
 .launch-share-row button:focus-visible{outline:3px solid #205c91;outline-offset:3px}
 @media(max-width:550px){.launch-share-row{padding:12px}.launch-share-row button{width:100%}}
 @media(prefers-reduced-motion:reduce){.launch-share-row *{transition:none!important;animation:none!important}}
-</style><link rel="stylesheet" href="./warm-canon.css"><link rel="stylesheet" href="./road5000-integrated.css"><script src="./nav-more-fit.js" defer></script><script src="./road5000-integrated.js" defer></script></head><body>
+</style><link rel="stylesheet" href="./warm-canon.css"><link rel="stylesheet" href="./road5000-integrated.css"><script src="./nav-more-fit.js" defer></script><script src="./road5000-integrated.js" defer></script><style id="atlas-skillw-design-v1">
+/* Atlas design candidate: one scoped chapter, no global restyling or content mutation. */
+#home-tracks{--skillw-forest:#424b32;--skillw-olive:#697653;--skillw-sage:#a4ad86;--skillw-skin:#d5b8a6;--skillw-paper:#e7e1d2;position:relative;isolation:isolate;overflow:hidden;padding:clamp(32px,5vw,72px);margin-block:clamp(36px,6vw,88px);border-radius:clamp(22px,3vw,40px);background:linear-gradient(132deg,#e7e1d2 0%,#e8e8d9 49%,#d9dfc7 100%);border:1px solid #c6ccb4;color:var(--skillw-forest)}
+#home-tracks::before{content:"";position:absolute;z-index:-1;pointer-events:none;width:min(46vw,470px);aspect-ratio:1;right:-10%;top:-36%;border-radius:50%;border:clamp(20px,4vw,55px) solid rgba(105,118,83,.18);box-shadow:0 0 0 25px rgba(213,184,166,.15),inset 0 0 0 24px rgba(255,255,255,.25);transform:rotate(-24deg)}
+#home-tracks .section-head{position:relative;align-items:end;gap:clamp(20px,3vw,48px)}
+#home-tracks .section-head h2{max-width:18ch;letter-spacing:-.045em;line-height:1.08;font-size:clamp(30px,4.2vw,60px)}
+#home-tracks .section-head p{max-width:38ch;color:#47543d}
+#home-tracks .eyebrow{color:#59684a;letter-spacing:.11em}
+#home-tracks .track-grid{position:relative;gap:clamp(12px,2vw,24px)}
+#home-tracks .track-card{min-width:0;transition:transform 220ms ease,box-shadow 220ms ease,border-color 220ms ease}
+@media(hover:hover){#home-tracks .track-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(66,75,50,.12)}}
+@media(max-width:700px){#home-tracks{padding:28px 18px;margin-block:32px}#home-tracks::before{width:220px;right:-95px;top:-95px;border-width:26px}#home-tracks .section-head{display:block}#home-tracks .section-head h2{font-size:clamp(29px,8vw,42px)}}
+@media(prefers-reduced-motion:reduce){#home-tracks .track-card{transition:none}#home-tracks .track-card:hover{transform:none}}
+</style></head><body>
 <a class="skip-link" href="#content">Перейти к содержимому</a>
 <header class="top"><div class="wrap top-inner"><a href="#home" class="logo" aria-label="Atlas Academy, главная"><span class="logo-mark">a.</span> ATLAS <span>ACADEMY</span><sup>109</sup></a><button class="menu-btn" id="mobile-menu" aria-controls="main-nav" aria-label="Открыть меню" aria-expanded="false">☰ Меню</button><nav class="nav" id="main-nav" aria-label="Основная навигация"><a href="#home" data-nav="home">Главная</a><a href="#launch" data-nav="launch" class="nav-first-win">Первый результат</a><a href="#map" data-nav="map">100 шагов</a><a href="#setup" data-nav="setup">Codex</a><details class="nav-more" id="nav-more" data-has-current="false"><summary>Ещё разделы <span aria-hidden="true">⌄</span></summary><div class="nav-more-list"><a href="#road5000" data-nav="road5000">ROAD 5000 · Медиатека</a><a href="#studio" data-nav="studio">Доп. конструктор</a><a href="#mission" data-nav="mission">Миссия 00</a><a href="#tree" data-nav="tree">Дерево навыков</a><a href="#projects" data-nav="projects">Итоговые проекты</a><a data-nav="radar" href="#radar">Project Radar · β</a><a data-nav="knowledge" href="#knowledge">База знаний · β</a><a href="#qa" data-nav="qa">QA-центр</a><a href="#glossary" data-nav="glossary">Словарь</a><a href="#print" data-nav="print">Print Studio</a></div></details></nav><div class="top-actions"><div class="mini-progress"><span class="progress-track"><span id="head-progress"></span></span><strong id="head-count">0/100</strong></div><button id="head-continue" class="btn small" type="button">Продолжить ↗</button></div></div></header>
 <main id="content" tabindex="-1">

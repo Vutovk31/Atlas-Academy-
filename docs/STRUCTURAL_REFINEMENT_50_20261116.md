@@ -16,7 +16,7 @@ Scope: **existing Atlas Academy** only. No new features, content, services, rout
 11. Stable header logo/menu
 12. Consistent header height
 13. Dropdown positioning
-14. Remove dropdown ancestor clipping
+14. Remove dropdown ancestor clipping — **DONE (browser PASS; owner acceptance pending)**. Feature commit `9fc3befe17f23e4d81a3c0c93b72f04545bff701`; exact-SHA Chromium Actions run `44671034512`: at 1024/1440/1920 px, `MENU_CHECK` pass 3/3, 30/30 links hit-test accessible, `occlusion.clipped=false`, `occlusion.occluded=false`; regression 24/24 width×zoom PASS, functional smoke PASS. Before fix: 3/3 menu widths FAIL, 30/30 links occluded. Impact: better. Screenshot evidence unavailable (Actions artifact quota). Rollback parent: `74ed05efb42e28b80b0bf366b426e8ee772881de`.
 15. Dropdown stacking/z-index
 16. Narrow viewport header layout
 17. Consistent nav target dimensions

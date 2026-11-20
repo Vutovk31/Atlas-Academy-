@@ -24,12 +24,13 @@ for(const width of [1024,1440,1920]){
  const page=await browser.newPage({viewport:{width,height:900}});
  try{
   await page.goto('file://'+process.cwd()+'/preview/index.html',{waitUntil:'domcontentloaded'});
+  await page.evaluate(z=>{document.documentElement.style.zoom=String(z)},zoom);
   const details=page.locator('#nav-more'), summary=details.locator('summary'), list=details.locator('.nav-more-list');
   await summary.focus();
   await page.keyboard.press('Enter');
   const opened=await details.evaluate(e=>e.open);
   const metrics=await list.evaluate(e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return {left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,display:s.display,zIndex:s.zIndex,visible:r.width>0&&r.height>0}});
-  const inBounds=metrics.left>=-1&&metrics.right<=width+1;
+  const inBounds=metrics.left>=-1&&metrics.right<=width+1&&metrics.top>=-1&&metrics.bottom<=900+1;
   // S13-S15: detect real clipping ancestors and hit-test the opened dropdown.
   const occlusion=await list.evaluate(e=>{
    const r=e.getBoundingClientRect(),ancestors=[];let p=e.parentElement;
@@ -56,11 +57,12 @@ for(const width of [1024,1440,1920]){
   await page.keyboard.press('Escape');
   const closed=!(await details.evaluate(e=>e.open));
   const focusReturned=await summary.evaluate(e=>document.activeElement===e);
-  const check={width,opened,closed,focusReturned,firstLinkFocused,firstLinkVisible,summaryRefocused,inBounds,metrics,occlusion,pass:opened&&closed&&focusReturned&&firstLinkFocused&&firstLinkVisible&&summaryRefocused&&inBounds&&metrics.visible&&!occlusion.clipped&&!occlusion.occluded&&occlusion.testedLinks>0};
+  const check={width,zoom,opened,closed,focusReturned,firstLinkFocused,firstLinkVisible,summaryRefocused,inBounds,metrics,occlusion,pass:opened&&closed&&focusReturned&&firstLinkFocused&&firstLinkVisible&&summaryRefocused&&inBounds&&metrics.visible&&!occlusion.clipped&&!occlusion.occluded&&occlusion.testedLinks>0};
   report.menuChecks.push(check);
   console.log('MENU_CHECK: '+JSON.stringify(check));
  }catch(e){report.menuChecks.push({width,zoom,pass:false,error:String(e)});console.log('MENU_ERROR: '+width+' '+String(e));}
  finally{await page.close();}
+ }
 }
 // S47/S48: inspect fixed overlays and touch targets without altering account state.
 report.interactionChecks=[];

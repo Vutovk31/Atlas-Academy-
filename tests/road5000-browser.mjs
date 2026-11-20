@@ -116,6 +116,23 @@ try{
   }catch(e){report.errors.push(width+'px: '+String(e))}
   finally{await p.close()}
  }
+ // Beta B1: audit actual local downloads in the shipped repository, not just hash routes.
+ // Missing resources are diagnostics, not falsely counted as ROAD functional PASS.
+ const {readdir,stat}=await import('node:fs/promises');
+ const {resolve:resolvePath}=await import('node:path');
+ const html=await readFile(resolve(root,'index.html'),'utf8');
+ const localRefs=[...new Set([...html.matchAll(/<a\\b[^>]*href=(["'])(.*?)\\1/gi)].map(m=>m[2].split('#')[0]).filter(x=>x&&!x.startsWith('#')&&!/^(?:https?:|mailto:|tel:|javascript:|data:|\\$\\{)/i.test(x)))];
+ const missing=[];
+ for(const href of localRefs){
+  try{
+   const pathname=decodeURIComponent(href.split('?')[0]);
+   const target=resolvePath(root,pathname);
+   if(!target.startsWith(root+'/')){missing.push({href,reason:'outside-preview-root'});continue}
+   if(!(await stat(target)).isFile())missing.push({href,reason:'not-a-file'});
+  }catch{missing.push({href,reason:'missing-file'})}
+ }
+ report.localResources={total:localRefs.length,missing};
+ console.log('ATLAS_LOCAL_RESOURCES: '+JSON.stringify(report.localResources));
  const failures=report.checks.filter(x=>!x.pass);
  console.log('ROAD_REPORT: checks='+report.checks.length+' passed='+(report.checks.length-failures.length)+' failures='+failures.length+' steps='+report.steps.length+' errors='+report.errors.length);
  await writeFile('artifacts/road5000/road-report.json',JSON.stringify(report,null,2));

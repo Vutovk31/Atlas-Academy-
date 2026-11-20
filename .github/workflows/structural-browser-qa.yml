@@ -9,6 +9,8 @@ on:
       - 'preview/road5000-integrated.css'
       - 'preview/road5000-integrated.js'
       - 'preview/road5000.html'
+      - 'preview/demos/**'
+      - 'preview/labs/**'
       - 'preview/road-hero.webp'
       - 'tests/road5000-browser.mjs'
       - 'tests/structural-browser.mjs'
@@ -31,6 +33,23 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Validate browser test syntax before execution
         run: node --check tests/structural-browser.mjs
+      - name: Smoke test linked offline proof lab
+        run: |
+          python -m py_compile preview/labs/automation-reliability/verify_proof_v59.py
+          python - <<'PY'
+          import hashlib, json, pathlib, subprocess, sys, tempfile
+          script = pathlib.Path('preview/labs/automation-reliability/verify_proof_v59.py').resolve()
+          with tempfile.TemporaryDirectory() as directory:
+              root = pathlib.Path(directory)
+              (root / 'proof.txt').write_text('atlas-proof', encoding='utf-8')
+              digest = hashlib.sha256(b'atlas-proof').hexdigest()
+              manifest = root / 'proof.json'
+              manifest.write_text(json.dumps({'artifacts':[{'path':'proof.txt','sha256':digest}]}), encoding='utf-8')
+              assert subprocess.run([sys.executable,str(script),str(manifest),'--root',str(root)],capture_output=True).returncode == 0
+              manifest.write_text(json.dumps({'artifacts':[{'path':'../escape.txt','sha256':digest}]}), encoding='utf-8')
+              assert subprocess.run([sys.executable,str(script),str(manifest),'--root',str(root)],capture_output=True).returncode != 0
+          print('PROOF_LAB_PASS: valid digest and path traversal rejection')
+          PY
       - name: Browser responsive baseline (S41-S46)
         run: node tests/structural-browser.mjs
       - name: Browser ROAD 5000 native integration

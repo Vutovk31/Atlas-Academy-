@@ -80,3 +80,17 @@ body::before{background:radial-gradient(circle at 84% 14%,#f9e3dc80,transparent 
 .atlas-road-teaser .art-copy strong,.atlas-road-teaser .art-copy small{white-space:normal;min-width:0;overflow-wrap:anywhere;word-break:normal}
 .atlas-road-teaser .art-link{width:auto;padding-left:0;white-space:normal}
 }
+
+/* Skill W chapter: complete the olive/skin-tone art direction at card level.
+   Scope only the approved chapter; ROAD 5000 and global cards remain unchanged. */
+#home-tracks .track-card{
+  background:linear-gradient(145deg,#fffdf7 0%,#f5f1e7 100%);
+  border:1px solid #c3c9b5;
+  border-radius:20px;
+  color:#424b32;
+  box-shadow:0 8px 26px rgba(66,75,50,.07);
+}
+#home-tracks .track-card:hover{border-color:#697653;box-shadow:0 15px 36px rgba(66,75,50,.12)}
+#home-tracks .track-card :is(a,button):focus-visible{outline:3px solid #424b32;outline-offset:4px}
+#home-tracks .track-card :is(a,button){min-height:44px}
+@media(prefers-reduced-motion:reduce){#home-tracks .track-card:hover{transform:none}}

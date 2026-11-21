@@ -2960,7 +2960,10 @@ ${x.prompt}`,'',`Источник: ${x.source}`,'',
     nextSkillWLink.style.cssText='display:inline-flex;align-items:center;min-height:44px;margin:12px 0;max-width:100%;white-space:normal';
     $('map-ready-summary').insertAdjacentElement('afterend',nextSkillWLink);
   }
+  // Inline display:inline-flex overrides the browser's default [hidden] rule.
+  // Set display explicitly so the link cannot remain focusable after completion.
   nextSkillWLink.hidden=!nextSkillW;
+  nextSkillWLink.style.display=nextSkillW?'inline-flex':'none';
   if(nextSkillW){
     nextSkillWLink.href='#step-'+nextSkillW.id;
     nextSkillWLink.textContent='Skill W · Следующая доступная практика '+nextSkillW.id+': '+nextSkillW.title+' →';

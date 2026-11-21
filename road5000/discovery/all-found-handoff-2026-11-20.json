@@ -1,0 +1,57 @@
+{
+  "schema": "road5000.discovery.handoff.v1",
+  "date": "2026-11-20",
+  "status": "PROVISIONAL_NOT_INTEGRATED",
+  "repo": "Vutovk31/Atlas-Academy-",
+  "branch": "road5000/discovery-all-found-20261120",
+  "base": "recovery/atlas-academy-20261116",
+  "sources": [
+    {
+      "file": "catalog-merge-urls-2026-11-20.json",
+      "records": 82
+    },
+    {
+      "file": "staging-2026-11-20-cycle76.json",
+      "records": 17
+    },
+    {
+      "file": "staging-2026-11-20-cycle77.json",
+      "records": 11
+    },
+    {
+      "file": "staging-2026-11-20-cycle78.json",
+      "records": 19
+    },
+    {
+      "file": "staging-2026-11-20-cycle79.json",
+      "records": 11
+    },
+    {
+      "file": "stanford-cs329a-2026-11-20.json",
+      "records": 2
+    },
+    {
+      "file": "staging-2026-11-20-harvard-cs2881.json",
+      "records": 5
+    }
+  ],
+  "raw_entries": 147,
+  "url_entries": 0,
+  "unique_urls_within_accessible_staging": 0,
+  "duplicate_url_entries_within_staging": 0,
+  "baseline_not_included": true,
+  "canonical_unavailable": true,
+  "playback_verified": 0,
+  "accepted": 0,
+  "published": 0,
+  "english_language_exceptions": "Harvard CS2881 and Stanford CS329A are not counted toward Russian-language targets",
+  "qa": {
+    "schema_validation": "not run",
+    "dedupe_vs_baseline": "not run",
+    "category_consistency": "not run",
+    "site_build": "not run",
+    "ui_smoke": "not run",
+    "owner_approval": "requested; merge blocked until CI"
+  },
+  "items": []
+}

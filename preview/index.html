@@ -6026,4 +6026,10 @@ function init(){if(!Array.isArray(LESSONS)||LESSONS.length!==100||LESSONS.some((
  function startAtlas(){init();initCodexBriefDownloads()}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startAtlas);else startAtlas();
 })();
+</script><script id="atlas-missing-resource-guard">
+(()=>{const missing=['atlas-clover-starter-v30.zip','GPT_Codex_Atlas_A4_QA_Passport_v30.pdf','atlas-codex-first-win-v61.zip'];
+function mark(){document.querySelectorAll('a[href]').forEach(a=>{const href=a.getAttribute('href')||'';if(!missing.some(n=>href.endsWith('/'+n)))return;a.removeAttribute('download');a.dataset.missingResource='true';a.setAttribute('aria-disabled','true');a.title='Материал временно недоступен; исходная ссылка сохранена';if(!a.dataset.missingLabeled){a.append(document.createTextNode(' · временно недоступен'));a.dataset.missingLabeled='true'}})}
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[data-missing-resource="true"]');if(!a)return;e.preventDefault();let n=document.getElementById('atlas-missing-resource-status');if(!n){n=document.createElement('p');n.id='atlas-missing-resource-status';n.setAttribute('role','status');n.style.cssText='position:fixed;bottom:1rem;left:1rem;right:1rem;z-index:99999;padding:1rem;border-radius:.75rem;background:#222;color:#fff;max-width:36rem';document.body.append(n)}n.textContent='Файл временно недоступен. Используйте доступные уроки, HTML-демо или копирование промпта.'});
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mark);else mark();
+})();
 </script></body></html>

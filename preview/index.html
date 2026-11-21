@@ -2949,6 +2949,23 @@ ${x.prompt}`,'',`Источник: ${x.source}`,'',
   const totalMinutes=LESSONS.reduce((sum,x)=>sum+x.minutes,0);
   renderPacePlanner();
   $('map-time-summary').textContent=`Учебное время: ${humanMinutes(minutes)} для ${n} найденных практик · ${humanMinutes(totalMinutes)} для всех 100. Это сумма ориентиров из программы без установки, ожидания, повторов и дополнительных тестов; при пересечении фильтров шаг учитывается один раз.`;
+  // Skill W: progressive disclosure uses the existing 100-practice prerequisites and progress SSOT.
+  // This is a navigation aid, not an independent completion or QA PASS signal.
+  const nextSkillW=LESSONS.find(x=>!completed(x.id)&&x.prerequisites.every(p=>completed(p)));
+  let nextSkillWLink=$('skill-w-next-practice');
+  if(!nextSkillWLink){
+    nextSkillWLink=document.createElement('a');
+    nextSkillWLink.id='skill-w-next-practice';
+    nextSkillWLink.className='btn outline';
+    nextSkillWLink.style.cssText='display:inline-flex;align-items:center;min-height:44px;margin:12px 0;max-width:100%;white-space:normal';
+    $('map-ready-summary').insertAdjacentElement('afterend',nextSkillWLink);
+  }
+  nextSkillWLink.hidden=!nextSkillW;
+  if(nextSkillW){
+    nextSkillWLink.href='#step-'+nextSkillW.id;
+    nextSkillWLink.textContent='Skill W · Следующая доступная практика '+nextSkillW.id+': '+nextSkillW.title+' →';
+    nextSkillWLink.setAttribute('aria-label','Открыть следующую доступную практику '+nextSkillW.id+': '+nextSkillW.title);
+  }
   const available=LESSONS.filter(x=>!completed(x.id)&&x.prerequisites.every(p=>completed(p))).length;
   const evidenced=LESSONS.filter(x=>!completed(x.id)&&x.prerequisites.every(readinessWithEvidence)).length;
   const availableWord=available%10===1&&available%100!==11?'практика':available%10>=2&&available%10<=4&&(available%100<12||available%100>14)?'практики':'практик';

@@ -1,0 +1,29 @@
+{
+  "schema": "road5000.publication-approval.v1",
+  "owner_approval_date": "2026-11-21",
+  "owner_approved_publication": true,
+  "release_status": "PENDING_INTEGRATION_CHECKS",
+  "warm_beta": {
+    "records": 306,
+    "unique_urls": 303,
+    "sha256": "a45d66a0ea0dab069732f2205937b5194f4b618bfbb2d43d1d5c0670770ca945"
+  },
+  "discovery": {
+    "unique_keys": 294,
+    "checkpoint": "road5000/discovery/unified-checkpoint-corrected-2026-11-21.json"
+  },
+  "comparison": {
+    "provisional_union": 596,
+    "overlap": 1,
+    "method": "32-bit FNV-1a hash comparison",
+    "limitation": "Not direct full-key verification; cross-platform mirrors unverified"
+  },
+  "release_gates": [
+    "verify source URL identities directly",
+    "commit complete warm beta catalog and discovery data into integration branch",
+    "validate JSON schema and deduplication",
+    "run site build and UI smoke tests",
+    "verify deployment and 596 unique displayed records"
+  ],
+  "notes": "Approval does not waive quality gates; no assertion of live publication."
+}

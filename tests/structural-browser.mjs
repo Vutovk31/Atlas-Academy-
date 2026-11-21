@@ -125,6 +125,32 @@ report.learningChecks=[];
  }catch(e){report.learningChecks.push({kind:'learning-journey',pass:false,error:String(e)});console.log('LEARNING_ERROR: '+String(e));}
  finally{await page.close();}
 }
+// Skill W next-practice browser acceptance: isolated learner, keyboard navigation and target.
+{
+ const page=await browser.newPage({viewport:{width:390,height:900}});
+ try{
+  await page.goto('file://'+process.cwd()+'/preview/index.html',{waitUntil:'domcontentloaded'});
+  await page.evaluate(()=>{location.hash='map'});
+  await page.waitForTimeout(200);
+  const link=page.getByRole('link',{name:/Skill W · Следующая доступная практика/});
+  const count=await link.count();
+  if(count!==1)throw new Error('Expected exactly one next-practice link; got '+count);
+  const href=await link.getAttribute('href');
+  const bounds=await link.boundingBox();
+  const visible=await link.isVisible();
+  const target=href&&/^#step-(?:[1-9]|[1-9][0-9]|100)$/.test(href);
+  const size=!!bounds&&bounds.height>=44;
+  const check={kind:'skill-w-next-practice',href,visible,size,pass:visible&&!!target&&size};
+  report.learningChecks.push(check);console.log('LEARNING_CHECK: '+JSON.stringify(check));
+  await link.focus();
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(200);
+  const state=await page.evaluate(()=>({hash:location.hash,visible:!!document.querySelector('#view-lesson.active'),content:document.querySelector('#lesson-body')?.innerText?.trim().length||0}));
+  const nav={kind:'skill-w-keyboard-navigation',...state,pass:state.hash===href&&state.visible&&state.content>80};
+  report.learningChecks.push(nav);console.log('LEARNING_CHECK: '+JSON.stringify(nav));
+ }catch(e){report.learningChecks.push({kind:'skill-w-next-practice',pass:false,error:String(e)});console.log('LEARNING_ERROR: '+String(e));}
+ finally{await page.close();}
+}
 // Isolated persistence smoke: never reuse an actual learner profile or account.
 report.persistenceChecks=[];
 {

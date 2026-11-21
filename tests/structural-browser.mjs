@@ -132,7 +132,7 @@ report.learningChecks=[];
   await page.goto('file://'+process.cwd()+'/preview/index.html',{waitUntil:'domcontentloaded'});
   await page.evaluate(()=>{location.hash='map'});
   await page.waitForTimeout(200);
-  const link=page.getByRole('link',{name:/Skill W · Следующая доступная практика/});
+  const link=page.getByRole('link',{name:/Открыть следующую доступную практику/});
   const count=await link.count();
   if(count!==1)throw new Error('Expected exactly one next-practice link; got '+count);
   const href=await link.getAttribute('href');

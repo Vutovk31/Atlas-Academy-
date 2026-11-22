@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 STOP = {"в", "на", "по", "и", "из", "ли", "до", "для", "что", "как", "какой", "какая",
-        "какое", "сколько", "это", "есть", "после", "у", "с", "о", "а", "the"}
+        "какое", "сколько", "это", "есть", "после", "у", "с", "о", "а", "the", "atlas", "academy", "road", "5000"}
 
 def tokens(text):
     return set(re.findall(r"[a-zа-яё0-9]+", text.lower())) - STOP

@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 STOP = {"в", "на", "по", "и", "из", "ли", "до", "для", "что", "как", "какой", "какая",
-        "какое", "сколько", "это", "есть", "после", "у", "с", "о", "а", "the", "atlas", "academy", "road", "5000"}
+        "какое", "такое", "чего", "сколько", "это", "есть", "после", "у", "с", "о", "а", "the", "atlas", "academy"}
 
 def tokens(text):
     return set(re.findall(r"[a-zа-яё0-9]+", text.lower())) - STOP
@@ -20,7 +20,7 @@ def retrieve(question, documents):
     scored = [(len(q & tokens(doc["text"])), doc) for doc in documents]
     score, doc = max(scored, key=lambda item: item[0])
     # Отказ при отсутствии текстового свидетельства.
-    return doc if score >= 1 else None
+    return doc if score >= (2 if len(q) >= 2 else 1) else None
 
 def main():
     corpus = json.loads((ROOT / "corpus_v60.json").read_text(encoding="utf-8"))
@@ -39,7 +39,12 @@ def main():
         passed += ok
         evidence = doc["text"] if doc else "ОТКАЗ: в корпусе нет подтверждения"
         print(f'{"PASS" if ok else "FAIL"} {case["id"]}: {evidence}')
+    negatives = ["Как сохранить пароль после перезагрузки?", "Какой SHA у ROAD?"]
+    negative_passed = sum(retrieve(q, docs) is None for q in negatives)
+    print(f"Негативные проверки: {negative_passed}/{len(negatives)}")
     print(f"ИТОГО: {passed}/{len(cases)}; ответы=8; обоснованные отказы=2")
+    if negative_passed != len(negatives):
+        raise SystemExit(1)
     if passed != len(cases):
         raise SystemExit(1)
 

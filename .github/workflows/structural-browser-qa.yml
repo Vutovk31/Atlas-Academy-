@@ -12,6 +12,7 @@ on:
       - 'preview/demos/**'
       - 'preview/labs/**'
       - 'preview/road-hero.webp'
+      - 'preview/Run_Atlas_Browser_Acceptance_Windows.bat'
       - 'tests/road5000-browser.mjs'
       - 'tests/structural-browser.mjs'
       - '.github/workflows/structural-browser-qa.yml'

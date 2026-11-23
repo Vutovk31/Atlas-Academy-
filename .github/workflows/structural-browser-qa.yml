@@ -10,6 +10,7 @@ on:
       - 'preview/road5000-integrated.js'
       - 'preview/road5000.html'
       - 'preview/demos/**'
+      - 'preview/starter-kits/**'
       - 'preview/labs/**'
       - 'preview/road-hero.webp'
       - 'preview/Run_Atlas_Browser_Acceptance_Windows.bat'

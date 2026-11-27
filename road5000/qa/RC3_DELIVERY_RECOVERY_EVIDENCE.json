@@ -1,0 +1,43 @@
+{
+  "schema": "keep-going-delivery-recovery/v2",
+  "release": "RC3",
+  "releaseCommit": "bf0bdc2e1dc51771a68111b09b011e5be6377db6",
+  "releaseBlob": "ce3190e95895d2c41f496683f0e50d99d55ab032",
+  "canonicalHtml": "road5000/KEEP_GOING.html",
+  "catalog": {
+    "records": 887,
+    "fullReserveIntegrated": false
+  },
+  "localQA": {
+    "archive": "KEEP_GOING_RC3_LOCAL_QA.zip",
+    "sha256": "b97bf308a557c36df0a04983b3a23be02751dc0a101e8c9af38b5bf91c456ca7",
+    "containsExactHtml": false,
+    "requiredChecks": 24,
+    "fullBrowserStatus": "BLOCKED_NOT_RUN",
+    "browserAttempts": [
+      {
+        "target": "synthetic HTTP origin",
+        "error": "ERR_BLOCKED_BY_ADMINISTRATOR"
+      },
+      {
+        "target": "localhost",
+        "error": "ERR_BLOCKED_BY_ADMINISTRATOR"
+      },
+      {
+        "target": "local fixture file",
+        "error": "ERR_BLOCKED_BY_ADMINISTRATOR"
+      }
+    ],
+    "externalPlayback": "NOT_RUN"
+  },
+  "reportGate": {
+    "path": "road5000/qa/verify_rc3_acceptance.mjs",
+    "commit": "4954578369afa5e20f94f5d895557a5db035d06f",
+    "syntheticChecksPassed": 17,
+    "actualLocalReportReceived": false,
+    "trust": "self_report_not_independently_verified"
+  },
+  "releaseStatus": "HOLD",
+  "nextAction": "Owner runs local QA on exact RC3 and supplies JSON report; no automatic production release",
+  "noNewProductModules": true
+}

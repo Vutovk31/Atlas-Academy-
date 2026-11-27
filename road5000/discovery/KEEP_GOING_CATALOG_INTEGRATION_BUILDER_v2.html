@@ -1,0 +1,48 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>KEEP GOING · Integration Builder</title><style>*{box-sizing:border-box}body{background:#fff6ef;color:#341a25;font:16px/1.6 system-ui;margin:0}main{max-width:760px;margin:40px auto;padding:24px}section{border:1px solid #efdbd5;border-radius:20px;background:#fffdfb;padding:24px;margin:16px 0}label{display:block;font-weight:700;margin:12px 0}input{display:block;width:100%;margin-top:8px}button{font:inherit;border:0;border-radius:12px;padding:10px 16px;background:#a73e20;color:white;cursor:pointer;margin:5px 8px 5px 0}button:disabled{opacity:.45;cursor:default}pre{white-space:pre-wrap;overflow-wrap:anywhere}small{color:#6f4d52}</style></head><body><main><small>KEEP GOING / ROAD 5000 · INTEGRATION BUILDER v2</small><h1>Сборка Warm Beta</h1><p>Выберите доверенный HTML-шаблон RC2 и объединённый JSON-каталог. Исходные записи, их порядок и ключ прогресса сохраняются; новые записи добавляются в конец. HTML не выполняется внутри инструмента.</p><section><label>1. Доверенный HTML-шаблон RC2<input id="template" type="file" accept=".html,.htm"></label><label>2. Объединённый JSON-каталог<input id="catalog" type="file" accept=".json"></label><button id="build">Собрать HTML</button><pre id="status" role="status" aria-live="polite">Выберите два файла.</pre><button id="download" disabled>Скачать KEEP GOING HTML</button><button id="evidence" disabled>Скачать evidence JSON</button></section><small>Оригиналы не перезаписываются. Используйте только доверенный шаблон: его исходные скрипты сохраняются в экспортируемом HTML. Импорт прогресса между разными браузерами и файлами требует отдельного экспорта/импорта. Редакционная оценка и воспроизведение не проверяются.</small></main><script>
+function canonical(url){
+ if(typeof url!=='string'||url!==url.trim()||/[\s\\\u0000-\u001f]/.test(url))throw Error('Некорректный URL');
+ const m=url.match(/^https:\/\/([a-z0-9.-]+)(\/[^?#]*)?(?:\?([^#]*))?(?:#.*)?$/i);
+ if(!m||!m[1].includes('.')||m[1].startsWith('.')||m[1].endsWith('.')||m[1].includes('..'))throw Error('Допустимы только HTTPS URL без учётных данных и нестандартных портов: '+url);
+ const h=m[1].toLowerCase(),p=m[2]||'/',q=m[3]||'';let id;
+ if(h==='youtu.be')id=p.match(/^\/([A-Za-z0-9_-]{11})\/?$/)?.[1];
+ else if(['youtube.com','www.youtube.com','m.youtube.com','youtube-nocookie.com','www.youtube-nocookie.com'].includes(h)){
+   if(p==='/watch'){const vals=q.split('&').filter(v=>v.startsWith('v='));if(vals.length===1)id=vals[0].slice(2).match(/^[A-Za-z0-9_-]{11}$/)?.[0]}
+   else id=p.match(/^\/(?:shorts|live|embed)\/([A-Za-z0-9_-]{11})\/?$/)?.[1];
+ }
+ if(id)return 'yt:'+id;
+ if(['rutube.ru','www.rutube.ru'].includes(h)){id=pathMatch(p);if(id)return 'rt:'+id.toLowerCase()}
+ return 'url:'+url;
+ function pathMatch(path){return path.match(/^\/(?:video|play\/embed)\/([a-f0-9]{32})\/?$/i)?.[1]}
+}
+function dataset(html){const matches=[...html.matchAll(/(<script type="application\/json" id="dataset">)([\s\S]*?)(<\/script>)/g)];if(matches.length!==1)throw Error('Ожидается один dataset Warm Beta');const rows=JSON.parse(matches[0][2]);if(!Array.isArray(rows))throw Error('Неверный dataset');return {rows,match:matches[0]}}
+function stable(v){if(Array.isArray(v))return '['+v.map(stable).join(',')+']';if(v&&typeof v==='object')return '{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+stable(v[k])).join(',')+'}';return JSON.stringify(v)}
+function validate(rows){if(!Array.isArray(rows)||!rows.length||rows.length>100000)throw Error('Ожидается 1–100000 записей');const ids=new Map(),keys=new Set();for(const r of rows){if(!r||typeof r!=='object'||Array.isArray(r)||typeof r.id!=='string'||!r.id.trim()||r.id!==r.id.trim()||typeof r.title!=='string'||!r.title.trim())throw Error('Некорректная запись');if(['__proto__','constructor','prototype'].includes(r.id))throw Error('Недопустимый ID');if(ids.has(r.id))throw Error('Дубль ID '+r.id);const k=canonical(r.url);if(keys.has(k))throw Error('Дубль URL '+k);ids.set(r.id,r);keys.add(k)}return ids}
+function validateRuntimeRecord(r){for(const key of ['platform','topic','author','description','sourceCategory','format','language','status','durationLabel','date'])if(r[key]!=null&&typeof r[key]!=='string')throw Error('Некорректное текстовое поле '+key+' / '+r.id);for(const key of ['level','durationMinutes','views','likes','editorialPriority','popularityScore'])if(r[key]!=null&&(typeof r[key]!=='number'||!Number.isFinite(r[key])))throw Error('Некорректное числовое поле '+key+' / '+r.id);if(r.level!=null&&(!Number.isInteger(r.level)||r.level<1||r.level>5))throw Error('Уровень вне диапазона: '+r.id);if(r.durationMinutes!=null&&r.durationMinutes<=0)throw Error('Некорректная длительность: '+r.id);if(r.pilotTracks!=null&&(!Array.isArray(r.pilotTracks)||r.pilotTracks.some(x=>typeof x!=='string')))throw Error('Некорректный pilotTracks: '+r.id);return r}
+function integrate(template,rows){
+ if(!template.includes('<title>KEEP GOING — Warm Beta RC2</title>')||!template.includes('function commitProgressRecord')||!template.includes('function normalizeTaxonomy')||!template.includes('function mergeBackup'))throw Error('Нужен доверенный канонический шаблон RC2');
+ const d=dataset(template),original=validate(d.rows),incoming=validate(rows);
+ rows.forEach(validateRuntimeRecord);
+ for(const [id,r] of original){if(!incoming.has(id))throw Error('Потерян исходный ID: '+id);if(stable(r)!==stable(incoming.get(id)))throw Error('Изменены исходные метаданные: '+id)}
+ const ordered=[...d.rows,...rows.filter(r=>!original.has(r.id))];
+ const payload=JSON.stringify(ordered).replace(/[<>&\u2028\u2029]/g,c=>'\\u'+c.charCodeAt(0).toString(16).padStart(4,'0'));
+ let out=template.slice(0,d.match.index)+d.match[1]+payload+d.match[3]+template.slice(d.match.index+d.match[0].length);
+ const n=ordered.length,goal=5000,pct=n/goal*100,fmt=String(Math.round(pct*10)/10).replace('.',',');
+ function patch(regex,replacement){const m=[...out.matchAll(regex)];if(m.length!==1)throw Error('Несовместимый шаблон: '+regex);out=out.replace(regex,()=>replacement)}
+ patch(/id="metric-total">[\d\s]+</g,'id="metric-total">'+n+'<');
+ patch(/id="progress-numbers">[\d\s]+ \/ 5 000</g,'id="progress-numbers">'+n+' / 5 000<');
+ patch(/id="progress-percent">[\d,.]+%</g,'id="progress-percent">'+fmt+'%<');
+ patch(/id="progress-fill" style="width:[\d.]+%"/g,'id="progress-fill" style="width:'+Math.min(100,pct).toFixed(2)+'%"');
+ patch(/id="filter-count">[\d\s]+ материалов</g,'id="filter-count">'+n+' материалов<');
+ patch(/KEEP GOING RC2 — \d+ исходных записей\. (?:Полный резерв не интегрирован|Состав полного резерва отдельно не подтверждён)\. Discovery не означает редакционную приёмку; браузерная приёмка и воспроизведение требуют проверки\./g,'KEEP GOING RC2 — '+n+' исходных записей. Состав полного резерва отдельно не подтверждён. Discovery не означает редакционную приёмку; браузерная приёмка и воспроизведение требуют проверки.');
+ if(stable(dataset(out).rows)!==stable(ordered))throw Error('Проверка результата не пройдена');
+ if(!['atlas_road5000_progress_v2','keep_going_editorial_events_v1','keep_going_daily_v1'].every(k=>out.includes(k)))throw Error('Отсутствует совместимый ключ хранения');
+ return {html:out,report:{schema:'keep-going-integration/v2',template:'RC2',baseCount:d.rows.length,added:n-d.rows.length,total:n,originalRecordsPreserved:true,originalOrderPreserved:true,progressKeyPreserved:true,progressMigration:'not performed; aliases not applied',editorialReview:'not performed',playback:'not tested'}};
+}
+const el=id=>document.getElementById(id);let result=null,busy=false;
+function reset(){result=null;el('download').disabled=true;el('evidence').disabled=true;el('status').textContent='Выберите файлы и запустите сборку.'}
+for(const id of ['template','catalog'])el(id).addEventListener('change',reset);
+el('build').addEventListener('click',async()=>{if(busy)return;reset();const a=el('template').files[0],b=el('catalog').files[0];if(!a||!b){el('status').textContent='Нужны оба файла.';return}busy=true;for(const id of ['build','template','catalog'])el(id).disabled=true;try{if(a.size>100000000||b.size>100000000)throw Error('Лимит 100 МБ на файл');result=integrate(await a.text(),JSON.parse(await b.text()));result.report.sources={template:a.name,catalog:b.name};el('status').textContent=['Исходных: '+result.report.baseCount,'Добавлено: '+result.report.added,'Всего: '+result.report.total,'Исходные записи и порядок сохранены.'].join('\n');el('download').disabled=false;el('evidence').disabled=false}catch(e){result=null;el('status').textContent='Сборка остановлена: '+e.message}finally{busy=false;for(const id of ['build','template','catalog'])el(id).disabled=false}});
+function save(name,content,type){const u=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
+el('download').addEventListener('click',()=>{if(result)save('KEEP_GOING_WARM_BETA_'+result.report.total+'.html',result.html,'text/html;charset=utf-8')});
+el('evidence').addEventListener('click',()=>{if(result)save('KEEP_GOING_INTEGRATION_EVIDENCE.json',JSON.stringify(result.report,null,2),'application/json')});
+</script></body></html>

@@ -1,0 +1,45 @@
+{
+  "schema": "keep-going-release-evidence/v1",
+  "release": "Warm Beta RC2",
+  "releaseCommit": "d4935d145ecb8bf5c516c16ea8cc5e725820f56b",
+  "releaseBlob": "6fa0e8d737cd593aaf8c7a64be364e315d0748e5",
+  "entry": "road5000/KEEP_GOING.html",
+  "builderCommit": "868e107b9b700d07293bb97cdce94a8bc6c728c1",
+  "builderBlob": "a81f942a15af1793f73afa58bbbed595310b57c4",
+  "qaScriptCommit": "ac50acac4acbb2d0420662386ee8593f6b690852",
+  "tests": {
+    "fullAppMockDom": {
+      "passed": 22,
+      "scope": "exact application JS; mock DOM/storage, URL shim"
+    },
+    "builder": {
+      "passed": 20,
+      "scope": "actual RC2 and 887 original records, synthetic 888th in memory only"
+    },
+    "chromium": "NOT_RUN: exact artifact not transferred to local Chromium; no new execution",
+    "playback": "NOT_RUN",
+    "security": "partial hardening; not comprehensive audit"
+  },
+  "fixes": [
+    "strict HTTPS URL shape",
+    "reject ambiguous video ID",
+    "commit progress only on successful storage write",
+    "detect stale progress snapshot",
+    "RC2 builder runtime field type validation",
+    "async browser preview wait"
+  ],
+  "data": {
+    "records": 887,
+    "sourceDatasetUnchanged": true,
+    "fullReserveIntegrated": false
+  },
+  "limitations": [
+    "no multi-key atomic transaction guarantee",
+    "stale snapshot checks are not cross-tab locks",
+    "editorial and daily multi-tab hardening pending",
+    "no independent browser acceptance",
+    "no external playback verification",
+    "full reserve not available"
+  ],
+  "status": "RC_ONLY_NOT_PRODUCTION"
+}

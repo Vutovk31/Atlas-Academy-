@@ -1,0 +1,138 @@
+{
+  "id": "DISCOVERY-MIT-OCW-02",
+  "status": "DONE_STAGED",
+  "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/lecture-videos/",
+  "examined": 12,
+  "added": 12,
+  "duplicates": [],
+  "stagingTotal": 911,
+  "stagingPath": "road5000/discovery/KEEP_GOING_STAGING_MIT_OCW_02_20261127.json",
+  "stagingBlob": "27bbd9a248c5c2d9e97fda55b66ffa8468bd4779",
+  "previousStagingPath": "road5000/discovery/KEEP_GOING_STAGING_MIT_OCW_20261127.json",
+  "previousStagingBlob": "bd45c7b51ec6887b7e27fc626aa721a94b08c8b0",
+  "inputHead": "c98b782a177c5c309ede62c76f8168335a11ffbd",
+  "checks": {
+    "baseline899": true,
+    "baselineExact": true,
+    "accounting": true,
+    "uniqueIds": true,
+    "uniqueExactUrls": true,
+    "noNewCanonicalDuplicates": true,
+    "sourceEvidence": true,
+    "noInventedMetrics": true,
+    "canonicalRcPin": true
+  },
+  "addedRecords": [
+    {
+      "id": "yt:QxOzQRtd440",
+      "url": "https://www.youtube.com/watch?v=QxOzQRtd440",
+      "title": "Lec 11. Representation Learning: Reconstruction-Based",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec11_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:yUh1fEGGdl4",
+      "url": "https://www.youtube.com/watch?v=yUh1fEGGdl4",
+      "title": "Lec 12. Representation Learning: Similarity-Based",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec12_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:-eC0-5mXHQg",
+      "url": "https://www.youtube.com/watch?v=-eC0-5mXHQg",
+      "title": "Lec 13. Representation Learning: Theory",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec13_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:hJlrAHqGOS8",
+      "url": "https://www.youtube.com/watch?v=hJlrAHqGOS8",
+      "title": "Lec 14. Generative Models: Basics",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec14_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:8zzfcYIELdo",
+      "url": "https://www.youtube.com/watch?v=8zzfcYIELdo",
+      "title": "Lec 15. Generative Models: Representation Learning Meets Generative Modeling",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec15_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:zaMcHuJwe1w",
+      "url": "https://www.youtube.com/watch?v=zaMcHuJwe1w",
+      "title": "Lec 16. Generative Models: Conditional Models",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec16_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:tjD9LIzIIek",
+      "url": "https://www.youtube.com/watch?v=tjD9LIzIIek",
+      "title": "Lec 17. Generalization: Out-of-Distribution (OOD)",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec17_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:tNfuZ9Imt3M",
+      "url": "https://www.youtube.com/watch?v=tNfuZ9Imt3M",
+      "title": "Lec 18. Transfer Learning: Models",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec18_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:RUdQMHV-7KM",
+      "url": "https://www.youtube.com/watch?v=RUdQMHV-7KM",
+      "title": "Lec 19. Transfer Learning: Data",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec19_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:7hbf4klU3ks",
+      "url": "https://www.youtube.com/watch?v=7hbf4klU3ks",
+      "title": "Lec 20. Scaling Laws",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec20_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:zBvsoxC6tAo",
+      "url": "https://www.youtube.com/watch?v=zBvsoxC6tAo",
+      "title": "Lec 23. Metrized Deep Learning",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec23_mp4/",
+      "topic": "Математика и статистика",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    },
+    {
+      "id": "yt:mbgFTqKxR7A",
+      "url": "https://www.youtube.com/watch?v=mbgFTqKxR7A",
+      "title": "Lec 24. Inference Methods for Deep Learning",
+      "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec24_mp4/",
+      "topic": "ИИ-инженерия",
+      "playback": "not_tested",
+      "embedFetch": "throttled"
+    }
+  ],
+  "dedupScope": "All 899 cumulative staging records + current batch, exact IDs and canonical YouTube/Rutube keys; full reserve not reconciled",
+  "decision": "Finish primary-source MIT course batch before other independent missions; no new release approval",
+  "nextRecommended": "META-RUTUBE-01"
+}

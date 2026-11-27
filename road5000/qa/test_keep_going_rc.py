@@ -1,11 +1,11 @@
-"""KEEP GOING RC1 browser acceptance (NOT_RUN at creation).
+"""KEEP GOING RC2 browser acceptance (NOT_RUN at creation).
 Run from checkout: python -m pip install playwright
 python -m playwright install chromium
 python road5000/qa/test_keep_going_rc.py
 Optional: set CHROMIUM_PATH to an installed Chromium executable.
 Only synthetic local browser profile is modified; third-party network blocked.
-Pinned RC commit b8974c7bc3c37afa51e3684609a235ae11602ba6
-Pinned RC blob aa7dd243efff87ce065e16a86be97907e09a2d92
+Pinned RC commit d4935d145ecb8bf5c516c16ea8cc5e725820f56b
+Pinned RC blob 6fa0e8d737cd593aaf8c7a64be364e315d0748e5
 """
 import hashlib
 import json
@@ -19,7 +19,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 FILE = ROOT / "KEEP_GOING.html"
-BLOB = "aa7dd243efff87ce065e16a86be97907e09a2d92"
+BLOB = "6fa0e8d737cd593aaf8c7a64be364e315d0748e5"
 
 def run():
     raw = FILE.read_bytes()
@@ -76,7 +76,7 @@ def run():
             assert payload["schema"] == "keep-going-user-backup/v1"
             page.locator("#backup-file").set_input_files(str(backup))
             page.locator("#backup-preview").click()
-            page.locator("#backup-apply").wait_for(state="visible")
+            page.wait_for_function("!document.getElementById('backup-apply').disabled")
             assert page.locator("#backup-apply").is_enabled()
             page.locator("#backup-apply").click()
             assert "Объединение сохранено" in page.locator("#backup-status").inner_text()
@@ -91,7 +91,7 @@ def run():
     finally:
         server.shutdown()
         server.server_close()
-    print("PASS: Chromium smoke acceptance on pinned RC1 blob; external playback NOT_RUN")
+    print("PASS: Chromium smoke acceptance on pinned RC2 blob; external playback NOT_RUN")
 
 if __name__ == "__main__":
     run()

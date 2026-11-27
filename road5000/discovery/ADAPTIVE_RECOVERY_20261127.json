@@ -1,0 +1,211 @@
+{
+  "schema": "keep-going-adaptive-mission/v1",
+  "ownerDirective": "ADAPTIVE RECOVERY 2026-11-27",
+  "baseline": {
+    "head": "4b00f51acd0d6120d87addc37990e0252e3bdd93",
+    "rcBlob": "ce3190e95895d2c41f496683f0e50d99d55ab032",
+    "records": 887
+  },
+  "mission": {
+    "id": "DISCOVERY-MIT-OCW-01",
+    "status": "DONE_STAGED",
+    "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/lecture-videos/",
+    "examined": 12,
+    "added": 12,
+    "duplicates": [],
+    "stagingTotal": 899,
+    "stagingPath": "road5000/discovery/KEEP_GOING_STAGING_MIT_OCW_20261127.json",
+    "stagingCommit": "3bfdb52bda2066d3ae37e00963ecf244bbd600ff",
+    "checks": [
+      "baseline",
+      "accounting",
+      "unique IDs",
+      "unique canonical links",
+      "baseline exact",
+      "no fabricated review or duration",
+      "source evidence",
+      "real RC3 integration builder",
+      "integrated dataset equality",
+      "integrated script syntax"
+    ],
+    "addedRecords": [
+      {
+        "id": "yt:o5gPABcGZwc",
+        "url": "https://www.youtube.com/watch?v=o5gPABcGZwc",
+        "title": "PyTorch Tutorial",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_review_mp4/",
+        "topic": "Программирование",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:6FkRvTtUc-o",
+        "url": "https://www.youtube.com/watch?v=6FkRvTtUc-o",
+        "title": "Lec 01. Introduction to Deep Learning",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec01_mp4/",
+        "topic": "Основы искусственного интеллекта",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:vidCX_dMCu0",
+        "url": "https://www.youtube.com/watch?v=vidCX_dMCu0",
+        "title": "Lec 02. How to Train a Neural Net",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec02_mp4/",
+        "topic": "ИИ-инженерия",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:ySaoWrv3T_Q",
+        "url": "https://www.youtube.com/watch?v=ySaoWrv3T_Q",
+        "title": "Lec 03. Approximation Theory",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec03_mp4/",
+        "topic": "Математика и статистика",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:bxVkZ4M-hIE",
+        "url": "https://www.youtube.com/watch?v=bxVkZ4M-hIE",
+        "title": "Lec 04. Architectures: Grids",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec04_mp4/",
+        "topic": "ИИ-инженерия",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:0niIwb37nF0",
+        "url": "https://www.youtube.com/watch?v=0niIwb37nF0",
+        "title": "Lec 05. Architectures: Graphs",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec05_mp4/",
+        "topic": "ИИ-инженерия",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:EiO8BBa-xdc",
+        "url": "https://www.youtube.com/watch?v=EiO8BBa-xdc",
+        "title": "Lec 06. Generalization Theory",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec06_mp4/",
+        "topic": "ИИ-инженерия",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:VcGPE4s_oNw",
+        "url": "https://www.youtube.com/watch?v=VcGPE4s_oNw",
+        "title": "Lec 07. Scaling Rules for Optimization",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec07_mp4/",
+        "topic": "ИИ-инженерия",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:Q1HOKrNeh2M",
+        "url": "https://www.youtube.com/watch?v=Q1HOKrNeh2M",
+        "title": "Lec 08. Architectures: Transformers",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec08_mp4/",
+        "topic": "Большие языковые модели",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:DC2Hw9DiLCg",
+        "url": "https://www.youtube.com/watch?v=DC2Hw9DiLCg",
+        "title": "Lec 09. Hacker's Guide to Deep Learning",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec09_mp4/",
+        "topic": "Практический ИИ",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:IiHknRHA-Gk",
+        "url": "https://www.youtube.com/watch?v=IiHknRHA-Gk",
+        "title": "Lec 10. Architectures: Memory",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec10_mp4/",
+        "topic": "ИИ-инженерия",
+        "playback": "not_tested"
+      },
+      {
+        "id": "yt:9GWd3SAWLbA",
+        "url": "https://www.youtube.com/watch?v=9GWd3SAWLbA",
+        "title": "Lec 21. Language Models",
+        "source": "https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/resources/mit6_7960f24_lec21_mp4/",
+        "topic": "Большие языковые модели",
+        "playback": "not_tested"
+      }
+    ],
+    "dedupScope": "RC3 and this batch only; inaccessible full reserve and other unpublished discovery sets not compared"
+  },
+  "blockers": [
+    {
+      "id": "B01",
+      "scope": "real browser QA",
+      "status": "BLOCKED",
+      "resume": "available permitted browser or exact local acceptance report"
+    },
+    {
+      "id": "B02",
+      "scope": "exact artifact transfer",
+      "status": "BLOCKED",
+      "resume": "authorized exact file transfer"
+    },
+    {
+      "id": "B03",
+      "scope": "full 1412 reserve reconciliation",
+      "status": "BLOCKED",
+      "resume": "authorized raw bytes"
+    },
+    {
+      "id": "B04",
+      "scope": "production release",
+      "status": "HOLD",
+      "resume": "all mandatory acceptance gates and authorization"
+    }
+  ],
+  "queue": [
+    {
+      "id": "META-RUTUBE-01",
+      "priority": "P1",
+      "status": "READY",
+      "deliverable": "verify existing unknown titles and metadata against exact source pages; record unresolved separately"
+    },
+    {
+      "id": "DISCOVERY-MIT-OCW-02",
+      "priority": "P1",
+      "status": "READY",
+      "deliverable": "remaining individually linked MIT video lectures; dedup against cumulative staging"
+    },
+    {
+      "id": "SELECT-EVIDENCE-01",
+      "priority": "P1",
+      "status": "READY",
+      "deliverable": "source-based evidence and review queue; no fabricated human acceptance"
+    },
+    {
+      "id": "QA-STATIC-01",
+      "priority": "P0",
+      "status": "READY",
+      "deliverable": "targeted source audit of unresolved security invariants; preserve release pin"
+    },
+    {
+      "id": "RC3-BROWSER",
+      "priority": "P0",
+      "status": "BLOCKED",
+      "depends": [
+        "B01",
+        "B02"
+      ]
+    },
+    {
+      "id": "RESERVE-1412",
+      "priority": "P1",
+      "status": "BLOCKED",
+      "depends": [
+        "B03"
+      ]
+    },
+    {
+      "id": "RELEASE-1.0",
+      "priority": "P0",
+      "status": "HOLD",
+      "depends": [
+        "B04"
+      ]
+    }
+  ],
+  "canonicalRcUnchanged": true,
+  "productionAuthorized": false,
+  "automationChanged": false
+}

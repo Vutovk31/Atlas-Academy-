@@ -1,0 +1,67 @@
+{
+  "schema": "keep-going-release-evidence/v1",
+  "release": "Warm Beta RC1",
+  "sourceCommit": "670b3d94d13011620544ebcf82fd89d3c01c98a5",
+  "releaseCommit": "b8974c7bc3c37afa51e3684609a235ae11602ba6",
+  "releaseBlob": "aa7dd243efff87ce065e16a86be97907e09a2d92",
+  "entry": "road5000/KEEP_GOING.html",
+  "scope": {
+    "records": 887,
+    "uniqueIds": 887,
+    "originalDatasetUnchanged": true,
+    "knownFullReserve": 1412,
+    "fullReserveIntegrated": false
+  },
+  "tests": {
+    "fullJsSyntax": "PASS",
+    "mockDomIntegration": {
+      "passed": 25,
+      "failed": 0,
+      "environment": "V8 full application script with DOM/storage test doubles and URL shim; no browser",
+      "checks": [
+        "startup",
+        "unique IDs",
+        "taxonomy",
+        "duration",
+        "render total",
+        "cards",
+        "empty analytics",
+        "empty plan",
+        "all candidates default",
+        "routes",
+        "editorial modal",
+        "no empty progress",
+        "completion",
+        "favorite",
+        "modal close",
+        "reset",
+        "topic filter",
+        "real editorial validator",
+        "daily journal",
+        "backup with real validators",
+        "accepted route",
+        "analytics",
+        "original dataset bytes",
+        "syntax",
+        "record count"
+      ]
+    },
+    "chromium": "NOT_RUN: container has Chromium but no authorized exact artifact transfer; DNS to raw.githubusercontent.com failed",
+    "playback": "NOT_RUN",
+    "securityReview": "OPEN"
+  },
+  "fixes": [
+    "default all languages",
+    "opening modal no longer creates progress record"
+  ],
+  "qaScript": "road5000/qa/test_keep_going_rc.py",
+  "qaScriptCommit": "4ec58af5d62de2b9f10bf3c74381b68a51abf73f",
+  "qaScriptStatus": "prepared, NOT_RUN",
+  "blockers": [
+    "full reserve inaccessible",
+    "browser acceptance",
+    "external playback",
+    "legacy integration builder targets older template"
+  ],
+  "releaseStatus": "RC_ONLY_NOT_PRODUCTION"
+}

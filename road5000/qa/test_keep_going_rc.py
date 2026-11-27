@@ -1,11 +1,11 @@
-"""KEEP GOING RC2 browser acceptance (NOT_RUN at creation).
+"""KEEP GOING RC3 browser acceptance (NOT_RUN at creation).
 Run from checkout: python -m pip install playwright
 python -m playwright install chromium
 python road5000/qa/test_keep_going_rc.py
 Optional: set CHROMIUM_PATH to an installed Chromium executable.
 Only synthetic local browser profile is modified; third-party network blocked.
-Pinned RC commit d4935d145ecb8bf5c516c16ea8cc5e725820f56b
-Pinned RC blob 6fa0e8d737cd593aaf8c7a64be364e315d0748e5
+Pinned RC commit bf0bdc2e1dc51771a68111b09b011e5be6377db6
+Pinned RC blob ce3190e95895d2c41f496683f0e50d99d55ab032
 """
 import hashlib
 import json
@@ -19,7 +19,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 FILE = ROOT / "KEEP_GOING.html"
-BLOB = "6fa0e8d737cd593aaf8c7a64be364e315d0748e5"
+BLOB = "ce3190e95895d2c41f496683f0e50d99d55ab032"
 
 def run():
     raw = FILE.read_bytes()
@@ -81,6 +81,21 @@ def run():
             page.locator("#backup-apply").click()
             assert "Объединение сохранено" in page.locator("#backup-status").inner_text()
             assert page.evaluate("daily.sessions.length") == 1
+            # Two tabs: stale journal writes must not overwrite a newer snapshot.
+            second = context.new_page()
+            second.on("pageerror", lambda error: errors.append(str(error)))
+            second.goto(url, wait_until="domcontentloaded")
+            second.locator('.nav [data-page="routes"]').click()
+            second.locator("#daily-minutes").fill("10")
+            second.locator("#daily-log").click()
+            assert second.evaluate("daily.sessions.length") == 2
+            page.locator("#daily-minutes").fill("20")
+            page.locator("#daily-log").click()
+            assert "Не сохранено" in page.locator("#daily-msg").inner_text()
+            assert page.evaluate("JSON.parse(localStorage.getItem(DAILY_STORAGE)).sessions.length") == 2
+            page.reload(wait_until="domcontentloaded")
+            assert page.evaluate("daily.sessions.length") == 2
+            second.close()
             page.set_viewport_size({"width": 390, "height": 844})
             page.locator('.nav [data-page="library"]').click()
             assert page.locator("#search").is_visible()
@@ -91,7 +106,7 @@ def run():
     finally:
         server.shutdown()
         server.server_close()
-    print("PASS: Chromium smoke acceptance on pinned RC2 blob; external playback NOT_RUN")
+    print("PASS: Chromium smoke acceptance on pinned RC3 blob; external playback NOT_RUN")
 
 if __name__ == "__main__":
     run()

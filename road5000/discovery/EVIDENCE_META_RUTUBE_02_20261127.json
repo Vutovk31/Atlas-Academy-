@@ -1,0 +1,1199 @@
+{
+  "id": "META-RUTUBE-02",
+  "status": "DONE_STAGED",
+  "inputHead": "5c4ce0aeaac48c38fef572558ebcc5f134492b7f",
+  "previousStagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_01_20261127.json",
+  "previousStagingBlob": "f388e2a184a02aebdfe1d50e99ddfd8c3cfaa6aa",
+  "stagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_02_20261127.json",
+  "stagingBlob": "dabc7f40acf4c21ab4c54cc34a2ed5a6f444f1b7",
+  "stagingTotal": 911,
+  "examined": 18,
+  "updated": 18,
+  "added": 0,
+  "deleted": 0,
+  "placeholderBefore": 167,
+  "placeholderAfter": 149,
+  "rutubeTotal": 587,
+  "canonicalKeyCount": 911,
+  "checks": {
+    "baseline": true,
+    "rcPin": true,
+    "scope": true,
+    "count": true,
+    "identityOrder": true,
+    "unchangedOthers": true,
+    "targetAccounting": true,
+    "uniqueIds": true,
+    "uniqueUrls": true,
+    "canonicalKeys": true,
+    "canonicalSequence": true,
+    "deferredPreserved": true,
+    "reviewRightsPreserved": true,
+    "sourceEvidence": true
+  },
+  "changes": [
+    {
+      "id": "recovered:rt:bcae70bd99944c297373a95443072812",
+      "url": "https://rutube.ru/video/bcae70bd99944c297373a95443072812/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Тайм-менеджмент. 5 принципов управления собой #ВиталийАнтощенко #таймменеджмент",
+        "author": "Виталий Антощенко",
+        "date": "2025-04-08",
+        "durationMinutes": 8,
+        "durationLabel": "00:07:37",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/bcae70bd99944c297373a95443072812/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/bcae70bd99944c297373a95443072812/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "last month",
+          "publisher": "Виталий Антощенко",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2025-04-08",
+          "durationSeconds": 457,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:95989ee6865c72143f8b1532bf1bee26",
+      "url": "https://rutube.ru/video/95989ee6865c72143f8b1532bf1bee26/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Заменит ли нас искусственный интеллект? | Савелий Ленивин Лекция 2025 | Мослекторий",
+        "author": "Мослекторий",
+        "date": "2025-12-12",
+        "durationMinutes": 45,
+        "durationLabel": "00:45:07",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/95989ee6865c72143f8b1532bf1bee26/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/95989ee6865c72143f8b1532bf1bee26/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "last month",
+          "publisher": "Мослекторий",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2025-12-12",
+          "durationSeconds": 2707,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:75754a360a9122c195b8a41bf26e77e4",
+      "url": "https://rutube.ru/video/75754a360a9122c195b8a41bf26e77e4/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Как мы выстраиваем управляемую агентскую разработку — от промптов до 29,5 часа автономной работы",
+        "author": "ГНИВЦ",
+        "date": "2026-10-19",
+        "durationMinutes": 64,
+        "durationLabel": "01:03:51",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/75754a360a9122c195b8a41bf26e77e4/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/75754a360a9122c195b8a41bf26e77e4/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "yesterday",
+          "publisher": "ГНИВЦ",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2026-10-19",
+          "durationSeconds": 3831,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:46288efa644fe2bdf0d8be0f8b7ee7fd",
+      "url": "https://rutube.ru/video/46288efa644fe2bdf0d8be0f8b7ee7fd/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Внутри кодинг агентов Claude, Cursor, Copilot: что происходит на самом деле",
+        "author": "balun.courses",
+        "date": "2026-06-19",
+        "durationMinutes": 13,
+        "durationLabel": "00:13:29",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/46288efa644fe2bdf0d8be0f8b7ee7fd/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/46288efa644fe2bdf0d8be0f8b7ee7fd/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "2 weeks ago",
+          "publisher": "balun.courses",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2026-06-19",
+          "durationSeconds": 809,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:9209eebb62ba5df7f6ef60962aca5fba",
+      "url": "https://rutube.ru/video/9209eebb62ba5df7f6ef60962aca5fba/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "ИИ-агенты. AI agents. Лекция с интенсива трека Наука о данных, Летняя цифровая школа Сбера",
+        "author": "Артур Шайхутдинов",
+        "date": "2025-08-27",
+        "durationMinutes": 88,
+        "durationLabel": "01:27:38",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/9209eebb62ba5df7f6ef60962aca5fba/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/9209eebb62ba5df7f6ef60962aca5fba/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "2 months ago",
+          "publisher": "Артур Шайхутдинов",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2025-08-27",
+          "durationSeconds": 5258,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:528589b416592d670cf908681bbbe116",
+      "url": "https://rutube.ru/video/528589b416592d670cf908681bbbe116/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Концепция ИИ-агентов и мультиагентных систем // Демо-занятие курса «NLP. Advanced»",
+        "author": "7 Патчей",
+        "date": "2026-09-11",
+        "durationMinutes": 126,
+        "durationLabel": "02:05:50",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/528589b416592d670cf908681bbbe116/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/528589b416592d670cf908681bbbe116/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "today",
+          "publisher": "7 Патчей",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2026-09-11",
+          "durationSeconds": 7550,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:96ef19141f04dbb5b1e6ffb2fdd9bfe7",
+      "url": "https://rutube.ru/video/96ef19141f04dbb5b1e6ffb2fdd9bfe7/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Артем Самойлов. Мультиагентные системы и автопромптинг",
+        "author": "Электронные хитрости",
+        "date": "2026-10-22",
+        "durationMinutes": 46,
+        "durationLabel": "00:46:17",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/96ef19141f04dbb5b1e6ffb2fdd9bfe7/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/96ef19141f04dbb5b1e6ffb2fdd9bfe7/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "today",
+          "publisher": "Электронные хитрости",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2026-10-22",
+          "durationSeconds": 2777,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:2c2d0bda24b7af56e0a6c4d4a310e041",
+      "url": "https://rutube.ru/video/2c2d0bda24b7af56e0a6c4d4a310e041/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Введение в ИИ-агенты. Что такое ИИ-агенты. Базовые принципы работы. Наука о данных Летняя школа Сбер",
+        "author": "Артур Шайхутдинов",
+        "date": "2025-08-10",
+        "durationMinutes": 48,
+        "durationLabel": "00:47:55",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/2c2d0bda24b7af56e0a6c4d4a310e041/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/2c2d0bda24b7af56e0a6c4d4a310e041/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "2 weeks ago",
+          "publisher": "Артур Шайхутдинов",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2025-08-10",
+          "durationSeconds": 2875,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:b7c628fafd9c2e37c17bea0fa0d101c4",
+      "url": "https://rutube.ru/video/b7c628fafd9c2e37c17bea0fa0d101c4/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Введение в ИИ-агенты. Как агенты работают с информацией, документами. Мультимодальность в ИИ агентах",
+        "author": "Артур Шайхутдинов",
+        "date": "2025-08-11",
+        "durationMinutes": 38,
+        "durationLabel": "00:37:59",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/b7c628fafd9c2e37c17bea0fa0d101c4/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/b7c628fafd9c2e37c17bea0fa0d101c4/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "5 months ago",
+          "publisher": "Артур Шайхутдинов",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2025-08-11",
+          "durationSeconds": 2279,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:efef0bd4dcb79a795fa6aa1c3dfdff86",
+      "url": "https://rutube.ru/video/efef0bd4dcb79a795fa6aa1c3dfdff86/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "AI-агенты и MCP: как разгрузить команду и ускорить бизнес. Онлайн-митап 27.11.25",
+        "author": "Битрикс24. Обучение",
+        "date": "2025-11-25",
+        "durationMinutes": 49,
+        "durationLabel": "00:49:12",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/efef0bd4dcb79a795fa6aa1c3dfdff86/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/efef0bd4dcb79a795fa6aa1c3dfdff86/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "2 days ago",
+          "publisher": "Битрикс24. Обучение",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2025-11-25",
+          "durationSeconds": 2952,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:af58b097d525e93ab7c2f2255cd77967",
+      "url": "https://rutube.ru/video/af58b097d525e93ab7c2f2255cd77967/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Как работают AI-агенты: MCP, Function Calling, архитектура и примеры",
+        "author": "Галера Морева",
+        "date": "2025-12-29",
+        "durationMinutes": 39,
+        "durationLabel": "00:39:16",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/af58b097d525e93ab7c2f2255cd77967/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/af58b097d525e93ab7c2f2255cd77967/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "2 weeks ago",
+          "publisher": "Галера Морева",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2025-12-29",
+          "durationSeconds": 2356,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:d3077632cb46b0411426b23eb8eb1133",
+      "url": "https://rutube.ru/video/d3077632cb46b0411426b23eb8eb1133/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Эффективное общение с чат-ботами и промпт-инжиниринг| Лекция | ИИ | Искусственный интеллект",
+        "author": "Академия искусственного интеллекта",
+        "date": "2024-08-19",
+        "durationMinutes": 79,
+        "durationLabel": "01:18:33",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/d3077632cb46b0411426b23eb8eb1133/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/d3077632cb46b0411426b23eb8eb1133/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "5 months ago",
+          "publisher": "Академия искусственного интеллекта",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2024-08-19",
+          "durationSeconds": 4713,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:e3e6ebc34aeb64ea1f686517cd27901d",
+      "url": "https://rutube.ru/video/e3e6ebc34aeb64ea1f686517cd27901d/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Использование векторных БД в n8n лекция Михаила Бакуничева от 16.01.2026",
+        "author": "Филин и Сборка",
+        "date": "2026-09-12",
+        "durationMinutes": 60,
+        "durationLabel": "00:59:30",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/e3e6ebc34aeb64ea1f686517cd27901d/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/e3e6ebc34aeb64ea1f686517cd27901d/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "2 months ago",
+          "publisher": "Филин и Сборка",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2026-09-12",
+          "durationSeconds": 3570,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:2148617bc118fd128019a29a1bdfb346",
+      "url": "https://rutube.ru/video/2148617bc118fd128019a29a1bdfb346/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Знаменитая лекция в Гарварде про ИИ",
+        "author": "AI из первых уст",
+        "date": "2026-03-17",
+        "durationMinutes": 47,
+        "durationLabel": "00:47:25",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/2148617bc118fd128019a29a1bdfb346/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/2148617bc118fd128019a29a1bdfb346/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "2 weeks ago",
+          "publisher": "AI из первых уст",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2026-03-17",
+          "durationSeconds": 2845,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:fadfc51d2494ea881ab4023bb2360006",
+      "url": "https://rutube.ru/video/fadfc51d2494ea881ab4023bb2360006/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Введение в ИИ-агенты. Мультиагентное взаимодействие. Архитектуры мультиагентных систем",
+        "author": "Артур Шайхутдинов",
+        "date": "2025-08-12",
+        "durationMinutes": 61,
+        "durationLabel": "01:00:31",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/fadfc51d2494ea881ab4023bb2360006/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/fadfc51d2494ea881ab4023bb2360006/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "1.1 years ago",
+          "publisher": "Артур Шайхутдинов",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2025-08-12",
+          "durationSeconds": 3631,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:b824c0c24d035445da5e7fe2f3876624",
+      "url": "https://rutube.ru/video/b824c0c24d035445da5e7fe2f3876624/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Перспективы применения ИИ-агентов. Потенциальные возможности автоматизации. Перспективные сценарии",
+        "author": "Артур Шайхутдинов",
+        "date": "2025-08-18",
+        "durationMinutes": 34,
+        "durationLabel": "00:33:58",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/b824c0c24d035445da5e7fe2f3876624/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/b824c0c24d035445da5e7fe2f3876624/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "today",
+          "publisher": "Артур Шайхутдинов",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2025-08-18",
+          "durationSeconds": 2038,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:3feffb657ed3047f0903da0ed17302f3",
+      "url": "https://rutube.ru/video/3feffb657ed3047f0903da0ed17302f3/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "Перспективы применения ИИ-агентов. Долгосрочные преимущества. Практикум: проектирование агентов",
+        "author": "Артур Шайхутдинов",
+        "date": "2025-08-19",
+        "durationMinutes": 30,
+        "durationLabel": "00:30:16",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/3feffb657ed3047f0903da0ed17302f3/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/3feffb657ed3047f0903da0ed17302f3/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "2 months ago",
+          "publisher": "Артур Шайхутдинов",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2025-08-19",
+          "durationSeconds": 1816,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    },
+    {
+      "id": "recovered:rt:effb983161a092481b3aa8c1b336f3e1",
+      "url": "https://rutube.ru/video/effb983161a092481b3aa8c1b336f3e1/",
+      "before": {
+        "title": "Название требует проверки",
+        "author": "Автор не проверен",
+        "status": "discovery_unreviewed"
+      },
+      "after": {
+        "title": "n8n для начинающих: автоматизация через нейросети с ChatGPT",
+        "author": "Стас Быков",
+        "date": "2026-09-23",
+        "durationMinutes": 17,
+        "durationLabel": "00:16:46",
+        "status": "metadata_checked_not_editorial",
+        "sourceRef": "https://rutube.ru/video/effb983161a092481b3aa8c1b336f3e1/",
+        "sourceEvidence": {
+          "sourcePage": "https://rutube.ru/video/effb983161a092481b3aa8c1b336f3e1/",
+          "checkedDate": "2026-11-27",
+          "sourcePageStatus": "retrieved_via_web_index",
+          "indexCrawlAgeReported": "last week",
+          "publisher": "Стас Быков",
+          "authorBasis": "channel shown on watch page; speaker and original authorship not independently verified",
+          "publishedDate": "2026-09-23",
+          "durationSeconds": 1006,
+          "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+          "playback": "not_tested",
+          "editorialReview": "not_performed"
+        }
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "recovered:https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e",
+      "url": "https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e/",
+      "reason": "Direct page retrieval failed; exact ID web search returned no results. Not evidence of deletion.",
+      "retryCondition": "new available source route"
+    }
+  ],
+  "remainingUnattempted": [
+    {
+      "id": "recovered:rt:3f5cdf260df59e5452b214fb9a8a59e9",
+      "url": "https://rutube.ru/video/3f5cdf260df59e5452b214fb9a8a59e9/"
+    },
+    {
+      "id": "recovered:rt:f258815b8231fc851a138fd6dc29b214",
+      "url": "https://rutube.ru/video/f258815b8231fc851a138fd6dc29b214/"
+    },
+    {
+      "id": "recovered:rt:176bab54eebee380bdf1bc9a4cbe1dc3",
+      "url": "https://rutube.ru/video/176bab54eebee380bdf1bc9a4cbe1dc3/"
+    },
+    {
+      "id": "recovered:rt:c03f4b2266be549cfa659759d86e0441",
+      "url": "https://rutube.ru/video/c03f4b2266be549cfa659759d86e0441/"
+    },
+    {
+      "id": "recovered:rt:49d7a645ffd1a53e69b30cef2b67a056",
+      "url": "https://rutube.ru/video/49d7a645ffd1a53e69b30cef2b67a056/"
+    },
+    {
+      "id": "recovered:rt:f6cf8a550f2ca562ce65d119684c1608",
+      "url": "https://rutube.ru/video/f6cf8a550f2ca562ce65d119684c1608/"
+    },
+    {
+      "id": "recovered:rt:9a7b0613422d6ae267dc8e6dba7e07db",
+      "url": "https://rutube.ru/video/9a7b0613422d6ae267dc8e6dba7e07db/"
+    },
+    {
+      "id": "recovered:rt:842efc7c7d44ae51903c2cd2c59cab64",
+      "url": "https://rutube.ru/video/842efc7c7d44ae51903c2cd2c59cab64/"
+    },
+    {
+      "id": "recovered:rt:4246052548509a0fb929cc5828e8588a",
+      "url": "https://rutube.ru/video/4246052548509a0fb929cc5828e8588a/"
+    },
+    {
+      "id": "recovered:rt:b8300e558d9bc24cc224d55b9b646c0d",
+      "url": "https://rutube.ru/video/b8300e558d9bc24cc224d55b9b646c0d/"
+    },
+    {
+      "id": "recovered:rt:7f6a7e609ad69cbc36fdea21a10d3cb5",
+      "url": "https://rutube.ru/video/7f6a7e609ad69cbc36fdea21a10d3cb5/"
+    },
+    {
+      "id": "recovered:rt:d3aa13f38ba9137cca2b3568d1b73550",
+      "url": "https://rutube.ru/video/d3aa13f38ba9137cca2b3568d1b73550/"
+    },
+    {
+      "id": "recovered:rt:287f935faffb2140f333293069be6fa9",
+      "url": "https://rutube.ru/video/287f935faffb2140f333293069be6fa9/"
+    },
+    {
+      "id": "recovered:rt:ac6ac7a1dfc97a959f447cf89427503a",
+      "url": "https://rutube.ru/video/ac6ac7a1dfc97a959f447cf89427503a/"
+    },
+    {
+      "id": "recovered:rt:d80d93d1295c8381eaed5b0fd077ec86",
+      "url": "https://rutube.ru/video/d80d93d1295c8381eaed5b0fd077ec86/"
+    },
+    {
+      "id": "recovered:rt:da34df592bbd3abe5bb407d844379fcb",
+      "url": "https://rutube.ru/video/da34df592bbd3abe5bb407d844379fcb/"
+    },
+    {
+      "id": "recovered:rt:a9d869a500d38ef55cb5126ac9e74b78",
+      "url": "https://rutube.ru/video/a9d869a500d38ef55cb5126ac9e74b78/"
+    },
+    {
+      "id": "recovered:rt:b04445880669739c649150ecb0e94c4d",
+      "url": "https://rutube.ru/video/b04445880669739c649150ecb0e94c4d/"
+    },
+    {
+      "id": "recovered:rt:517c7782affdae115b6de9525b1fe177",
+      "url": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/"
+    },
+    {
+      "id": "recovered:rt:4ac5b54def244d0d1d561d43057ed15a",
+      "url": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/"
+    },
+    {
+      "id": "recovered:rt:024a7bd92f3cffd6749b54e731a4c8c8",
+      "url": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/"
+    },
+    {
+      "id": "recovered:rt:64d2e9a709bf311080fccac5a7a04ea4",
+      "url": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/"
+    },
+    {
+      "id": "recovered:rt:8d4ed18828910f59243640326da7ed04",
+      "url": "https://rutube.ru/video/8d4ed18828910f59243640326da7ed04/"
+    },
+    {
+      "id": "recovered:rt:f33cf2556b5eed3d58a870a86266276e",
+      "url": "https://rutube.ru/video/f33cf2556b5eed3d58a870a86266276e/"
+    },
+    {
+      "id": "recovered:rt:07da081f4819acb5c45501ebdf3567ef",
+      "url": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/"
+    },
+    {
+      "id": "recovered:rt:481662d805d312f76865862b0be852ee",
+      "url": "https://rutube.ru/video/481662d805d312f76865862b0be852ee/"
+    },
+    {
+      "id": "recovered:rt:fab9c210143ae6489c3aa324172ba31e",
+      "url": "https://rutube.ru/video/fab9c210143ae6489c3aa324172ba31e/"
+    },
+    {
+      "id": "recovered:rt:27d07afac88d61905d15b3a476b1b83a",
+      "url": "https://rutube.ru/video/27d07afac88d61905d15b3a476b1b83a/"
+    },
+    {
+      "id": "recovered:rt:2e03cbaf9c43583f1630d64a0d7fe0c7",
+      "url": "https://rutube.ru/video/2e03cbaf9c43583f1630d64a0d7fe0c7/"
+    },
+    {
+      "id": "recovered:rt:53455dac19655ffff63c34f87c3d4009",
+      "url": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/"
+    },
+    {
+      "id": "recovered:rt:f8f79b097269afdb08e2d184b26f0bdd",
+      "url": "https://rutube.ru/video/f8f79b097269afdb08e2d184b26f0bdd/"
+    },
+    {
+      "id": "recovered:rt:1b549cb7b5ae83509e3c6ec8edffa26f",
+      "url": "https://rutube.ru/video/1b549cb7b5ae83509e3c6ec8edffa26f/"
+    },
+    {
+      "id": "recovered:rt:2a55da78983c76a6fcfbfb324313fc4b",
+      "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/"
+    },
+    {
+      "id": "recovered:rt:c41fa2d46fbf14e0cdb75d48b578b6d6",
+      "url": "https://rutube.ru/video/c41fa2d46fbf14e0cdb75d48b578b6d6/"
+    },
+    {
+      "id": "recovered:rt:886d89904a7a2179f88e81fa03e18efb",
+      "url": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/"
+    },
+    {
+      "id": "recovered:rt:3e222f58eaa2e315efb45d65b227d826",
+      "url": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/"
+    },
+    {
+      "id": "recovered:rt:9ad01966b6a81ba24e7eaff4d65a91bf",
+      "url": "https://rutube.ru/video/9ad01966b6a81ba24e7eaff4d65a91bf/"
+    },
+    {
+      "id": "recovered:rt:75e7c2d233ec1e7ded56913202d4695b",
+      "url": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/"
+    },
+    {
+      "id": "recovered:rt:18ccce50ef2a902aee6d259ee3159c42",
+      "url": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/"
+    },
+    {
+      "id": "recovered:rt:3f4b0e75c7442c368b996b19abc38bab",
+      "url": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/"
+    },
+    {
+      "id": "recovered:rt:2b49440c1bff9e13773f9192d80e7ef9",
+      "url": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/"
+    },
+    {
+      "id": "recovered:rt:56af77da7d9cfea1963f49887139ce5c",
+      "url": "https://rutube.ru/video/56af77da7d9cfea1963f49887139ce5c/"
+    },
+    {
+      "id": "recovered:rt:5d907f7ab071b6ecc94d75a7836c8a73",
+      "url": "https://rutube.ru/video/5d907f7ab071b6ecc94d75a7836c8a73/"
+    },
+    {
+      "id": "recovered:rt:cb681a22a5a187aacc892d8eb222d0a3",
+      "url": "https://rutube.ru/video/cb681a22a5a187aacc892d8eb222d0a3/"
+    },
+    {
+      "id": "recovered:rt:118282e8fe66e6a40a556f960294d4de",
+      "url": "https://rutube.ru/video/118282e8fe66e6a40a556f960294d4de/"
+    },
+    {
+      "id": "recovered:rt:cb3dc692751151d944fbce9cbdb54c37",
+      "url": "https://rutube.ru/video/cb3dc692751151d944fbce9cbdb54c37/"
+    },
+    {
+      "id": "recovered:rt:d843fe49330365461d8e884c1945bd27",
+      "url": "https://rutube.ru/video/d843fe49330365461d8e884c1945bd27/"
+    },
+    {
+      "id": "recovered:rt:58d2162216cb3dcc269f12a8cf7b136c",
+      "url": "https://rutube.ru/video/58d2162216cb3dcc269f12a8cf7b136c/"
+    },
+    {
+      "id": "recovered:rt:b119774f8d4aa0a50023311078b69f14",
+      "url": "https://rutube.ru/video/b119774f8d4aa0a50023311078b69f14/"
+    },
+    {
+      "id": "recovered:rt:40f74375b14e4b751b4ad9e6ac17c60b",
+      "url": "https://rutube.ru/video/40f74375b14e4b751b4ad9e6ac17c60b/"
+    },
+    {
+      "id": "recovered:rt:94040053b8895a391377949d1a88c531",
+      "url": "https://rutube.ru/video/94040053b8895a391377949d1a88c531/"
+    },
+    {
+      "id": "recovered:rt:bd4a6af58c38e9ed2bf12f6c0c8a6ef8",
+      "url": "https://rutube.ru/video/bd4a6af58c38e9ed2bf12f6c0c8a6ef8/"
+    },
+    {
+      "id": "recovered:rt:247bf6d315d625abfc434e1d97563811",
+      "url": "https://rutube.ru/video/247bf6d315d625abfc434e1d97563811/"
+    },
+    {
+      "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
+      "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/"
+    },
+    {
+      "id": "recovered:rt:f301bb4979f28375658ba33c8f59a1f8",
+      "url": "https://rutube.ru/video/f301bb4979f28375658ba33c8f59a1f8/"
+    },
+    {
+      "id": "recovered:rt:5b4e726e27516b35ad68145e75c52da2",
+      "url": "https://rutube.ru/video/5b4e726e27516b35ad68145e75c52da2/"
+    },
+    {
+      "id": "recovered:rt:6a858aab4ada17575ce68951ec2fb315",
+      "url": "https://rutube.ru/video/6a858aab4ada17575ce68951ec2fb315/"
+    },
+    {
+      "id": "recovered:rt:559b2c47f212a5df29e7cb951e4c771d",
+      "url": "https://rutube.ru/video/559b2c47f212a5df29e7cb951e4c771d/"
+    },
+    {
+      "id": "recovered:rt:59b459744bc7227a88eda45b3a3692d3",
+      "url": "https://rutube.ru/video/59b459744bc7227a88eda45b3a3692d3/"
+    },
+    {
+      "id": "recovered:rt:86f83df700e553a88e5ab00489505a3a",
+      "url": "https://rutube.ru/video/86f83df700e553a88e5ab00489505a3a/"
+    },
+    {
+      "id": "recovered:rt:9849dfa87b193371c7c023fd512e66b4",
+      "url": "https://rutube.ru/video/9849dfa87b193371c7c023fd512e66b4/"
+    },
+    {
+      "id": "recovered:rt:759af52c5208befcc98f0666b7ad82da",
+      "url": "https://rutube.ru/video/759af52c5208befcc98f0666b7ad82da/"
+    },
+    {
+      "id": "recovered:rt:4ab341b462f7728b5564b056ec4e3337",
+      "url": "https://rutube.ru/video/4ab341b462f7728b5564b056ec4e3337/"
+    },
+    {
+      "id": "recovered:rt:2b89a406080a8f237bd73330f5558bb8",
+      "url": "https://rutube.ru/video/2b89a406080a8f237bd73330f5558bb8/"
+    },
+    {
+      "id": "recovered:rt:e7b7a9c2e2139f907ac20dfeb48739e6",
+      "url": "https://rutube.ru/video/e7b7a9c2e2139f907ac20dfeb48739e6/"
+    },
+    {
+      "id": "recovered:rt:92c2c8fa86e212b432a2441e35811cd6",
+      "url": "https://rutube.ru/video/92c2c8fa86e212b432a2441e35811cd6/"
+    },
+    {
+      "id": "recovered:rt:710d0ecef29d2826ff3d2420187a572b",
+      "url": "https://rutube.ru/video/710d0ecef29d2826ff3d2420187a572b/"
+    },
+    {
+      "id": "recovered:rt:92fa884ee46d096711e60c689b86c275",
+      "url": "https://rutube.ru/video/92fa884ee46d096711e60c689b86c275/"
+    },
+    {
+      "id": "recovered:rt:330e33e57dd2ce9b7394a72e03c92612",
+      "url": "https://rutube.ru/video/330e33e57dd2ce9b7394a72e03c92612/"
+    },
+    {
+      "id": "recovered:rt:17892fd9ea7bd953bef666c4a567b368",
+      "url": "https://rutube.ru/video/17892fd9ea7bd953bef666c4a567b368/"
+    },
+    {
+      "id": "recovered:rt:7d32501e2a53722182bf2aba852f596b",
+      "url": "https://rutube.ru/video/7d32501e2a53722182bf2aba852f596b/"
+    },
+    {
+      "id": "recovered:rt:d3a392b636e62da2a7a6895db0c7a744",
+      "url": "https://rutube.ru/video/d3a392b636e62da2a7a6895db0c7a744/"
+    },
+    {
+      "id": "recovered:rt:eb21eba9c6e35cfcaffa9dc8b3ca25f7",
+      "url": "https://rutube.ru/video/eb21eba9c6e35cfcaffa9dc8b3ca25f7/"
+    },
+    {
+      "id": "recovered:rt:71151a74234533276b264859aba635fd",
+      "url": "https://rutube.ru/video/71151a74234533276b264859aba635fd/"
+    },
+    {
+      "id": "recovered:rt:d4eb5c87d1e020301286ffdca79972aa",
+      "url": "https://rutube.ru/video/d4eb5c87d1e020301286ffdca79972aa/"
+    },
+    {
+      "id": "recovered:rt:1b4571a8c61222619b5b39778bdbb64b",
+      "url": "https://rutube.ru/video/1b4571a8c61222619b5b39778bdbb64b/"
+    },
+    {
+      "id": "recovered:rt:567648805317b344570f421e77494f81",
+      "url": "https://rutube.ru/video/567648805317b344570f421e77494f81/"
+    },
+    {
+      "id": "recovered:rt:17478af2b9a69f8836f23eadd0f799ff",
+      "url": "https://rutube.ru/video/17478af2b9a69f8836f23eadd0f799ff/"
+    },
+    {
+      "id": "recovered:rt:50698bdd3b49166e60baf2139c083913",
+      "url": "https://rutube.ru/video/50698bdd3b49166e60baf2139c083913/"
+    },
+    {
+      "id": "recovered:rt:725d6a43f437f83bfd80380a892f945f",
+      "url": "https://rutube.ru/video/725d6a43f437f83bfd80380a892f945f/"
+    },
+    {
+      "id": "recovered:rt:9da6dfb97f2af578f89ee4a1ec4c4728",
+      "url": "https://rutube.ru/video/9da6dfb97f2af578f89ee4a1ec4c4728/"
+    },
+    {
+      "id": "recovered:rt:0aa9b7b8f2baaea777dca3b79fb0e66b",
+      "url": "https://rutube.ru/video/0aa9b7b8f2baaea777dca3b79fb0e66b/"
+    },
+    {
+      "id": "recovered:rt:c582c7cabe35f941a8636079323bb4a8",
+      "url": "https://rutube.ru/video/c582c7cabe35f941a8636079323bb4a8/"
+    },
+    {
+      "id": "recovered:rt:bf9a82d615aa3c285aee06d6d9e72e85",
+      "url": "https://rutube.ru/video/bf9a82d615aa3c285aee06d6d9e72e85/"
+    },
+    {
+      "id": "recovered:rt:57e896ba379febeac7f768486e16780b",
+      "url": "https://rutube.ru/video/57e896ba379febeac7f768486e16780b/"
+    },
+    {
+      "id": "recovered:rt:9d5185536d0b1d4d659a4db4b8586b1e",
+      "url": "https://rutube.ru/video/9d5185536d0b1d4d659a4db4b8586b1e/"
+    },
+    {
+      "id": "recovered:rt:35f3753decda86408f075eb6bd7d4225",
+      "url": "https://rutube.ru/video/35f3753decda86408f075eb6bd7d4225/"
+    },
+    {
+      "id": "recovered:rt:86d98f2515c25e65364264d129c2b45b",
+      "url": "https://rutube.ru/video/86d98f2515c25e65364264d129c2b45b/"
+    },
+    {
+      "id": "recovered:rt:f8973507b39ad8f74c2a7093e263116d",
+      "url": "https://rutube.ru/video/f8973507b39ad8f74c2a7093e263116d/"
+    },
+    {
+      "id": "recovered:rt:c68582631e74344733594b97e94b53b9",
+      "url": "https://rutube.ru/video/c68582631e74344733594b97e94b53b9/"
+    },
+    {
+      "id": "recovered:rt:fbcca3c5fc1d50131e160f8c03b921a8",
+      "url": "https://rutube.ru/video/fbcca3c5fc1d50131e160f8c03b921a8/"
+    },
+    {
+      "id": "recovered:rt:d32fff2756dc4428cdc3e0270e4c51de",
+      "url": "https://rutube.ru/video/d32fff2756dc4428cdc3e0270e4c51de/"
+    },
+    {
+      "id": "recovered:rt:e7e222c83d5ba7d27459d79ddde177ef",
+      "url": "https://rutube.ru/video/e7e222c83d5ba7d27459d79ddde177ef/"
+    },
+    {
+      "id": "recovered:rt:919dadd3884cc89bba2dd3841073df11",
+      "url": "https://rutube.ru/video/919dadd3884cc89bba2dd3841073df11/"
+    },
+    {
+      "id": "recovered:rt:84970a9ae6971b72e2c256aedead3714",
+      "url": "https://rutube.ru/video/84970a9ae6971b72e2c256aedead3714/"
+    },
+    {
+      "id": "recovered:rt:320425055b06da5aa9831fe0d921c73a",
+      "url": "https://rutube.ru/video/320425055b06da5aa9831fe0d921c73a/"
+    },
+    {
+      "id": "recovered:rt:ac0f67e6ddf451b26bd1422f5094a9bf",
+      "url": "https://rutube.ru/video/ac0f67e6ddf451b26bd1422f5094a9bf/"
+    },
+    {
+      "id": "recovered:rt:7fbb34b518c826259a48a012c2ca7ec6",
+      "url": "https://rutube.ru/video/7fbb34b518c826259a48a012c2ca7ec6/"
+    },
+    {
+      "id": "recovered:rt:2c56921d3a0c4cd110f62ba5e381bfe3",
+      "url": "https://rutube.ru/video/2c56921d3a0c4cd110f62ba5e381bfe3/"
+    },
+    {
+      "id": "recovered:rt:49a19e095f7a33dfb443662ac17d2682",
+      "url": "https://rutube.ru/video/49a19e095f7a33dfb443662ac17d2682/"
+    },
+    {
+      "id": "recovered:rt:437066273e34e80732cba700994f42d2",
+      "url": "https://rutube.ru/video/437066273e34e80732cba700994f42d2/"
+    },
+    {
+      "id": "recovered:rt:8168b5b10ff4197a5b1c0064f2976ab2",
+      "url": "https://rutube.ru/video/8168b5b10ff4197a5b1c0064f2976ab2/"
+    },
+    {
+      "id": "recovered:rt:8f2879d8f4cdbe5a4c7130df868bed7c",
+      "url": "https://rutube.ru/video/8f2879d8f4cdbe5a4c7130df868bed7c/"
+    },
+    {
+      "id": "recovered:rt:5e95a75958519f104eb52b011128e5da",
+      "url": "https://rutube.ru/video/5e95a75958519f104eb52b011128e5da/"
+    },
+    {
+      "id": "recovered:rt:76b7c5ddfa24688461130fb8c699af00",
+      "url": "https://rutube.ru/video/76b7c5ddfa24688461130fb8c699af00/"
+    },
+    {
+      "id": "recovered:rt:a69a6b6d7a448d2e136603a9a2beeee7",
+      "url": "https://rutube.ru/video/a69a6b6d7a448d2e136603a9a2beeee7/"
+    },
+    {
+      "id": "recovered:rt:13970f36fa0e0ca69cf26043445a9aab",
+      "url": "https://rutube.ru/video/13970f36fa0e0ca69cf26043445a9aab/"
+    },
+    {
+      "id": "recovered:rt:8289937502870a51a077fdec2e8990e6",
+      "url": "https://rutube.ru/video/8289937502870a51a077fdec2e8990e6/"
+    },
+    {
+      "id": "recovered:rt:58085517fe1617b1ea6b320bae5fd993",
+      "url": "https://rutube.ru/video/58085517fe1617b1ea6b320bae5fd993/"
+    },
+    {
+      "id": "recovered:rt:9d9fe523c0a80e59a30b17b3e4090dc6",
+      "url": "https://rutube.ru/video/9d9fe523c0a80e59a30b17b3e4090dc6/"
+    },
+    {
+      "id": "recovered:rt:8b92b9939e7fd89a58ea44e2712cfdba",
+      "url": "https://rutube.ru/video/8b92b9939e7fd89a58ea44e2712cfdba/"
+    },
+    {
+      "id": "recovered:rt:8267d493afcdd81545e78ec8c46fec45",
+      "url": "https://rutube.ru/video/8267d493afcdd81545e78ec8c46fec45/"
+    },
+    {
+      "id": "recovered:rt:a80c34d2a55763a45117757ba3011d55",
+      "url": "https://rutube.ru/video/a80c34d2a55763a45117757ba3011d55/"
+    },
+    {
+      "id": "recovered:rt:0ba4db4562e62d9b9aa4c77d988c4b37",
+      "url": "https://rutube.ru/video/0ba4db4562e62d9b9aa4c77d988c4b37/"
+    },
+    {
+      "id": "recovered:rt:8a4c2fbacc01d1bd30c0026ca5352e77",
+      "url": "https://rutube.ru/video/8a4c2fbacc01d1bd30c0026ca5352e77/"
+    },
+    {
+      "id": "recovered:rt:e9eec4c57660e2e17c46df77a942445d",
+      "url": "https://rutube.ru/video/e9eec4c57660e2e17c46df77a942445d/"
+    },
+    {
+      "id": "recovered:rt:74925e173a153af2bfc72f7ab067c04b",
+      "url": "https://rutube.ru/video/74925e173a153af2bfc72f7ab067c04b/"
+    },
+    {
+      "id": "recovered:rt:988fbdf185c1c47636e511ca6eb8f046",
+      "url": "https://rutube.ru/video/988fbdf185c1c47636e511ca6eb8f046/"
+    },
+    {
+      "id": "recovered:rt:bb980966a310bcc817e87bf770f055c2",
+      "url": "https://rutube.ru/video/bb980966a310bcc817e87bf770f055c2/"
+    },
+    {
+      "id": "recovered:rt:8aad113e41cdb26930e5b7bc842be337",
+      "url": "https://rutube.ru/video/8aad113e41cdb26930e5b7bc842be337/"
+    },
+    {
+      "id": "recovered:rt:fecfbd26b2dcff80f034449e03519a5b",
+      "url": "https://rutube.ru/video/fecfbd26b2dcff80f034449e03519a5b/"
+    },
+    {
+      "id": "recovered:rt:77c1c04b588eff3be14dac143bb92baa",
+      "url": "https://rutube.ru/video/77c1c04b588eff3be14dac143bb92baa/"
+    },
+    {
+      "id": "recovered:rt:b9f80d9350974b7ec1876492a6884ebb",
+      "url": "https://rutube.ru/video/b9f80d9350974b7ec1876492a6884ebb/"
+    },
+    {
+      "id": "recovered:rt:7d85bdb3abdf47b9d69dc384e132f579",
+      "url": "https://rutube.ru/video/7d85bdb3abdf47b9d69dc384e132f579/"
+    },
+    {
+      "id": "recovered:rt:a3bb69144347dd1ab73ac90430a3560b",
+      "url": "https://rutube.ru/video/a3bb69144347dd1ab73ac90430a3560b/"
+    },
+    {
+      "id": "recovered:rt:720f6a53a6fb4923c3e553ac4b6c2c47",
+      "url": "https://rutube.ru/video/720f6a53a6fb4923c3e553ac4b6c2c47/"
+    },
+    {
+      "id": "recovered:rt:2f6f07f6f27c865f5f2afe6a59242647",
+      "url": "https://rutube.ru/video/2f6f07f6f27c865f5f2afe6a59242647/"
+    },
+    {
+      "id": "recovered:rt:fb3225caf1dcfcbd11b9a2f1f986d323",
+      "url": "https://rutube.ru/video/fb3225caf1dcfcbd11b9a2f1f986d323/"
+    },
+    {
+      "id": "recovered:rt:5b484315e5f0d76dde04597ac3d06dfb",
+      "url": "https://rutube.ru/video/5b484315e5f0d76dde04597ac3d06dfb/"
+    },
+    {
+      "id": "recovered:rt:bf78bef605e6599d597e5f2d769e37f6",
+      "url": "https://rutube.ru/video/bf78bef605e6599d597e5f2d769e37f6/"
+    },
+    {
+      "id": "recovered:rt:de857f5a2a6b45f0894e6f19c76b6f19",
+      "url": "https://rutube.ru/video/de857f5a2a6b45f0894e6f19c76b6f19/"
+    },
+    {
+      "id": "recovered:rt:f5c950725b3ff4fa5c63afdfb360ad73",
+      "url": "https://rutube.ru/video/f5c950725b3ff4fa5c63afdfb360ad73/"
+    },
+    {
+      "id": "recovered:rt:0bec7577c95e73b53f1ee8fe59d73680",
+      "url": "https://rutube.ru/video/0bec7577c95e73b53f1ee8fe59d73680/"
+    },
+    {
+      "id": "recovered:rt:ebf1174f00712ced1483ccb36e917009",
+      "url": "https://rutube.ru/video/ebf1174f00712ced1483ccb36e917009/"
+    },
+    {
+      "id": "recovered:rt:1158af70051ba10c238bf6b3b0647cfb",
+      "url": "https://rutube.ru/video/1158af70051ba10c238bf6b3b0647cfb/"
+    },
+    {
+      "id": "recovered:rt:bd81701f87f1db9531b43cf66b17abc0",
+      "url": "https://rutube.ru/video/bd81701f87f1db9531b43cf66b17abc0/"
+    },
+    {
+      "id": "recovered:rt:6f723b278a3cdfad62cfe577629b9e44",
+      "url": "https://rutube.ru/video/6f723b278a3cdfad62cfe577629b9e44/"
+    },
+    {
+      "id": "recovered:rt:a1cf399a75f288fe505cee9435b862b2",
+      "url": "https://rutube.ru/video/a1cf399a75f288fe505cee9435b862b2/"
+    },
+    {
+      "id": "recovered:rt:6c5d217c11d96d49fe73cbca4f400253",
+      "url": "https://rutube.ru/video/6c5d217c11d96d49fe73cbca4f400253/"
+    },
+    {
+      "id": "recovered:rt:887a5db9d44c5778ff790f0f201042e9",
+      "url": "https://rutube.ru/video/887a5db9d44c5778ff790f0f201042e9/"
+    },
+    {
+      "id": "recovered:rt:8bd83f946e03ef76c72f3d04ae402a8a",
+      "url": "https://rutube.ru/video/8bd83f946e03ef76c72f3d04ae402a8a/"
+    },
+    {
+      "id": "recovered:rt:05e0085b4278c6e51e1a380cac6c4604",
+      "url": "https://rutube.ru/video/05e0085b4278c6e51e1a380cac6c4604/"
+    },
+    {
+      "id": "recovered:rt:9191318109f7d4483675a58ad37ed795",
+      "url": "https://rutube.ru/video/9191318109f7d4483675a58ad37ed795/"
+    },
+    {
+      "id": "recovered:rt:a718f0c8554516af014bf2181c6fb2c2",
+      "url": "https://rutube.ru/video/a718f0c8554516af014bf2181c6fb2c2/"
+    },
+    {
+      "id": "recovered:rt:876a4dabcc56ec2d105f3717d276f490",
+      "url": "https://rutube.ru/video/876a4dabcc56ec2d105f3717d276f490/"
+    },
+    {
+      "id": "recovered:rt:22ce8d7e9ee97afe5cf16a3369a7b23d",
+      "url": "https://rutube.ru/video/22ce8d7e9ee97afe5cf16a3369a7b23d/"
+    },
+    {
+      "id": "recovered:rt:2ae1f8b2110b4de4495d277a92d060b4",
+      "url": "https://rutube.ru/video/2ae1f8b2110b4de4495d277a92d060b4/"
+    },
+    {
+      "id": "recovered:rt:f6130f7560637d040fe665d0d9d3fa02",
+      "url": "https://rutube.ru/video/f6130f7560637d040fe665d0d9d3fa02/"
+    }
+  ],
+  "sourceLimitations": "Exact RUTUBE watch pages retrieved through web index; crawl age ranges from today to 1.1 years; playback and editorial quality not tested. Source publisher not necessarily original author; Harvard attribution in title unverified. No full reserve reconciliation.",
+  "decision": "Bounded next 18 unattempted records; preserved all 911 IDs, URLs, order, taxonomy, review and rights; previous deferred record not retried.",
+  "nextRecommended": "META-RUTUBE-03"
+}

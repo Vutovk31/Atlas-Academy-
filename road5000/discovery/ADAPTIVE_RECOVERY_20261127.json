@@ -7,20 +7,20 @@
     "records": 887
   },
   "mission": {
-    "id": "META-RUTUBE-04",
+    "id": "META-RUTUBE-05",
     "status": "DONE_STAGED",
-    "inputHead": "6e4c4dd3e5b23b1007f8d6e0388784bff2efe5cc",
-    "previousStagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_03_20261128.json",
-    "previousStagingBlob": "652b418731e808bd36f2ffb1dc86372c863e9486",
-    "stagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_04_20261128.json",
-    "stagingBlob": "a24036871dd5e7d0581286e374525ab84f435642",
+    "inputHead": "006ae5e9a0b9f8e288305646a4e53a5faf2cd8cc",
+    "previousStagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_04_20261128.json",
+    "previousStagingBlob": "a24036871dd5e7d0581286e374525ab84f435642",
+    "stagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_05_20261128.json",
+    "stagingBlob": "ae1f2ecae4f7c3c6055c580c5b163ea158f8853b",
     "stagingTotal": 911,
     "examined": 18,
     "updated": 18,
     "added": 0,
     "deleted": 0,
-    "placeholderBefore": 131,
-    "placeholderAfter": 113,
+    "placeholderBefore": 113,
+    "placeholderAfter": 95,
     "rutubeTotal": 587,
     "canonicalKeyCount": 911,
     "checks": {
@@ -38,618 +38,741 @@
       "deferredPreserved": true,
       "reviewRightsPreserved": true,
       "sourceEvidence": true,
-      "provenanceFlags": true
+      "provenanceFlags": true,
+      "duplicateCandidate": true,
+      "candidateEvidence": true
     },
     "changes": [
       {
-        "id": "recovered:rt:517c7782affdae115b6de9525b1fe177",
-        "url": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
+        "id": "recovered:rt:9ad01966b6a81ba24e7eaff4d65a91bf",
+        "url": "https://rutube.ru/video/9ad01966b6a81ba24e7eaff4d65a91bf/",
         "before": {
-          "title": "Название требует проверки",
+          "title": "Нарушение корпоративного договора",
           "author": "Автор не проверен",
           "status": "discovery_unreviewed"
         },
         "after": {
-          "title": "СПбГУ -- 2025.12.11 -- Проблемы LLM и их решения",
-          "author": "Мастер-специалист по ремонту бытовой техники",
-          "date": "2026-10-18",
-          "durationMinutes": 92,
-          "durationLabel": "01:31:33",
+          "title": "«Последствия нарушения корпоративного договора: теория, практика, рекомендации» лекция Е. Глухова",
+          "author": "Юридический институт \"М-Логос\"",
+          "date": "2026-04-27",
+          "durationMinutes": 33,
+          "durationLabel": "00:32:39",
           "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
+          "sourceRef": "https://rutube.ru/video/9ad01966b6a81ba24e7eaff4d65a91bf/",
           "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
-            "checkedDate": "2026-11-28",
-            "sourcePageStatus": "retrieved_via_web_index",
-            "indexCrawlAgeReported": "today",
-            "publisher": "Мастер-специалист по ремонту бытовой техники",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-10-18",
-            "durationSeconds": 5493,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
-            "playback": "not_tested",
-            "editorialReview": "not_performed",
-            "editorialFlag": "publisher_provenance_review_required",
-            "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
-          }
-        }
-      },
-      {
-        "id": "recovered:rt:4ac5b54def244d0d1d561d43057ed15a",
-        "url": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
-        "before": {
-          "title": "Название требует проверки",
-          "author": "Автор не проверен",
-          "status": "discovery_unreviewed"
-        },
-        "after": {
-          "title": "Мультимодальный RAG: как LLM работают с текстами, картинками и документами // «LLM-инженер»",
-          "author": "Паша и Установка",
-          "date": "2026-09-09",
-          "durationMinutes": 127,
-          "durationLabel": "02:06:49",
-          "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
-          "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
-            "checkedDate": "2026-11-28",
-            "sourcePageStatus": "retrieved_via_web_index",
-            "indexCrawlAgeReported": "2 weeks ago",
-            "publisher": "Паша и Установка",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-09-09",
-            "durationSeconds": 7609,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
-            "playback": "not_tested",
-            "editorialReview": "not_performed",
-            "editorialFlag": "publisher_provenance_review_required",
-            "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
-          }
-        }
-      },
-      {
-        "id": "recovered:rt:024a7bd92f3cffd6749b54e731a4c8c8",
-        "url": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
-        "before": {
-          "title": "Название требует проверки",
-          "author": "Автор не проверен",
-          "status": "discovery_unreviewed"
-        },
-        "after": {
-          "title": "Что такое RAG в LLM и причём тут векторные базы данных",
-          "author": "Ремонтный союз",
-          "date": "2026-10-06",
-          "durationMinutes": 32,
-          "durationLabel": "00:31:36",
-          "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
-          "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
-            "checkedDate": "2026-11-28",
-            "sourcePageStatus": "retrieved_via_web_index",
-            "indexCrawlAgeReported": "3 weeks ago",
-            "publisher": "Ремонтный союз",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-10-06",
-            "durationSeconds": 1896,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
-            "playback": "not_tested",
-            "editorialReview": "not_performed",
-            "editorialFlag": "publisher_provenance_review_required",
-            "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
-          }
-        }
-      },
-      {
-        "id": "recovered:rt:64d2e9a709bf311080fccac5a7a04ea4",
-        "url": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
-        "before": {
-          "title": "Название требует проверки",
-          "author": "Автор не проверен",
-          "status": "discovery_unreviewed"
-        },
-        "after": {
-          "title": "Урок 1.2. LLM, RAG и агенты без магии | ИИ-инициатива",
-          "author": "Бытовая техника в качестве",
-          "date": "2026-10-12",
-          "durationMinutes": 6,
-          "durationLabel": "00:05:58",
-          "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
-          "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
+            "sourcePage": "https://rutube.ru/video/9ad01966b6a81ba24e7eaff4d65a91bf/",
             "checkedDate": "2026-11-28",
             "sourcePageStatus": "retrieved_via_web_index",
             "indexCrawlAgeReported": "last month",
-            "publisher": "Бытовая техника в качестве",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-10-12",
-            "durationSeconds": 358,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
-            "playback": "not_tested",
-            "editorialReview": "not_performed",
-            "editorialFlag": "publisher_provenance_review_required",
-            "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
-          }
-        }
-      },
-      {
-        "id": "recovered:rt:8d4ed18828910f59243640326da7ed04",
-        "url": "https://rutube.ru/video/8d4ed18828910f59243640326da7ed04/",
-        "before": {
-          "title": "Создаем первого ИИ-агента за 90 минут: автоматизируем реальную рабочую задачу с Claude Code",
-          "author": "Автор не проверен",
-          "status": "discovery_unreviewed"
-        },
-        "after": {
-          "title": "Создаем первого ИИ-агента за 90 минут: автоматизируем реальную рабочую задачу с Claude Code",
-          "author": "Дебажим Алгоритм",
-          "date": "2026-09-28",
-          "durationMinutes": 140,
-          "durationLabel": "02:19:50",
-          "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/8d4ed18828910f59243640326da7ed04/",
-          "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/8d4ed18828910f59243640326da7ed04/",
-            "checkedDate": "2026-11-28",
-            "sourcePageStatus": "retrieved_via_web_index",
-            "indexCrawlAgeReported": "4 days ago",
-            "publisher": "Дебажим Алгоритм",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-09-28",
-            "durationSeconds": 8390,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+            "publisher": "Юридический институт \"М-Логос\"",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-04-27",
+            "durationSeconds": 1959,
+            "durationBasis": "watch page metadata; rounded minutes",
             "playback": "not_tested",
             "editorialReview": "not_performed"
           }
         }
       },
       {
-        "id": "recovered:rt:f33cf2556b5eed3d58a870a86266276e",
-        "url": "https://rutube.ru/video/f33cf2556b5eed3d58a870a86266276e/",
+        "id": "recovered:rt:75e7c2d233ec1e7ded56913202d4695b",
+        "url": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/",
         "before": {
-          "title": "Название требует проверки",
+          "title": "Нейробиология взросления",
           "author": "Автор не проверен",
           "status": "discovery_unreviewed"
         },
         "after": {
-          "title": "RAG. Примеры использования внешний памяти и источников данных с LLM - Павел Саловский — Семинар AGI",
-          "author": "agirussia",
-          "date": "2025-04-09",
-          "durationMinutes": 57,
-          "durationLabel": "00:56:39",
+          "title": "Нейробиология взросления",
+          "author": "Домашняя техника",
+          "date": "2026-10-22",
+          "durationMinutes": 80,
+          "durationLabel": "01:19:58",
           "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/f33cf2556b5eed3d58a870a86266276e/",
+          "sourceRef": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/",
           "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/f33cf2556b5eed3d58a870a86266276e/",
-            "checkedDate": "2026-11-28",
-            "sourcePageStatus": "retrieved_via_web_index",
-            "indexCrawlAgeReported": "10 months ago",
-            "publisher": "agirussia",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2025-04-09",
-            "durationSeconds": 3399,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
-            "playback": "not_tested",
-            "editorialReview": "not_performed"
-          }
-        }
-      },
-      {
-        "id": "recovered:rt:07da081f4819acb5c45501ebdf3567ef",
-        "url": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
-        "before": {
-          "title": "Название требует проверки",
-          "author": "Автор не проверен",
-          "status": "discovery_unreviewed"
-        },
-        "after": {
-          "title": "Александр Свет Глубокое погружение Claude Code",
-          "author": "channel79660480",
-          "date": "2026-07-04",
-          "durationMinutes": 66,
-          "durationLabel": "01:06:26",
-          "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
-          "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
+            "sourcePage": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/",
             "checkedDate": "2026-11-28",
             "sourcePageStatus": "retrieved_via_web_index",
             "indexCrawlAgeReported": "today",
-            "publisher": "channel79660480",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-07-04",
-            "durationSeconds": 3986,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+            "publisher": "Домашняя техника",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-10-22",
+            "durationSeconds": 4798,
+            "durationBasis": "watch page metadata; rounded minutes",
             "playback": "not_tested",
             "editorialReview": "not_performed",
             "editorialFlag": "publisher_provenance_review_required",
-            "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only"
           }
         }
       },
       {
-        "id": "recovered:rt:481662d805d312f76865862b0be852ee",
-        "url": "https://rutube.ru/video/481662d805d312f76865862b0be852ee/",
+        "id": "recovered:rt:18ccce50ef2a902aee6d259ee3159c42",
+        "url": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/",
         "before": {
-          "title": "Название требует проверки",
+          "title": "Негативные эмоции",
           "author": "Автор не проверен",
           "status": "discovery_unreviewed"
         },
         "after": {
-          "title": "AI агенты в связке: Claude Code + Codex + Gemini + Antigravity | Как заставить AI делать правильно",
-          "author": "Igor Zuevich",
-          "date": "2026-05-27",
-          "durationMinutes": 11,
-          "durationLabel": "00:10:55",
-          "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/481662d805d312f76865862b0be852ee/",
-          "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/481662d805d312f76865862b0be852ee/",
-            "checkedDate": "2026-11-28",
-            "sourcePageStatus": "retrieved_via_web_index",
-            "indexCrawlAgeReported": "today",
-            "publisher": "Igor Zuevich",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-05-27",
-            "durationSeconds": 655,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
-            "playback": "not_tested",
-            "editorialReview": "not_performed"
-          }
-        }
-      },
-      {
-        "id": "recovered:rt:fab9c210143ae6489c3aa324172ba31e",
-        "url": "https://rutube.ru/video/fab9c210143ae6489c3aa324172ba31e/",
-        "before": {
-          "title": "Название требует проверки",
-          "author": "Автор не проверен",
-          "status": "discovery_unreviewed"
-        },
-        "after": {
-          "title": "Контроль действий и безопасность ИИ-агентов",
-          "author": "Развитие инноваций",
+          "title": "Негативные эмоции: нейробиология боли и отвращения",
+          "author": "Бытовые миссии",
           "date": "2026-10-21",
-          "durationMinutes": 101,
-          "durationLabel": "01:40:48",
+          "durationMinutes": 75,
+          "durationLabel": "01:14:53",
           "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/fab9c210143ae6489c3aa324172ba31e/",
+          "sourceRef": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/",
           "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/fab9c210143ae6489c3aa324172ba31e/",
+            "sourcePage": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/",
             "checkedDate": "2026-11-28",
             "sourcePageStatus": "retrieved_via_web_index",
-            "indexCrawlAgeReported": "3 weeks ago",
-            "publisher": "Развитие инноваций",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+            "indexCrawlAgeReported": "today",
+            "publisher": "Бытовые миссии",
+            "authorBasis": "watch page publisher; not independently verified original creator",
             "publishedDate": "2026-10-21",
-            "durationSeconds": 6048,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+            "durationSeconds": 4493,
+            "durationBasis": "watch page metadata; rounded minutes",
+            "playback": "not_tested",
+            "editorialReview": "not_performed",
+            "editorialFlag": "publisher_provenance_review_required",
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only",
+            "earlierSourceCandidate": {
+              "url": "https://www.youtube.com/watch?v=rKpucUFTScg",
+              "publisher": "Мозг ведёт",
+              "date": "2025-02-14",
+              "basis": "earlier matching title; actual media equivalence untested"
+            },
+            "selectDisposition": "hold_pending_provenance_and_duplicate_review"
+          }
+        }
+      },
+      {
+        "id": "recovered:rt:3f4b0e75c7442c368b996b19abc38bab",
+        "url": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/",
+        "before": {
+          "title": "Нейрофизиология воображения",
+          "author": "Автор не проверен",
+          "status": "discovery_unreviewed"
+        },
+        "after": {
+          "title": "Нейрофизиология воображения | Лекция Льва Яковлева",
+          "author": "Профессиональные руки",
+          "date": "2026-10-13",
+          "durationMinutes": 89,
+          "durationLabel": "01:28:58",
+          "status": "metadata_checked_not_editorial",
+          "sourceRef": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/",
+          "sourceEvidence": {
+            "sourcePage": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/",
+            "checkedDate": "2026-11-28",
+            "sourcePageStatus": "retrieved_via_web_index",
+            "indexCrawlAgeReported": "last week",
+            "publisher": "Профессиональные руки",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-10-13",
+            "durationSeconds": 5338,
+            "durationBasis": "watch page metadata; rounded minutes",
+            "playback": "not_tested",
+            "editorialReview": "not_performed",
+            "editorialFlag": "publisher_provenance_review_required",
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only",
+            "earlierSourceCandidate": {
+              "url": "https://www.youtube.com/watch?v=75JKPVmWvc4",
+              "publisher": "Президентский центр Бориса Ельцина",
+              "date": "2023-05-04",
+              "basis": "matching lecturer and topic, publisher describes joint course with Skoltech; actual media equivalence untested"
+            },
+            "selectDisposition": "hold_pending_provenance_and_duplicate_review"
+          }
+        }
+      },
+      {
+        "id": "recovered:rt:2b49440c1bff9e13773f9192d80e7ef9",
+        "url": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/",
+        "before": {
+          "title": "Стресс и пищевое поведение",
+          "author": "Автор не проверен",
+          "status": "discovery_unreviewed"
+        },
+        "after": {
+          "title": "Стресс, агрессия и пищевое поведение",
+          "author": "Уютные квартиры",
+          "date": "2026-10-22",
+          "durationMinutes": 87,
+          "durationLabel": "01:26:36",
+          "status": "metadata_checked_not_editorial",
+          "sourceRef": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/",
+          "sourceEvidence": {
+            "sourcePage": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/",
+            "checkedDate": "2026-11-28",
+            "sourcePageStatus": "retrieved_via_web_index",
+            "indexCrawlAgeReported": "today",
+            "publisher": "Уютные квартиры",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-10-22",
+            "durationSeconds": 5196,
+            "durationBasis": "watch page metadata; rounded minutes",
+            "playback": "not_tested",
+            "editorialReview": "not_performed",
+            "editorialFlag": "publisher_provenance_review_required",
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only"
+          }
+        }
+      },
+      {
+        "id": "recovered:rt:56af77da7d9cfea1963f49887139ce5c",
+        "url": "https://rutube.ru/video/56af77da7d9cfea1963f49887139ce5c/",
+        "before": {
+          "title": "Claude Code Skills — всё, что нужно знать",
+          "author": "Автор не проверен",
+          "status": "discovery_unreviewed"
+        },
+        "after": {
+          "title": "CLAUDE CODE SKILLS - ВСЁ, ЧТО НУЖНО ЗНАТЬ",
+          "author": "Жиза про Установку",
+          "date": "2026-09-28",
+          "durationMinutes": 59,
+          "durationLabel": "00:58:40",
+          "status": "metadata_checked_not_editorial",
+          "sourceRef": "https://rutube.ru/video/56af77da7d9cfea1963f49887139ce5c/",
+          "sourceEvidence": {
+            "sourcePage": "https://rutube.ru/video/56af77da7d9cfea1963f49887139ce5c/",
+            "checkedDate": "2026-11-28",
+            "sourcePageStatus": "retrieved_via_web_index",
+            "indexCrawlAgeReported": "today",
+            "publisher": "Жиза про Установку",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-09-28",
+            "durationSeconds": 3520,
+            "durationBasis": "watch page metadata; rounded minutes",
+            "playback": "not_tested",
+            "editorialReview": "not_performed",
+            "editorialFlag": "publisher_provenance_review_required",
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only"
+          }
+        }
+      },
+      {
+        "id": "recovered:rt:5d907f7ab071b6ecc94d75a7836c8a73",
+        "url": "https://rutube.ru/video/5d907f7ab071b6ecc94d75a7836c8a73/",
+        "before": {
+          "title": "Claude Code Skills: полный разбор за 40 минут",
+          "author": "Автор не проверен",
+          "status": "discovery_unreviewed"
+        },
+        "after": {
+          "title": "Claude code skills: полный разбор за 40 минут",
+          "author": "Быстрая Прошивка",
+          "date": "2026-09-18",
+          "durationMinutes": 40,
+          "durationLabel": "00:40:14",
+          "status": "metadata_checked_not_editorial",
+          "sourceRef": "https://rutube.ru/video/5d907f7ab071b6ecc94d75a7836c8a73/",
+          "sourceEvidence": {
+            "sourcePage": "https://rutube.ru/video/5d907f7ab071b6ecc94d75a7836c8a73/",
+            "checkedDate": "2026-11-28",
+            "sourcePageStatus": "retrieved_via_web_index",
+            "indexCrawlAgeReported": "last month",
+            "publisher": "Быстрая Прошивка",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-09-18",
+            "durationSeconds": 2414,
+            "durationBasis": "watch page metadata; rounded minutes",
+            "playback": "not_tested",
+            "editorialReview": "not_performed",
+            "editorialFlag": "publisher_provenance_review_required",
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only"
+          }
+        }
+      },
+      {
+        "id": "recovered:rt:cb681a22a5a187aacc892d8eb222d0a3",
+        "url": "https://rutube.ru/video/cb681a22a5a187aacc892d8eb222d0a3/",
+        "before": {
+          "title": "Skills — секретное оружие вайб-кодинга",
+          "author": "Автор не проверен",
+          "status": "discovery_unreviewed"
+        },
+        "after": {
+          "title": "Skills - секретное оружие вайб-кодинга | Разница шокирует",
+          "author": "Высокое качество",
+          "date": "2026-11-09",
+          "durationMinutes": 23,
+          "durationLabel": "00:22:53",
+          "status": "metadata_checked_not_editorial",
+          "sourceRef": "https://rutube.ru/video/cb681a22a5a187aacc892d8eb222d0a3/",
+          "sourceEvidence": {
+            "sourcePage": "https://rutube.ru/video/cb681a22a5a187aacc892d8eb222d0a3/",
+            "checkedDate": "2026-11-28",
+            "sourcePageStatus": "retrieved_via_web_index",
+            "indexCrawlAgeReported": "today",
+            "publisher": "Высокое качество",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-11-09",
+            "durationSeconds": 1373,
+            "durationBasis": "watch page metadata; rounded minutes",
+            "playback": "not_tested",
+            "editorialReview": "not_performed",
+            "editorialFlag": "publisher_provenance_review_required",
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only"
+          }
+        }
+      },
+      {
+        "id": "recovered:rt:118282e8fe66e6a40a556f960294d4de",
+        "url": "https://rutube.ru/video/118282e8fe66e6a40a556f960294d4de/",
+        "before": {
+          "title": "Claude Code Skills за 15 минут",
+          "author": "Автор не проверен",
+          "status": "discovery_unreviewed"
+        },
+        "after": {
+          "title": "Освойте КЛЮЧЕВЫЕ 96% информации о Claude Code Skills за 15 минут! ПРЕМИАЛЬНЫЙ гайд",
+          "author": "AI Kirichenko | Юрий Кириченко",
+          "date": "2026-03-29",
+          "durationMinutes": 15,
+          "durationLabel": "00:15:14",
+          "status": "metadata_checked_not_editorial",
+          "sourceRef": "https://rutube.ru/video/118282e8fe66e6a40a556f960294d4de/",
+          "sourceEvidence": {
+            "sourcePage": "https://rutube.ru/video/118282e8fe66e6a40a556f960294d4de/",
+            "checkedDate": "2026-11-28",
+            "sourcePageStatus": "retrieved_via_web_index",
+            "indexCrawlAgeReported": "last month",
+            "publisher": "AI Kirichenko | Юрий Кириченко",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-03-29",
+            "durationSeconds": 914,
+            "durationBasis": "watch page metadata; rounded minutes",
             "playback": "not_tested",
             "editorialReview": "not_performed"
           }
         }
       },
       {
-        "id": "recovered:rt:27d07afac88d61905d15b3a476b1b83a",
-        "url": "https://rutube.ru/video/27d07afac88d61905d15b3a476b1b83a/",
+        "id": "recovered:rt:cb3dc692751151d944fbce9cbdb54c37",
+        "url": "https://rutube.ru/video/cb3dc692751151d944fbce9cbdb54c37/",
         "before": {
-          "title": "Название требует проверки",
+          "title": "Лекция Корень конфликта",
           "author": "Автор не проверен",
           "status": "discovery_unreviewed"
         },
         "after": {
-          "title": "Забыл про рутину: 7 задач, которые я делегировал ИИ агентам | Как за меня работают нейросети",
-          "author": "Igor Zuevich",
-          "date": "2026-09-02",
-          "durationMinutes": 19,
-          "durationLabel": "00:18:34",
+          "title": "Онлайн-лекция \"Корень конфликта\"",
+          "author": "OpenMind | Психология, Переговоры, Профайлинг",
+          "date": "2026-07-18",
+          "durationMinutes": 104,
+          "durationLabel": "01:44:22",
           "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/27d07afac88d61905d15b3a476b1b83a/",
+          "sourceRef": "https://rutube.ru/video/cb3dc692751151d944fbce9cbdb54c37/",
           "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/27d07afac88d61905d15b3a476b1b83a/",
+            "sourcePage": "https://rutube.ru/video/cb3dc692751151d944fbce9cbdb54c37/",
+            "checkedDate": "2026-11-28",
+            "sourcePageStatus": "retrieved_via_web_index",
+            "indexCrawlAgeReported": "today",
+            "publisher": "OpenMind | Психология, Переговоры, Профайлинг",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-07-18",
+            "durationSeconds": 6262,
+            "durationBasis": "watch page metadata; rounded minutes",
+            "playback": "not_tested",
+            "editorialReview": "not_performed"
+          }
+        }
+      },
+      {
+        "id": "recovered:rt:d843fe49330365461d8e884c1945bd27",
+        "url": "https://rutube.ru/video/d843fe49330365461d8e884c1945bd27/",
+        "before": {
+          "title": "Claude Code: полный гайд 2026",
+          "author": "Автор не проверен",
+          "status": "discovery_unreviewed"
+        },
+        "after": {
+          "title": "Claude Code: ПОЛНЫЙ ГАЙД 2026 (2+ часовой курс)",
+          "author": "Ламповый Апдейт",
+          "date": "2026-09-08",
+          "durationMinutes": 134,
+          "durationLabel": "02:14:09",
+          "status": "metadata_checked_not_editorial",
+          "sourceRef": "https://rutube.ru/video/d843fe49330365461d8e884c1945bd27/",
+          "sourceEvidence": {
+            "sourcePage": "https://rutube.ru/video/d843fe49330365461d8e884c1945bd27/",
+            "checkedDate": "2026-11-28",
+            "sourcePageStatus": "retrieved_via_web_index",
+            "indexCrawlAgeReported": "today",
+            "publisher": "Ламповый Апдейт",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-09-08",
+            "durationSeconds": 8049,
+            "durationBasis": "watch page metadata; rounded minutes",
+            "playback": "not_tested",
+            "editorialReview": "not_performed"
+          }
+        }
+      },
+      {
+        "id": "recovered:rt:58d2162216cb3dcc269f12a8cf7b136c",
+        "url": "https://rutube.ru/video/58d2162216cb3dcc269f12a8cf7b136c/",
+        "before": {
+          "title": "Что такое MCP для AI-агентов и n8n",
+          "author": "Автор не проверен",
+          "status": "discovery_unreviewed"
+        },
+        "after": {
+          "title": "Что такое MCP (Model Context Protocol) для AI-агентов и n8n?",
+          "author": "Цифровой Волк",
+          "date": "2026-08-13",
+          "durationMinutes": 8,
+          "durationLabel": "00:07:35",
+          "status": "metadata_checked_not_editorial",
+          "sourceRef": "https://rutube.ru/video/58d2162216cb3dcc269f12a8cf7b136c/",
+          "sourceEvidence": {
+            "sourcePage": "https://rutube.ru/video/58d2162216cb3dcc269f12a8cf7b136c/",
+            "checkedDate": "2026-11-28",
+            "sourcePageStatus": "retrieved_via_web_index",
+            "indexCrawlAgeReported": "today",
+            "publisher": "Цифровой Волк",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-08-13",
+            "durationSeconds": 455,
+            "durationBasis": "watch page metadata; rounded minutes",
+            "playback": "not_tested",
+            "editorialReview": "not_performed"
+          }
+        }
+      },
+      {
+        "id": "recovered:rt:b119774f8d4aa0a50023311078b69f14",
+        "url": "https://rutube.ru/video/b119774f8d4aa0a50023311078b69f14/",
+        "before": {
+          "title": "n8n + Claude Code: интеграция и AI-инженер",
+          "author": "Автор не проверен",
+          "status": "discovery_unreviewed"
+        },
+        "after": {
+          "title": "n8n + Claude Code (пошаговая инструкция интеграции и создание AI инженера)",
+          "author": "Igor Zuevich",
+          "date": "2026-02-20",
+          "durationMinutes": 35,
+          "durationLabel": "00:35:04",
+          "status": "metadata_checked_not_editorial",
+          "sourceRef": "https://rutube.ru/video/b119774f8d4aa0a50023311078b69f14/",
+          "sourceEvidence": {
+            "sourcePage": "https://rutube.ru/video/b119774f8d4aa0a50023311078b69f14/",
             "checkedDate": "2026-11-28",
             "sourcePageStatus": "retrieved_via_web_index",
             "indexCrawlAgeReported": "today",
             "publisher": "Igor Zuevich",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-09-02",
-            "durationSeconds": 1114,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-02-20",
+            "durationSeconds": 2104,
+            "durationBasis": "watch page metadata; rounded minutes",
             "playback": "not_tested",
             "editorialReview": "not_performed"
           }
         }
       },
       {
-        "id": "recovered:rt:2e03cbaf9c43583f1630d64a0d7fe0c7",
-        "url": "https://rutube.ru/video/2e03cbaf9c43583f1630d64a0d7fe0c7/",
+        "id": "recovered:rt:40f74375b14e4b751b4ad9e6ac17c60b",
+        "url": "https://rutube.ru/video/40f74375b14e4b751b4ad9e6ac17c60b/",
         "before": {
-          "title": "Название требует проверки",
+          "title": "Claude Code как персональная операционная система",
           "author": "Автор не проверен",
           "status": "discovery_unreviewed"
         },
         "after": {
-          "title": "AI-агенты для Ansible: как делегировать рутину и не писать плейбуки руками",
-          "author": "5 Алгоритмов",
-          "date": "2026-09-19",
-          "durationMinutes": 119,
-          "durationLabel": "01:58:36",
+          "title": "Claude Code: как превратить AI в личную операционную систему",
+          "author": "Ломаем Фреймворки",
+          "date": "2026-09-17",
+          "durationMinutes": 103,
+          "durationLabel": "01:42:46",
           "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/2e03cbaf9c43583f1630d64a0d7fe0c7/",
+          "sourceRef": "https://rutube.ru/video/40f74375b14e4b751b4ad9e6ac17c60b/",
           "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/2e03cbaf9c43583f1630d64a0d7fe0c7/",
+            "sourcePage": "https://rutube.ru/video/40f74375b14e4b751b4ad9e6ac17c60b/",
             "checkedDate": "2026-11-28",
             "sourcePageStatus": "retrieved_via_web_index",
             "indexCrawlAgeReported": "today",
-            "publisher": "5 Алгоритмов",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-09-19",
-            "durationSeconds": 7116,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+            "publisher": "Ломаем Фреймворки",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-09-17",
+            "durationSeconds": 6166,
+            "durationBasis": "watch page metadata; rounded minutes",
             "playback": "not_tested",
             "editorialReview": "not_performed"
           }
         }
       },
       {
-        "id": "recovered:rt:53455dac19655ffff63c34f87c3d4009",
-        "url": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+        "id": "recovered:rt:94040053b8895a391377949d1a88c531",
+        "url": "https://rutube.ru/video/94040053b8895a391377949d1a88c531/",
         "before": {
-          "title": "Название требует проверки",
+          "title": "Когнитивная психология и переговоры в международных отношениях",
           "author": "Автор не проверен",
           "status": "discovery_unreviewed"
         },
         "after": {
-          "title": "Пять схем от Anthropic, и твои ИИ-агенты в Claude Code больше НИКОГДА не будут тупить",
-          "author": "Бытовая техника в крутых руках",
-          "date": "2026-10-23",
-          "durationMinutes": 11,
-          "durationLabel": "00:10:34",
+          "title": "Лекция А.Г.Хачикяна «Когнитивная психология и переговоры в международных отношениях»",
+          "author": "Технологии отдыха",
+          "date": "2023-12-17",
+          "durationMinutes": 81,
+          "durationLabel": "01:21:10",
           "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+          "sourceRef": "https://rutube.ru/video/94040053b8895a391377949d1a88c531/",
           "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+            "sourcePage": "https://rutube.ru/video/94040053b8895a391377949d1a88c531/",
             "checkedDate": "2026-11-28",
             "sourcePageStatus": "retrieved_via_web_index",
             "indexCrawlAgeReported": "today",
-            "publisher": "Бытовая техника в крутых руках",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-10-23",
-            "durationSeconds": 634,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+            "publisher": "Технологии отдыха",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2023-12-17",
+            "durationSeconds": 4870,
+            "durationBasis": "watch page metadata; rounded minutes",
             "playback": "not_tested",
             "editorialReview": "not_performed",
             "editorialFlag": "publisher_provenance_review_required",
-            "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only"
           }
         }
       },
       {
-        "id": "recovered:rt:f8f79b097269afdb08e2d184b26f0bdd",
-        "url": "https://rutube.ru/video/f8f79b097269afdb08e2d184b26f0bdd/",
+        "id": "recovered:rt:bd4a6af58c38e9ed2bf12f6c0c8a6ef8",
+        "url": "https://rutube.ru/video/bd4a6af58c38e9ed2bf12f6c0c8a6ef8/",
         "before": {
-          "title": "Название требует проверки",
+          "title": "AI-агенты в Claude Code: MCP Skills архитектура",
           "author": "Автор не проверен",
           "status": "discovery_unreviewed"
         },
         "after": {
-          "title": "Claude Code: Лучшие практики от техлида | Максим Этихлид (@etechlead) и Родион Мостовой (@ai_driven)",
-          "author": "Ломаем Апдейты",
-          "date": "2026-09-10",
-          "durationMinutes": 128,
-          "durationLabel": "02:08:06",
+          "title": "ПОЛНЫЙ гайд по AI-Агентам в Claude Code за 36 минут: MCP, Skills и своя архитектура",
+          "author": "Ремонтные волшебства",
+          "date": "2026-10-21",
+          "durationMinutes": 39,
+          "durationLabel": "00:39:14",
           "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/f8f79b097269afdb08e2d184b26f0bdd/",
+          "sourceRef": "https://rutube.ru/video/bd4a6af58c38e9ed2bf12f6c0c8a6ef8/",
           "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/f8f79b097269afdb08e2d184b26f0bdd/",
+            "sourcePage": "https://rutube.ru/video/bd4a6af58c38e9ed2bf12f6c0c8a6ef8/",
             "checkedDate": "2026-11-28",
             "sourcePageStatus": "retrieved_via_web_index",
             "indexCrawlAgeReported": "today",
-            "publisher": "Ломаем Апдейты",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-09-10",
-            "durationSeconds": 7686,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+            "publisher": "Ремонтные волшебства",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-10-21",
+            "durationSeconds": 2354,
+            "durationBasis": "watch page metadata; rounded minutes",
             "playback": "not_tested",
-            "editorialReview": "not_performed"
+            "editorialReview": "not_performed",
+            "editorialFlag": "publisher_provenance_review_required",
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only"
           }
         }
       },
       {
-        "id": "recovered:rt:1b549cb7b5ae83509e3c6ec8edffa26f",
-        "url": "https://rutube.ru/video/1b549cb7b5ae83509e3c6ec8edffa26f/",
+        "id": "recovered:rt:247bf6d315d625abfc434e1d97563811",
+        "url": "https://rutube.ru/video/247bf6d315d625abfc434e1d97563811/",
         "before": {
-          "title": "Название требует проверки",
+          "title": "Создание агентов с Claude Cursor Flowise Python и n8n",
           "author": "Автор не проверен",
           "status": "discovery_unreviewed"
         },
         "after": {
-          "title": "Как я делаю БЕЗУМНЫЕ сайты в Claude Code за 10 МИНУТ! (секретный софт)",
-          "author": "Честная Функция",
-          "date": "2026-09-11",
-          "durationMinutes": 14,
-          "durationLabel": "00:14:14",
+          "title": "Арнольд Оберлейтер Создание агентов с помощью Claude, Cursor, Flowise, Python и n8n",
+          "author": "channel79914868",
+          "date": "2026-07-16",
+          "durationMinutes": 13,
+          "durationLabel": "00:13:18",
           "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/1b549cb7b5ae83509e3c6ec8edffa26f/",
+          "sourceRef": "https://rutube.ru/video/247bf6d315d625abfc434e1d97563811/",
           "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/1b549cb7b5ae83509e3c6ec8edffa26f/",
+            "sourcePage": "https://rutube.ru/video/247bf6d315d625abfc434e1d97563811/",
             "checkedDate": "2026-11-28",
             "sourcePageStatus": "retrieved_via_web_index",
             "indexCrawlAgeReported": "today",
-            "publisher": "Честная Функция",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-09-11",
-            "durationSeconds": 854,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+            "publisher": "channel79914868",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-07-16",
+            "durationSeconds": 798,
+            "durationBasis": "watch page metadata; rounded minutes",
             "playback": "not_tested",
-            "editorialReview": "not_performed"
+            "editorialReview": "not_performed",
+            "editorialFlag": "publisher_provenance_review_required",
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only"
           }
         }
       },
       {
-        "id": "recovered:rt:2a55da78983c76a6fcfbfb324313fc4b",
-        "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+        "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
+        "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
         "before": {
-          "title": "Название требует проверки",
+          "title": "Основы нейробиологии: обучение и память, часть 1 (републикация)",
           "author": "Автор не проверен",
           "status": "discovery_unreviewed"
         },
         "after": {
-          "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
-          "author": "Владимир Сухов | AI",
-          "date": "2026-04-05",
-          "durationMinutes": 180,
-          "durationLabel": "03:00:01",
+          "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+          "author": "Ремонтное искусство",
+          "date": "2026-10-22",
+          "durationMinutes": 74,
+          "durationLabel": "01:14:08",
           "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+          "sourceRef": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
           "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+            "sourcePage": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
             "checkedDate": "2026-11-28",
             "sourcePageStatus": "retrieved_via_web_index",
             "indexCrawlAgeReported": "today",
-            "publisher": "Владимир Сухов | AI",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-04-05",
-            "durationSeconds": 10801,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+            "publisher": "Ремонтное искусство",
+            "authorBasis": "watch page publisher; not independently verified original creator",
+            "publishedDate": "2026-10-22",
+            "durationSeconds": 4448,
+            "durationBasis": "watch page metadata; rounded minutes",
             "playback": "not_tested",
-            "editorialReview": "not_performed"
-          }
-        }
-      },
-      {
-        "id": "recovered:rt:c41fa2d46fbf14e0cdb75d48b578b6d6",
-        "url": "https://rutube.ru/video/c41fa2d46fbf14e0cdb75d48b578b6d6/",
-        "before": {
-          "title": "Название требует проверки",
-          "author": "Автор не проверен",
-          "status": "discovery_unreviewed"
-        },
-        "after": {
-          "title": "Какой AI-агент Вам нужен",
-          "author": "Николаев и партнеры",
-          "date": "2026-09-03",
-          "durationMinutes": 42,
-          "durationLabel": "00:42:25",
-          "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/c41fa2d46fbf14e0cdb75d48b578b6d6/",
-          "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/c41fa2d46fbf14e0cdb75d48b578b6d6/",
-            "checkedDate": "2026-11-28",
-            "sourcePageStatus": "retrieved_via_web_index",
-            "indexCrawlAgeReported": "today",
-            "publisher": "Николаев и партнеры",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-09-03",
-            "durationSeconds": 2545,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
-            "playback": "not_tested",
-            "editorialReview": "not_performed"
-          }
-        }
-      },
-      {
-        "id": "recovered:rt:886d89904a7a2179f88e81fa03e18efb",
-        "url": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/",
-        "before": {
-          "title": "Мозг + компьютер",
-          "author": "Автор не проверен",
-          "status": "discovery_unreviewed"
-        },
-        "after": {
-          "title": "6.3 МОЗГ + КОМПЬЮТЕР",
-          "author": "Культурный код",
-          "date": "2026-09-30",
-          "durationMinutes": 64,
-          "durationLabel": "01:04:26",
-          "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/",
-          "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/",
-            "checkedDate": "2026-11-28",
-            "sourcePageStatus": "retrieved_via_web_index",
-            "indexCrawlAgeReported": "today",
-            "publisher": "Культурный код",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2026-09-30",
-            "durationSeconds": 3866,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
-            "playback": "not_tested",
-            "editorialReview": "not_performed"
-          }
-        }
-      },
-      {
-        "id": "recovered:rt:3e222f58eaa2e315efb45d65b227d826",
-        "url": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/",
-        "before": {
-          "title": "Физиология сенсорных систем",
-          "author": "Автор не проверен",
-          "status": "discovery_unreviewed"
-        },
-        "after": {
-          "title": "Физиология высшей нервной деятельности и сенсорных систем. Лекция 1. Общая сенсорная физиология.",
-          "author": "Сетевой Лекторий | MExam.ru",
-          "date": "2025-04-15",
-          "durationMinutes": 42,
-          "durationLabel": "00:42:18",
-          "status": "metadata_checked_not_editorial",
-          "sourceRef": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/",
-          "sourceEvidence": {
-            "sourcePage": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/",
-            "checkedDate": "2026-11-28",
-            "sourcePageStatus": "retrieved_via_web_index",
-            "indexCrawlAgeReported": "today",
-            "publisher": "Сетевой Лекторий | MExam.ru",
-            "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
-            "publishedDate": "2025-04-15",
-            "durationSeconds": 2538,
-            "durationBasis": "watch page metadata; minutes rounded to nearest integer",
-            "playback": "not_tested",
-            "editorialReview": "not_performed"
+            "editorialReview": "not_performed",
+            "editorialFlag": "publisher_provenance_review_required",
+            "flagBasis": "generic or topic-mismatched publisher name, heuristic only",
+            "earlierSourceCandidate": {
+              "url": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+              "publisher": "Вышка Онлайн",
+              "date": "2025-03-03",
+              "durationSeconds": 4450,
+              "basis": "exact matching title, 2-second duration difference, earlier institutional publisher; actual media equivalence untested"
+            },
+            "selectDisposition": "hold_pending_provenance_and_duplicate_review"
           }
         }
       }
     ],
     "provenanceReview": [
       {
-        "id": "recovered:rt:517c7782affdae115b6de9525b1fe177",
-        "url": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
-        "publisher": "Мастер-специалист по ремонту бытовой техники",
-        "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        "id": "recovered:rt:75e7c2d233ec1e7ded56913202d4695b",
+        "url": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/",
+        "publisher": "Домашняя техника",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": null
       },
       {
-        "id": "recovered:rt:4ac5b54def244d0d1d561d43057ed15a",
-        "url": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
-        "publisher": "Паша и Установка",
-        "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        "id": "recovered:rt:18ccce50ef2a902aee6d259ee3159c42",
+        "url": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/",
+        "publisher": "Бытовые миссии",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": {
+          "url": "https://www.youtube.com/watch?v=rKpucUFTScg",
+          "publisher": "Мозг ведёт",
+          "date": "2025-02-14",
+          "basis": "earlier matching title; actual media equivalence untested"
+        }
       },
       {
-        "id": "recovered:rt:024a7bd92f3cffd6749b54e731a4c8c8",
-        "url": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
-        "publisher": "Ремонтный союз",
-        "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        "id": "recovered:rt:3f4b0e75c7442c368b996b19abc38bab",
+        "url": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/",
+        "publisher": "Профессиональные руки",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": {
+          "url": "https://www.youtube.com/watch?v=75JKPVmWvc4",
+          "publisher": "Президентский центр Бориса Ельцина",
+          "date": "2023-05-04",
+          "basis": "matching lecturer and topic, publisher describes joint course with Skoltech; actual media equivalence untested"
+        }
       },
       {
-        "id": "recovered:rt:64d2e9a709bf311080fccac5a7a04ea4",
-        "url": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
-        "publisher": "Бытовая техника в качестве",
-        "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        "id": "recovered:rt:2b49440c1bff9e13773f9192d80e7ef9",
+        "url": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/",
+        "publisher": "Уютные квартиры",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": null
       },
       {
-        "id": "recovered:rt:07da081f4819acb5c45501ebdf3567ef",
-        "url": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
-        "publisher": "channel79660480",
-        "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        "id": "recovered:rt:56af77da7d9cfea1963f49887139ce5c",
+        "url": "https://rutube.ru/video/56af77da7d9cfea1963f49887139ce5c/",
+        "publisher": "Жиза про Установку",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": null
       },
       {
-        "id": "recovered:rt:53455dac19655ffff63c34f87c3d4009",
-        "url": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
-        "publisher": "Бытовая техника в крутых руках",
-        "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        "id": "recovered:rt:5d907f7ab071b6ecc94d75a7836c8a73",
+        "url": "https://rutube.ru/video/5d907f7ab071b6ecc94d75a7836c8a73/",
+        "publisher": "Быстрая Прошивка",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": null
+      },
+      {
+        "id": "recovered:rt:cb681a22a5a187aacc892d8eb222d0a3",
+        "url": "https://rutube.ru/video/cb681a22a5a187aacc892d8eb222d0a3/",
+        "publisher": "Высокое качество",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": null
+      },
+      {
+        "id": "recovered:rt:94040053b8895a391377949d1a88c531",
+        "url": "https://rutube.ru/video/94040053b8895a391377949d1a88c531/",
+        "publisher": "Технологии отдыха",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": null
+      },
+      {
+        "id": "recovered:rt:bd4a6af58c38e9ed2bf12f6c0c8a6ef8",
+        "url": "https://rutube.ru/video/bd4a6af58c38e9ed2bf12f6c0c8a6ef8/",
+        "publisher": "Ремонтные волшебства",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": null
+      },
+      {
+        "id": "recovered:rt:247bf6d315d625abfc434e1d97563811",
+        "url": "https://rutube.ru/video/247bf6d315d625abfc434e1d97563811/",
+        "publisher": "channel79914868",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": null
+      },
+      {
+        "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
+        "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
+        "publisher": "Ремонтное искусство",
+        "reason": "generic or topic-mismatched publisher name, heuristic only",
+        "candidate": {
+          "url": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+          "publisher": "Вышка Онлайн",
+          "date": "2025-03-03",
+          "durationSeconds": 4450,
+          "basis": "exact matching title, 2-second duration difference, earlier institutional publisher; actual media equivalence untested"
+        }
       }
     ],
+    "normalizedTitleMatches": [
+      {
+        "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
+        "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
+        "otherId": "recovered:rt:46a9ff9f3fc8a0c0ed0d30bd76173058",
+        "otherUrl": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+        "otherPublisher": "Вышка Онлайн",
+        "reason": "normalized exact title; not proof of identical media",
+        "disposition": "review_before_SELECT"
+      }
+    ],
+    "earlierSourceCandidates": {
+      "18ccce50ef2a902aee6d259ee3159c42": {
+        "url": "https://www.youtube.com/watch?v=rKpucUFTScg",
+        "publisher": "Мозг ведёт",
+        "date": "2025-02-14",
+        "basis": "earlier matching title; actual media equivalence untested"
+      },
+      "3f4b0e75c7442c368b996b19abc38bab": {
+        "url": "https://www.youtube.com/watch?v=75JKPVmWvc4",
+        "publisher": "Президентский центр Бориса Ельцина",
+        "date": "2023-05-04",
+        "basis": "matching lecturer and topic, publisher describes joint course with Skoltech; actual media equivalence untested"
+      },
+      "1363e28ba5a055fe8ea8b7b8c1c60f98": {
+        "url": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+        "publisher": "Вышка Онлайн",
+        "date": "2025-03-03",
+        "durationSeconds": 4450,
+        "basis": "exact matching title, 2-second duration difference, earlier institutional publisher; actual media equivalence untested"
+      }
+    },
     "unresolved": [
       {
         "id": "recovered:https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e",
@@ -659,78 +782,6 @@
       }
     ],
     "remainingUnattempted": [
-      {
-        "id": "recovered:rt:9ad01966b6a81ba24e7eaff4d65a91bf",
-        "url": "https://rutube.ru/video/9ad01966b6a81ba24e7eaff4d65a91bf/"
-      },
-      {
-        "id": "recovered:rt:75e7c2d233ec1e7ded56913202d4695b",
-        "url": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/"
-      },
-      {
-        "id": "recovered:rt:18ccce50ef2a902aee6d259ee3159c42",
-        "url": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/"
-      },
-      {
-        "id": "recovered:rt:3f4b0e75c7442c368b996b19abc38bab",
-        "url": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/"
-      },
-      {
-        "id": "recovered:rt:2b49440c1bff9e13773f9192d80e7ef9",
-        "url": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/"
-      },
-      {
-        "id": "recovered:rt:56af77da7d9cfea1963f49887139ce5c",
-        "url": "https://rutube.ru/video/56af77da7d9cfea1963f49887139ce5c/"
-      },
-      {
-        "id": "recovered:rt:5d907f7ab071b6ecc94d75a7836c8a73",
-        "url": "https://rutube.ru/video/5d907f7ab071b6ecc94d75a7836c8a73/"
-      },
-      {
-        "id": "recovered:rt:cb681a22a5a187aacc892d8eb222d0a3",
-        "url": "https://rutube.ru/video/cb681a22a5a187aacc892d8eb222d0a3/"
-      },
-      {
-        "id": "recovered:rt:118282e8fe66e6a40a556f960294d4de",
-        "url": "https://rutube.ru/video/118282e8fe66e6a40a556f960294d4de/"
-      },
-      {
-        "id": "recovered:rt:cb3dc692751151d944fbce9cbdb54c37",
-        "url": "https://rutube.ru/video/cb3dc692751151d944fbce9cbdb54c37/"
-      },
-      {
-        "id": "recovered:rt:d843fe49330365461d8e884c1945bd27",
-        "url": "https://rutube.ru/video/d843fe49330365461d8e884c1945bd27/"
-      },
-      {
-        "id": "recovered:rt:58d2162216cb3dcc269f12a8cf7b136c",
-        "url": "https://rutube.ru/video/58d2162216cb3dcc269f12a8cf7b136c/"
-      },
-      {
-        "id": "recovered:rt:b119774f8d4aa0a50023311078b69f14",
-        "url": "https://rutube.ru/video/b119774f8d4aa0a50023311078b69f14/"
-      },
-      {
-        "id": "recovered:rt:40f74375b14e4b751b4ad9e6ac17c60b",
-        "url": "https://rutube.ru/video/40f74375b14e4b751b4ad9e6ac17c60b/"
-      },
-      {
-        "id": "recovered:rt:94040053b8895a391377949d1a88c531",
-        "url": "https://rutube.ru/video/94040053b8895a391377949d1a88c531/"
-      },
-      {
-        "id": "recovered:rt:bd4a6af58c38e9ed2bf12f6c0c8a6ef8",
-        "url": "https://rutube.ru/video/bd4a6af58c38e9ed2bf12f6c0c8a6ef8/"
-      },
-      {
-        "id": "recovered:rt:247bf6d315d625abfc434e1d97563811",
-        "url": "https://rutube.ru/video/247bf6d315d625abfc434e1d97563811/"
-      },
-      {
-        "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
-        "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/"
-      },
       {
         "id": "recovered:rt:f301bb4979f28375658ba33c8f59a1f8",
         "url": "https://rutube.ru/video/f301bb4979f28375658ba33c8f59a1f8/"
@@ -1108,9 +1159,9 @@
         "url": "https://rutube.ru/video/f6130f7560637d040fe665d0d9d3fa02/"
       }
     ],
-    "sourceLimitations": "Exact RUTUBE watch pages retrieved via web index on 2026-11-28; reported crawl age today to 10 months. Playback, original author/publisher authority, cross-platform semantic duplicate detection and editorial quality not tested. No full reserve reconciliation. Six generic or topic-mismatched publishers flagged for review, not proof of unauthorized repost.",
-    "decision": "Bounded next 18 unattempted records; preserved all 911 IDs, URLs, order, taxonomy, quality and rights; previous deferred record not retried; metadata does not grant SELECT admission.",
-    "nextRecommended": "META-RUTUBE-05"
+    "sourceLimitations": "Watch pages retrieved via web index 2026-11-28, crawl ages today to one month. Earlier sources are candidates only; playback, content fingerprint, editorial quality and complete provenance not tested. No full reserve reconciliation. Canonical URL dedup passed; normalized title matches are review candidates, not deleted records. No SELECT runtime changes.",
+    "decision": "18 next unattempted cards; preserve all 911 records; flag publisher risks and route likely reposts for review, prefer institutional HSE page pending confirmation. No release approval.",
+    "nextRecommended": "META-RUTUBE-06"
   },
   "blockers": [
     {
@@ -1178,9 +1229,18 @@
     {
       "id": "META-RUTUBE-05",
       "priority": "P1",
-      "status": "READY",
+      "status": "DONE_STAGED",
       "deliverable": "Next unattempted placeholder batch from META-RUTUBE-04 evidence; skip deferred until source route changes",
-      "remainingUnattempted": 112
+      "remainingUnattempted": 0,
+      "updated": 18,
+      "evidence": "road5000/discovery/EVIDENCE_META_RUTUBE_05_20261128.json"
+    },
+    {
+      "id": "META-RUTUBE-06",
+      "priority": "P1",
+      "status": "READY",
+      "deliverable": "Next unattempted placeholder batch from META-RUTUBE-05 evidence; skip deferred until source route changes",
+      "remainingUnattempted": 94
     },
     {
       "id": "DISCOVERY-MIT-OCW-02",
@@ -1196,7 +1256,8 @@
       "status": "READY",
       "deliverable": "source-based evidence and review queue; no fabricated human acceptance",
       "provenanceReviewEvidence": [
-        "road5000/discovery/EVIDENCE_META_RUTUBE_04_20261128.json"
+        "road5000/discovery/EVIDENCE_META_RUTUBE_04_20261128.json",
+        "road5000/discovery/EVIDENCE_META_RUTUBE_05_20261128.json"
       ]
     },
     {
@@ -5043,6 +5104,1112 @@
       "sourceLimitations": "Exact RUTUBE watch pages retrieved through web index on 2026-11-28; reported crawl age ranges from today to 6 months. Playback and editorial quality not tested; source publisher not necessarily original author. No full reserve reconciliation. Sub-minute clip retained with editorial review flag.",
       "decision": "Bounded next 18 unattempted records; preserved all 911 IDs, URLs, order, taxonomy, review and rights; previous deferred record not retried. Exact seconds retained, sub-minute duration not rounded to zero.",
       "nextRecommended": "META-RUTUBE-04"
+    },
+    {
+      "id": "META-RUTUBE-04",
+      "status": "DONE_STAGED",
+      "inputHead": "6e4c4dd3e5b23b1007f8d6e0388784bff2efe5cc",
+      "previousStagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_03_20261128.json",
+      "previousStagingBlob": "652b418731e808bd36f2ffb1dc86372c863e9486",
+      "stagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_04_20261128.json",
+      "stagingBlob": "a24036871dd5e7d0581286e374525ab84f435642",
+      "stagingTotal": 911,
+      "examined": 18,
+      "updated": 18,
+      "added": 0,
+      "deleted": 0,
+      "placeholderBefore": 131,
+      "placeholderAfter": 113,
+      "rutubeTotal": 587,
+      "canonicalKeyCount": 911,
+      "checks": {
+        "baseline": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityOrder": true,
+        "unchangedOthers": true,
+        "targetAccounting": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeys": true,
+        "canonicalSequence": true,
+        "deferredPreserved": true,
+        "reviewRightsPreserved": true,
+        "sourceEvidence": true,
+        "provenanceFlags": true
+      },
+      "changes": [
+        {
+          "id": "recovered:rt:517c7782affdae115b6de9525b1fe177",
+          "url": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "СПбГУ -- 2025.12.11 -- Проблемы LLM и их решения",
+            "author": "Мастер-специалист по ремонту бытовой техники",
+            "date": "2026-10-18",
+            "durationMinutes": 92,
+            "durationLabel": "01:31:33",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "Мастер-специалист по ремонту бытовой техники",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-10-18",
+              "durationSeconds": 5493,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed",
+              "editorialFlag": "publisher_provenance_review_required",
+              "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:4ac5b54def244d0d1d561d43057ed15a",
+          "url": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Мультимодальный RAG: как LLM работают с текстами, картинками и документами // «LLM-инженер»",
+            "author": "Паша и Установка",
+            "date": "2026-09-09",
+            "durationMinutes": 127,
+            "durationLabel": "02:06:49",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "2 weeks ago",
+              "publisher": "Паша и Установка",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-09-09",
+              "durationSeconds": 7609,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed",
+              "editorialFlag": "publisher_provenance_review_required",
+              "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:024a7bd92f3cffd6749b54e731a4c8c8",
+          "url": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Что такое RAG в LLM и причём тут векторные базы данных",
+            "author": "Ремонтный союз",
+            "date": "2026-10-06",
+            "durationMinutes": 32,
+            "durationLabel": "00:31:36",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "3 weeks ago",
+              "publisher": "Ремонтный союз",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-10-06",
+              "durationSeconds": 1896,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed",
+              "editorialFlag": "publisher_provenance_review_required",
+              "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:64d2e9a709bf311080fccac5a7a04ea4",
+          "url": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Урок 1.2. LLM, RAG и агенты без магии | ИИ-инициатива",
+            "author": "Бытовая техника в качестве",
+            "date": "2026-10-12",
+            "durationMinutes": 6,
+            "durationLabel": "00:05:58",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "last month",
+              "publisher": "Бытовая техника в качестве",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-10-12",
+              "durationSeconds": 358,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed",
+              "editorialFlag": "publisher_provenance_review_required",
+              "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:8d4ed18828910f59243640326da7ed04",
+          "url": "https://rutube.ru/video/8d4ed18828910f59243640326da7ed04/",
+          "before": {
+            "title": "Создаем первого ИИ-агента за 90 минут: автоматизируем реальную рабочую задачу с Claude Code",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Создаем первого ИИ-агента за 90 минут: автоматизируем реальную рабочую задачу с Claude Code",
+            "author": "Дебажим Алгоритм",
+            "date": "2026-09-28",
+            "durationMinutes": 140,
+            "durationLabel": "02:19:50",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/8d4ed18828910f59243640326da7ed04/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/8d4ed18828910f59243640326da7ed04/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "4 days ago",
+              "publisher": "Дебажим Алгоритм",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-09-28",
+              "durationSeconds": 8390,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:f33cf2556b5eed3d58a870a86266276e",
+          "url": "https://rutube.ru/video/f33cf2556b5eed3d58a870a86266276e/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "RAG. Примеры использования внешний памяти и источников данных с LLM - Павел Саловский — Семинар AGI",
+            "author": "agirussia",
+            "date": "2025-04-09",
+            "durationMinutes": 57,
+            "durationLabel": "00:56:39",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/f33cf2556b5eed3d58a870a86266276e/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/f33cf2556b5eed3d58a870a86266276e/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "10 months ago",
+              "publisher": "agirussia",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2025-04-09",
+              "durationSeconds": 3399,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:07da081f4819acb5c45501ebdf3567ef",
+          "url": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Александр Свет Глубокое погружение Claude Code",
+            "author": "channel79660480",
+            "date": "2026-07-04",
+            "durationMinutes": 66,
+            "durationLabel": "01:06:26",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "channel79660480",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-07-04",
+              "durationSeconds": 3986,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed",
+              "editorialFlag": "publisher_provenance_review_required",
+              "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:481662d805d312f76865862b0be852ee",
+          "url": "https://rutube.ru/video/481662d805d312f76865862b0be852ee/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "AI агенты в связке: Claude Code + Codex + Gemini + Antigravity | Как заставить AI делать правильно",
+            "author": "Igor Zuevich",
+            "date": "2026-05-27",
+            "durationMinutes": 11,
+            "durationLabel": "00:10:55",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/481662d805d312f76865862b0be852ee/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/481662d805d312f76865862b0be852ee/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "Igor Zuevich",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-05-27",
+              "durationSeconds": 655,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:fab9c210143ae6489c3aa324172ba31e",
+          "url": "https://rutube.ru/video/fab9c210143ae6489c3aa324172ba31e/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Контроль действий и безопасность ИИ-агентов",
+            "author": "Развитие инноваций",
+            "date": "2026-10-21",
+            "durationMinutes": 101,
+            "durationLabel": "01:40:48",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/fab9c210143ae6489c3aa324172ba31e/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/fab9c210143ae6489c3aa324172ba31e/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "3 weeks ago",
+              "publisher": "Развитие инноваций",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-10-21",
+              "durationSeconds": 6048,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:27d07afac88d61905d15b3a476b1b83a",
+          "url": "https://rutube.ru/video/27d07afac88d61905d15b3a476b1b83a/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Забыл про рутину: 7 задач, которые я делегировал ИИ агентам | Как за меня работают нейросети",
+            "author": "Igor Zuevich",
+            "date": "2026-09-02",
+            "durationMinutes": 19,
+            "durationLabel": "00:18:34",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/27d07afac88d61905d15b3a476b1b83a/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/27d07afac88d61905d15b3a476b1b83a/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "Igor Zuevich",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-09-02",
+              "durationSeconds": 1114,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:2e03cbaf9c43583f1630d64a0d7fe0c7",
+          "url": "https://rutube.ru/video/2e03cbaf9c43583f1630d64a0d7fe0c7/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "AI-агенты для Ansible: как делегировать рутину и не писать плейбуки руками",
+            "author": "5 Алгоритмов",
+            "date": "2026-09-19",
+            "durationMinutes": 119,
+            "durationLabel": "01:58:36",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/2e03cbaf9c43583f1630d64a0d7fe0c7/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/2e03cbaf9c43583f1630d64a0d7fe0c7/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "5 Алгоритмов",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-09-19",
+              "durationSeconds": 7116,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:53455dac19655ffff63c34f87c3d4009",
+          "url": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Пять схем от Anthropic, и твои ИИ-агенты в Claude Code больше НИКОГДА не будут тупить",
+            "author": "Бытовая техника в крутых руках",
+            "date": "2026-10-23",
+            "durationMinutes": 11,
+            "durationLabel": "00:10:34",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "Бытовая техника в крутых руках",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-10-23",
+              "durationSeconds": 634,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed",
+              "editorialFlag": "publisher_provenance_review_required",
+              "flagBasis": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:f8f79b097269afdb08e2d184b26f0bdd",
+          "url": "https://rutube.ru/video/f8f79b097269afdb08e2d184b26f0bdd/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Claude Code: Лучшие практики от техлида | Максим Этихлид (@etechlead) и Родион Мостовой (@ai_driven)",
+            "author": "Ломаем Апдейты",
+            "date": "2026-09-10",
+            "durationMinutes": 128,
+            "durationLabel": "02:08:06",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/f8f79b097269afdb08e2d184b26f0bdd/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/f8f79b097269afdb08e2d184b26f0bdd/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "Ломаем Апдейты",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-09-10",
+              "durationSeconds": 7686,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:1b549cb7b5ae83509e3c6ec8edffa26f",
+          "url": "https://rutube.ru/video/1b549cb7b5ae83509e3c6ec8edffa26f/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Как я делаю БЕЗУМНЫЕ сайты в Claude Code за 10 МИНУТ! (секретный софт)",
+            "author": "Честная Функция",
+            "date": "2026-09-11",
+            "durationMinutes": 14,
+            "durationLabel": "00:14:14",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/1b549cb7b5ae83509e3c6ec8edffa26f/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/1b549cb7b5ae83509e3c6ec8edffa26f/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "Честная Функция",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-09-11",
+              "durationSeconds": 854,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:2a55da78983c76a6fcfbfb324313fc4b",
+          "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+            "author": "Владимир Сухов | AI",
+            "date": "2026-04-05",
+            "durationMinutes": 180,
+            "durationLabel": "03:00:01",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "Владимир Сухов | AI",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-04-05",
+              "durationSeconds": 10801,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:c41fa2d46fbf14e0cdb75d48b578b6d6",
+          "url": "https://rutube.ru/video/c41fa2d46fbf14e0cdb75d48b578b6d6/",
+          "before": {
+            "title": "Название требует проверки",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Какой AI-агент Вам нужен",
+            "author": "Николаев и партнеры",
+            "date": "2026-09-03",
+            "durationMinutes": 42,
+            "durationLabel": "00:42:25",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/c41fa2d46fbf14e0cdb75d48b578b6d6/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/c41fa2d46fbf14e0cdb75d48b578b6d6/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "Николаев и партнеры",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-09-03",
+              "durationSeconds": 2545,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:886d89904a7a2179f88e81fa03e18efb",
+          "url": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/",
+          "before": {
+            "title": "Мозг + компьютер",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "6.3 МОЗГ + КОМПЬЮТЕР",
+            "author": "Культурный код",
+            "date": "2026-09-30",
+            "durationMinutes": 64,
+            "durationLabel": "01:04:26",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "Культурный код",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2026-09-30",
+              "durationSeconds": 3866,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        },
+        {
+          "id": "recovered:rt:3e222f58eaa2e315efb45d65b227d826",
+          "url": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/",
+          "before": {
+            "title": "Физиология сенсорных систем",
+            "author": "Автор не проверен",
+            "status": "discovery_unreviewed"
+          },
+          "after": {
+            "title": "Физиология высшей нервной деятельности и сенсорных систем. Лекция 1. Общая сенсорная физиология.",
+            "author": "Сетевой Лекторий | MExam.ru",
+            "date": "2025-04-15",
+            "durationMinutes": 42,
+            "durationLabel": "00:42:18",
+            "status": "metadata_checked_not_editorial",
+            "sourceRef": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/",
+            "sourceEvidence": {
+              "sourcePage": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/",
+              "checkedDate": "2026-11-28",
+              "sourcePageStatus": "retrieved_via_web_index",
+              "indexCrawlAgeReported": "today",
+              "publisher": "Сетевой Лекторий | MExam.ru",
+              "authorBasis": "channel shown on watch page; original creator and speaker not independently verified",
+              "publishedDate": "2025-04-15",
+              "durationSeconds": 2538,
+              "durationBasis": "watch page metadata; minutes rounded to nearest integer",
+              "playback": "not_tested",
+              "editorialReview": "not_performed"
+            }
+          }
+        }
+      ],
+      "provenanceReview": [
+        {
+          "id": "recovered:rt:517c7782affdae115b6de9525b1fe177",
+          "url": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
+          "publisher": "Мастер-специалист по ремонту бытовой техники",
+          "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        },
+        {
+          "id": "recovered:rt:4ac5b54def244d0d1d561d43057ed15a",
+          "url": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
+          "publisher": "Паша и Установка",
+          "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        },
+        {
+          "id": "recovered:rt:024a7bd92f3cffd6749b54e731a4c8c8",
+          "url": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
+          "publisher": "Ремонтный союз",
+          "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        },
+        {
+          "id": "recovered:rt:64d2e9a709bf311080fccac5a7a04ea4",
+          "url": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
+          "publisher": "Бытовая техника в качестве",
+          "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        },
+        {
+          "id": "recovered:rt:07da081f4819acb5c45501ebdf3567ef",
+          "url": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
+          "publisher": "channel79660480",
+          "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        },
+        {
+          "id": "recovered:rt:53455dac19655ffff63c34f87c3d4009",
+          "url": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+          "publisher": "Бытовая техника в крутых руках",
+          "reason": "channel name is generic or appears unrelated to technical topic; heuristic, not proof of unauthorized repost"
+        }
+      ],
+      "unresolved": [
+        {
+          "id": "recovered:https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e",
+          "url": "https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e/",
+          "reason": "Direct page retrieval failed; exact ID web search returned no results. Not evidence of deletion.",
+          "retryCondition": "new available source route"
+        }
+      ],
+      "remainingUnattempted": [
+        {
+          "id": "recovered:rt:9ad01966b6a81ba24e7eaff4d65a91bf",
+          "url": "https://rutube.ru/video/9ad01966b6a81ba24e7eaff4d65a91bf/"
+        },
+        {
+          "id": "recovered:rt:75e7c2d233ec1e7ded56913202d4695b",
+          "url": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/"
+        },
+        {
+          "id": "recovered:rt:18ccce50ef2a902aee6d259ee3159c42",
+          "url": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/"
+        },
+        {
+          "id": "recovered:rt:3f4b0e75c7442c368b996b19abc38bab",
+          "url": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/"
+        },
+        {
+          "id": "recovered:rt:2b49440c1bff9e13773f9192d80e7ef9",
+          "url": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/"
+        },
+        {
+          "id": "recovered:rt:56af77da7d9cfea1963f49887139ce5c",
+          "url": "https://rutube.ru/video/56af77da7d9cfea1963f49887139ce5c/"
+        },
+        {
+          "id": "recovered:rt:5d907f7ab071b6ecc94d75a7836c8a73",
+          "url": "https://rutube.ru/video/5d907f7ab071b6ecc94d75a7836c8a73/"
+        },
+        {
+          "id": "recovered:rt:cb681a22a5a187aacc892d8eb222d0a3",
+          "url": "https://rutube.ru/video/cb681a22a5a187aacc892d8eb222d0a3/"
+        },
+        {
+          "id": "recovered:rt:118282e8fe66e6a40a556f960294d4de",
+          "url": "https://rutube.ru/video/118282e8fe66e6a40a556f960294d4de/"
+        },
+        {
+          "id": "recovered:rt:cb3dc692751151d944fbce9cbdb54c37",
+          "url": "https://rutube.ru/video/cb3dc692751151d944fbce9cbdb54c37/"
+        },
+        {
+          "id": "recovered:rt:d843fe49330365461d8e884c1945bd27",
+          "url": "https://rutube.ru/video/d843fe49330365461d8e884c1945bd27/"
+        },
+        {
+          "id": "recovered:rt:58d2162216cb3dcc269f12a8cf7b136c",
+          "url": "https://rutube.ru/video/58d2162216cb3dcc269f12a8cf7b136c/"
+        },
+        {
+          "id": "recovered:rt:b119774f8d4aa0a50023311078b69f14",
+          "url": "https://rutube.ru/video/b119774f8d4aa0a50023311078b69f14/"
+        },
+        {
+          "id": "recovered:rt:40f74375b14e4b751b4ad9e6ac17c60b",
+          "url": "https://rutube.ru/video/40f74375b14e4b751b4ad9e6ac17c60b/"
+        },
+        {
+          "id": "recovered:rt:94040053b8895a391377949d1a88c531",
+          "url": "https://rutube.ru/video/94040053b8895a391377949d1a88c531/"
+        },
+        {
+          "id": "recovered:rt:bd4a6af58c38e9ed2bf12f6c0c8a6ef8",
+          "url": "https://rutube.ru/video/bd4a6af58c38e9ed2bf12f6c0c8a6ef8/"
+        },
+        {
+          "id": "recovered:rt:247bf6d315d625abfc434e1d97563811",
+          "url": "https://rutube.ru/video/247bf6d315d625abfc434e1d97563811/"
+        },
+        {
+          "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
+          "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/"
+        },
+        {
+          "id": "recovered:rt:f301bb4979f28375658ba33c8f59a1f8",
+          "url": "https://rutube.ru/video/f301bb4979f28375658ba33c8f59a1f8/"
+        },
+        {
+          "id": "recovered:rt:5b4e726e27516b35ad68145e75c52da2",
+          "url": "https://rutube.ru/video/5b4e726e27516b35ad68145e75c52da2/"
+        },
+        {
+          "id": "recovered:rt:6a858aab4ada17575ce68951ec2fb315",
+          "url": "https://rutube.ru/video/6a858aab4ada17575ce68951ec2fb315/"
+        },
+        {
+          "id": "recovered:rt:559b2c47f212a5df29e7cb951e4c771d",
+          "url": "https://rutube.ru/video/559b2c47f212a5df29e7cb951e4c771d/"
+        },
+        {
+          "id": "recovered:rt:59b459744bc7227a88eda45b3a3692d3",
+          "url": "https://rutube.ru/video/59b459744bc7227a88eda45b3a3692d3/"
+        },
+        {
+          "id": "recovered:rt:86f83df700e553a88e5ab00489505a3a",
+          "url": "https://rutube.ru/video/86f83df700e553a88e5ab00489505a3a/"
+        },
+        {
+          "id": "recovered:rt:9849dfa87b193371c7c023fd512e66b4",
+          "url": "https://rutube.ru/video/9849dfa87b193371c7c023fd512e66b4/"
+        },
+        {
+          "id": "recovered:rt:759af52c5208befcc98f0666b7ad82da",
+          "url": "https://rutube.ru/video/759af52c5208befcc98f0666b7ad82da/"
+        },
+        {
+          "id": "recovered:rt:4ab341b462f7728b5564b056ec4e3337",
+          "url": "https://rutube.ru/video/4ab341b462f7728b5564b056ec4e3337/"
+        },
+        {
+          "id": "recovered:rt:2b89a406080a8f237bd73330f5558bb8",
+          "url": "https://rutube.ru/video/2b89a406080a8f237bd73330f5558bb8/"
+        },
+        {
+          "id": "recovered:rt:e7b7a9c2e2139f907ac20dfeb48739e6",
+          "url": "https://rutube.ru/video/e7b7a9c2e2139f907ac20dfeb48739e6/"
+        },
+        {
+          "id": "recovered:rt:92c2c8fa86e212b432a2441e35811cd6",
+          "url": "https://rutube.ru/video/92c2c8fa86e212b432a2441e35811cd6/"
+        },
+        {
+          "id": "recovered:rt:710d0ecef29d2826ff3d2420187a572b",
+          "url": "https://rutube.ru/video/710d0ecef29d2826ff3d2420187a572b/"
+        },
+        {
+          "id": "recovered:rt:92fa884ee46d096711e60c689b86c275",
+          "url": "https://rutube.ru/video/92fa884ee46d096711e60c689b86c275/"
+        },
+        {
+          "id": "recovered:rt:330e33e57dd2ce9b7394a72e03c92612",
+          "url": "https://rutube.ru/video/330e33e57dd2ce9b7394a72e03c92612/"
+        },
+        {
+          "id": "recovered:rt:17892fd9ea7bd953bef666c4a567b368",
+          "url": "https://rutube.ru/video/17892fd9ea7bd953bef666c4a567b368/"
+        },
+        {
+          "id": "recovered:rt:7d32501e2a53722182bf2aba852f596b",
+          "url": "https://rutube.ru/video/7d32501e2a53722182bf2aba852f596b/"
+        },
+        {
+          "id": "recovered:rt:d3a392b636e62da2a7a6895db0c7a744",
+          "url": "https://rutube.ru/video/d3a392b636e62da2a7a6895db0c7a744/"
+        },
+        {
+          "id": "recovered:rt:eb21eba9c6e35cfcaffa9dc8b3ca25f7",
+          "url": "https://rutube.ru/video/eb21eba9c6e35cfcaffa9dc8b3ca25f7/"
+        },
+        {
+          "id": "recovered:rt:71151a74234533276b264859aba635fd",
+          "url": "https://rutube.ru/video/71151a74234533276b264859aba635fd/"
+        },
+        {
+          "id": "recovered:rt:d4eb5c87d1e020301286ffdca79972aa",
+          "url": "https://rutube.ru/video/d4eb5c87d1e020301286ffdca79972aa/"
+        },
+        {
+          "id": "recovered:rt:1b4571a8c61222619b5b39778bdbb64b",
+          "url": "https://rutube.ru/video/1b4571a8c61222619b5b39778bdbb64b/"
+        },
+        {
+          "id": "recovered:rt:567648805317b344570f421e77494f81",
+          "url": "https://rutube.ru/video/567648805317b344570f421e77494f81/"
+        },
+        {
+          "id": "recovered:rt:17478af2b9a69f8836f23eadd0f799ff",
+          "url": "https://rutube.ru/video/17478af2b9a69f8836f23eadd0f799ff/"
+        },
+        {
+          "id": "recovered:rt:50698bdd3b49166e60baf2139c083913",
+          "url": "https://rutube.ru/video/50698bdd3b49166e60baf2139c083913/"
+        },
+        {
+          "id": "recovered:rt:725d6a43f437f83bfd80380a892f945f",
+          "url": "https://rutube.ru/video/725d6a43f437f83bfd80380a892f945f/"
+        },
+        {
+          "id": "recovered:rt:9da6dfb97f2af578f89ee4a1ec4c4728",
+          "url": "https://rutube.ru/video/9da6dfb97f2af578f89ee4a1ec4c4728/"
+        },
+        {
+          "id": "recovered:rt:0aa9b7b8f2baaea777dca3b79fb0e66b",
+          "url": "https://rutube.ru/video/0aa9b7b8f2baaea777dca3b79fb0e66b/"
+        },
+        {
+          "id": "recovered:rt:c582c7cabe35f941a8636079323bb4a8",
+          "url": "https://rutube.ru/video/c582c7cabe35f941a8636079323bb4a8/"
+        },
+        {
+          "id": "recovered:rt:bf9a82d615aa3c285aee06d6d9e72e85",
+          "url": "https://rutube.ru/video/bf9a82d615aa3c285aee06d6d9e72e85/"
+        },
+        {
+          "id": "recovered:rt:57e896ba379febeac7f768486e16780b",
+          "url": "https://rutube.ru/video/57e896ba379febeac7f768486e16780b/"
+        },
+        {
+          "id": "recovered:rt:9d5185536d0b1d4d659a4db4b8586b1e",
+          "url": "https://rutube.ru/video/9d5185536d0b1d4d659a4db4b8586b1e/"
+        },
+        {
+          "id": "recovered:rt:35f3753decda86408f075eb6bd7d4225",
+          "url": "https://rutube.ru/video/35f3753decda86408f075eb6bd7d4225/"
+        },
+        {
+          "id": "recovered:rt:86d98f2515c25e65364264d129c2b45b",
+          "url": "https://rutube.ru/video/86d98f2515c25e65364264d129c2b45b/"
+        },
+        {
+          "id": "recovered:rt:f8973507b39ad8f74c2a7093e263116d",
+          "url": "https://rutube.ru/video/f8973507b39ad8f74c2a7093e263116d/"
+        },
+        {
+          "id": "recovered:rt:c68582631e74344733594b97e94b53b9",
+          "url": "https://rutube.ru/video/c68582631e74344733594b97e94b53b9/"
+        },
+        {
+          "id": "recovered:rt:fbcca3c5fc1d50131e160f8c03b921a8",
+          "url": "https://rutube.ru/video/fbcca3c5fc1d50131e160f8c03b921a8/"
+        },
+        {
+          "id": "recovered:rt:d32fff2756dc4428cdc3e0270e4c51de",
+          "url": "https://rutube.ru/video/d32fff2756dc4428cdc3e0270e4c51de/"
+        },
+        {
+          "id": "recovered:rt:e7e222c83d5ba7d27459d79ddde177ef",
+          "url": "https://rutube.ru/video/e7e222c83d5ba7d27459d79ddde177ef/"
+        },
+        {
+          "id": "recovered:rt:919dadd3884cc89bba2dd3841073df11",
+          "url": "https://rutube.ru/video/919dadd3884cc89bba2dd3841073df11/"
+        },
+        {
+          "id": "recovered:rt:84970a9ae6971b72e2c256aedead3714",
+          "url": "https://rutube.ru/video/84970a9ae6971b72e2c256aedead3714/"
+        },
+        {
+          "id": "recovered:rt:320425055b06da5aa9831fe0d921c73a",
+          "url": "https://rutube.ru/video/320425055b06da5aa9831fe0d921c73a/"
+        },
+        {
+          "id": "recovered:rt:ac0f67e6ddf451b26bd1422f5094a9bf",
+          "url": "https://rutube.ru/video/ac0f67e6ddf451b26bd1422f5094a9bf/"
+        },
+        {
+          "id": "recovered:rt:7fbb34b518c826259a48a012c2ca7ec6",
+          "url": "https://rutube.ru/video/7fbb34b518c826259a48a012c2ca7ec6/"
+        },
+        {
+          "id": "recovered:rt:2c56921d3a0c4cd110f62ba5e381bfe3",
+          "url": "https://rutube.ru/video/2c56921d3a0c4cd110f62ba5e381bfe3/"
+        },
+        {
+          "id": "recovered:rt:49a19e095f7a33dfb443662ac17d2682",
+          "url": "https://rutube.ru/video/49a19e095f7a33dfb443662ac17d2682/"
+        },
+        {
+          "id": "recovered:rt:437066273e34e80732cba700994f42d2",
+          "url": "https://rutube.ru/video/437066273e34e80732cba700994f42d2/"
+        },
+        {
+          "id": "recovered:rt:8168b5b10ff4197a5b1c0064f2976ab2",
+          "url": "https://rutube.ru/video/8168b5b10ff4197a5b1c0064f2976ab2/"
+        },
+        {
+          "id": "recovered:rt:8f2879d8f4cdbe5a4c7130df868bed7c",
+          "url": "https://rutube.ru/video/8f2879d8f4cdbe5a4c7130df868bed7c/"
+        },
+        {
+          "id": "recovered:rt:5e95a75958519f104eb52b011128e5da",
+          "url": "https://rutube.ru/video/5e95a75958519f104eb52b011128e5da/"
+        },
+        {
+          "id": "recovered:rt:76b7c5ddfa24688461130fb8c699af00",
+          "url": "https://rutube.ru/video/76b7c5ddfa24688461130fb8c699af00/"
+        },
+        {
+          "id": "recovered:rt:a69a6b6d7a448d2e136603a9a2beeee7",
+          "url": "https://rutube.ru/video/a69a6b6d7a448d2e136603a9a2beeee7/"
+        },
+        {
+          "id": "recovered:rt:13970f36fa0e0ca69cf26043445a9aab",
+          "url": "https://rutube.ru/video/13970f36fa0e0ca69cf26043445a9aab/"
+        },
+        {
+          "id": "recovered:rt:8289937502870a51a077fdec2e8990e6",
+          "url": "https://rutube.ru/video/8289937502870a51a077fdec2e8990e6/"
+        },
+        {
+          "id": "recovered:rt:58085517fe1617b1ea6b320bae5fd993",
+          "url": "https://rutube.ru/video/58085517fe1617b1ea6b320bae5fd993/"
+        },
+        {
+          "id": "recovered:rt:9d9fe523c0a80e59a30b17b3e4090dc6",
+          "url": "https://rutube.ru/video/9d9fe523c0a80e59a30b17b3e4090dc6/"
+        },
+        {
+          "id": "recovered:rt:8b92b9939e7fd89a58ea44e2712cfdba",
+          "url": "https://rutube.ru/video/8b92b9939e7fd89a58ea44e2712cfdba/"
+        },
+        {
+          "id": "recovered:rt:8267d493afcdd81545e78ec8c46fec45",
+          "url": "https://rutube.ru/video/8267d493afcdd81545e78ec8c46fec45/"
+        },
+        {
+          "id": "recovered:rt:a80c34d2a55763a45117757ba3011d55",
+          "url": "https://rutube.ru/video/a80c34d2a55763a45117757ba3011d55/"
+        },
+        {
+          "id": "recovered:rt:0ba4db4562e62d9b9aa4c77d988c4b37",
+          "url": "https://rutube.ru/video/0ba4db4562e62d9b9aa4c77d988c4b37/"
+        },
+        {
+          "id": "recovered:rt:8a4c2fbacc01d1bd30c0026ca5352e77",
+          "url": "https://rutube.ru/video/8a4c2fbacc01d1bd30c0026ca5352e77/"
+        },
+        {
+          "id": "recovered:rt:e9eec4c57660e2e17c46df77a942445d",
+          "url": "https://rutube.ru/video/e9eec4c57660e2e17c46df77a942445d/"
+        },
+        {
+          "id": "recovered:rt:74925e173a153af2bfc72f7ab067c04b",
+          "url": "https://rutube.ru/video/74925e173a153af2bfc72f7ab067c04b/"
+        },
+        {
+          "id": "recovered:rt:988fbdf185c1c47636e511ca6eb8f046",
+          "url": "https://rutube.ru/video/988fbdf185c1c47636e511ca6eb8f046/"
+        },
+        {
+          "id": "recovered:rt:bb980966a310bcc817e87bf770f055c2",
+          "url": "https://rutube.ru/video/bb980966a310bcc817e87bf770f055c2/"
+        },
+        {
+          "id": "recovered:rt:8aad113e41cdb26930e5b7bc842be337",
+          "url": "https://rutube.ru/video/8aad113e41cdb26930e5b7bc842be337/"
+        },
+        {
+          "id": "recovered:rt:fecfbd26b2dcff80f034449e03519a5b",
+          "url": "https://rutube.ru/video/fecfbd26b2dcff80f034449e03519a5b/"
+        },
+        {
+          "id": "recovered:rt:77c1c04b588eff3be14dac143bb92baa",
+          "url": "https://rutube.ru/video/77c1c04b588eff3be14dac143bb92baa/"
+        },
+        {
+          "id": "recovered:rt:b9f80d9350974b7ec1876492a6884ebb",
+          "url": "https://rutube.ru/video/b9f80d9350974b7ec1876492a6884ebb/"
+        },
+        {
+          "id": "recovered:rt:7d85bdb3abdf47b9d69dc384e132f579",
+          "url": "https://rutube.ru/video/7d85bdb3abdf47b9d69dc384e132f579/"
+        },
+        {
+          "id": "recovered:rt:a3bb69144347dd1ab73ac90430a3560b",
+          "url": "https://rutube.ru/video/a3bb69144347dd1ab73ac90430a3560b/"
+        },
+        {
+          "id": "recovered:rt:720f6a53a6fb4923c3e553ac4b6c2c47",
+          "url": "https://rutube.ru/video/720f6a53a6fb4923c3e553ac4b6c2c47/"
+        },
+        {
+          "id": "recovered:rt:2f6f07f6f27c865f5f2afe6a59242647",
+          "url": "https://rutube.ru/video/2f6f07f6f27c865f5f2afe6a59242647/"
+        },
+        {
+          "id": "recovered:rt:fb3225caf1dcfcbd11b9a2f1f986d323",
+          "url": "https://rutube.ru/video/fb3225caf1dcfcbd11b9a2f1f986d323/"
+        },
+        {
+          "id": "recovered:rt:5b484315e5f0d76dde04597ac3d06dfb",
+          "url": "https://rutube.ru/video/5b484315e5f0d76dde04597ac3d06dfb/"
+        },
+        {
+          "id": "recovered:rt:bf78bef605e6599d597e5f2d769e37f6",
+          "url": "https://rutube.ru/video/bf78bef605e6599d597e5f2d769e37f6/"
+        },
+        {
+          "id": "recovered:rt:de857f5a2a6b45f0894e6f19c76b6f19",
+          "url": "https://rutube.ru/video/de857f5a2a6b45f0894e6f19c76b6f19/"
+        },
+        {
+          "id": "recovered:rt:f5c950725b3ff4fa5c63afdfb360ad73",
+          "url": "https://rutube.ru/video/f5c950725b3ff4fa5c63afdfb360ad73/"
+        },
+        {
+          "id": "recovered:rt:0bec7577c95e73b53f1ee8fe59d73680",
+          "url": "https://rutube.ru/video/0bec7577c95e73b53f1ee8fe59d73680/"
+        },
+        {
+          "id": "recovered:rt:ebf1174f00712ced1483ccb36e917009",
+          "url": "https://rutube.ru/video/ebf1174f00712ced1483ccb36e917009/"
+        },
+        {
+          "id": "recovered:rt:1158af70051ba10c238bf6b3b0647cfb",
+          "url": "https://rutube.ru/video/1158af70051ba10c238bf6b3b0647cfb/"
+        },
+        {
+          "id": "recovered:rt:bd81701f87f1db9531b43cf66b17abc0",
+          "url": "https://rutube.ru/video/bd81701f87f1db9531b43cf66b17abc0/"
+        },
+        {
+          "id": "recovered:rt:6f723b278a3cdfad62cfe577629b9e44",
+          "url": "https://rutube.ru/video/6f723b278a3cdfad62cfe577629b9e44/"
+        },
+        {
+          "id": "recovered:rt:a1cf399a75f288fe505cee9435b862b2",
+          "url": "https://rutube.ru/video/a1cf399a75f288fe505cee9435b862b2/"
+        },
+        {
+          "id": "recovered:rt:6c5d217c11d96d49fe73cbca4f400253",
+          "url": "https://rutube.ru/video/6c5d217c11d96d49fe73cbca4f400253/"
+        },
+        {
+          "id": "recovered:rt:887a5db9d44c5778ff790f0f201042e9",
+          "url": "https://rutube.ru/video/887a5db9d44c5778ff790f0f201042e9/"
+        },
+        {
+          "id": "recovered:rt:8bd83f946e03ef76c72f3d04ae402a8a",
+          "url": "https://rutube.ru/video/8bd83f946e03ef76c72f3d04ae402a8a/"
+        },
+        {
+          "id": "recovered:rt:05e0085b4278c6e51e1a380cac6c4604",
+          "url": "https://rutube.ru/video/05e0085b4278c6e51e1a380cac6c4604/"
+        },
+        {
+          "id": "recovered:rt:9191318109f7d4483675a58ad37ed795",
+          "url": "https://rutube.ru/video/9191318109f7d4483675a58ad37ed795/"
+        },
+        {
+          "id": "recovered:rt:a718f0c8554516af014bf2181c6fb2c2",
+          "url": "https://rutube.ru/video/a718f0c8554516af014bf2181c6fb2c2/"
+        },
+        {
+          "id": "recovered:rt:876a4dabcc56ec2d105f3717d276f490",
+          "url": "https://rutube.ru/video/876a4dabcc56ec2d105f3717d276f490/"
+        },
+        {
+          "id": "recovered:rt:22ce8d7e9ee97afe5cf16a3369a7b23d",
+          "url": "https://rutube.ru/video/22ce8d7e9ee97afe5cf16a3369a7b23d/"
+        },
+        {
+          "id": "recovered:rt:2ae1f8b2110b4de4495d277a92d060b4",
+          "url": "https://rutube.ru/video/2ae1f8b2110b4de4495d277a92d060b4/"
+        },
+        {
+          "id": "recovered:rt:f6130f7560637d040fe665d0d9d3fa02",
+          "url": "https://rutube.ru/video/f6130f7560637d040fe665d0d9d3fa02/"
+        }
+      ],
+      "sourceLimitations": "Exact RUTUBE watch pages retrieved via web index on 2026-11-28; reported crawl age today to 10 months. Playback, original author/publisher authority, cross-platform semantic duplicate detection and editorial quality not tested. No full reserve reconciliation. Six generic or topic-mismatched publishers flagged for review, not proof of unauthorized repost.",
+      "decision": "Bounded next 18 unattempted records; preserved all 911 IDs, URLs, order, taxonomy, quality and rights; previous deferred record not retried; metadata does not grant SELECT admission.",
+      "nextRecommended": "META-RUTUBE-05"
     }
   ]
 }

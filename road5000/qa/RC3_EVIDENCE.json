@@ -1,0 +1,42 @@
+{
+  "schema": "keep-going-release-evidence/v1",
+  "release": "Warm Beta RC3",
+  "releaseCommit": "bf0bdc2e1dc51771a68111b09b011e5be6377db6",
+  "releaseBlob": "ce3190e95895d2c41f496683f0e50d99d55ab032",
+  "entry": "road5000/KEEP_GOING.html",
+  "builderCommit": "0576b58c6e8fe29a8843624ad49a84a41c508f86",
+  "builderBlob": "1210d7c1c2a0591127a467b9873ad72ea50b2666",
+  "qaScriptCommit": "5e869860d75537f11e0e8305102964c5a0327502",
+  "tests": {
+    "fullAppMockDom": {
+      "passed": 30,
+      "scope": "exact application JS with mock DOM/storage; simulated interleavings, real journal validators"
+    },
+    "builder": {
+      "passed": 7,
+      "scope": "RC2 and RC3 real catalog integration, synthetic extra record not persisted"
+    },
+    "chromium": "NOT_RUN: unchanged exact-artifact transfer blocker",
+    "externalPlayback": "NOT_RUN"
+  },
+  "data": {
+    "records": 887,
+    "originalDatasetUnchanged": true,
+    "fullReserveIntegrated": false
+  },
+  "fixes": [
+    "optimistic stale-state checks for editorial and daily journals",
+    "multi-key batch snapshot rechecks",
+    "rollback preserves observed conflicting external writes",
+    "in-page write block on uncertain rollback",
+    "storage event invalidates restore preview",
+    "RC2/RC3 builder compatibility"
+  ],
+  "limitations": [
+    "not a transactional cross-tab lock; simultaneous read/write race remains possible",
+    "rollback block is session-local",
+    "no browser execution",
+    "full reserve unavailable"
+  ],
+  "releaseStatus": "RC_ONLY_NOT_PRODUCTION"
+}

@@ -1,0 +1,39 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>KEEP GOING · Catalog Merge</title><style>*{box-sizing:border-box}body{background:#fff6ef;color:#341a25;font:16px/1.6 system-ui;margin:0}main{max-width:760px;margin:40px auto;padding:24px}section{border:1px solid #efdbd5;border-radius:20px;background:#fffdfb;padding:24px;margin:16px 0}label{display:block;font-weight:700;margin:12px 0}input{display:block;width:100%;margin-top:8px}button{font:inherit;border:0;border-radius:12px;padding:10px 16px;background:#a73e20;color:white;cursor:pointer;margin:5px 8px 5px 0}button:disabled{opacity:.45;cursor:default}pre{white-space:pre-wrap;overflow-wrap:anywhere}small{color:#6f4d52}</style></head><body><main><small>KEEP GOING / ROAD 5000 · RECOVERY TOOL v1</small><h1>Объединение каталогов</h1><p>Локальная обработка. Файлы не отправляются в сеть. База сохраняет идентификаторы и все исходные поля. Дубли попадают в отдельный журнал, не считаются новыми материалами.</p><section><label>1. Базовый каталог (JSON или HTML с dataset)<input id="base" type="file" accept=".json,.html,.htm"></label><label>2. Дополнительный каталог (JSON или HTML с dataset)<input id="incoming" type="file" accept=".json,.html,.htm"></label><button id="merge">Объединить</button><pre id="status" role="status" aria-live="polite">Выберите два файла.</pre><button id="catalog" disabled>Скачать каталог JSON</button><button id="report" disabled>Скачать журнал и aliases</button></section><small>Оригиналы не перезаписываются. Alias — предложение для будущей миграции прогресса, не автоматическое изменение. Редакционная оценка и воспроизведение не проверяются. При конфликте ID операция останавливается.</small></main><script>
+function canonical(url){
+ if(typeof url!=='string'||url!==url.trim()||/[\s\\\u0000-\u001f]/.test(url))throw Error('Некорректный URL');
+ const m=url.match(/^https:\/\/([a-z0-9.-]+)(\/[^?#]*)?(?:\?([^#]*))?(?:#.*)?$/i);
+ if(!m||!m[1].includes('.')||m[1].startsWith('.')||m[1].endsWith('.')||m[1].includes('..'))throw Error('Допустимы только HTTPS URL без учётных данных и нестандартных портов: '+url);
+ const h=m[1].toLowerCase(),p=m[2]||'/',q=m[3]||'';let id;
+ if(h==='youtu.be')id=p.match(/^\/([A-Za-z0-9_-]{11})\/?$/)?.[1];
+ else if(['youtube.com','www.youtube.com','m.youtube.com','youtube-nocookie.com','www.youtube-nocookie.com'].includes(h)){
+   if(p==='/watch'){const vals=q.split('&').filter(v=>v.startsWith('v='));if(vals.length===1)id=vals[0].slice(2).match(/^[A-Za-z0-9_-]{11}$/)?.[0]}
+   else id=p.match(/^\/(?:shorts|live|embed)\/([A-Za-z0-9_-]{11})\/?$/)?.[1];
+ }
+ if(id)return 'yt:'+id;
+ if(['rutube.ru','www.rutube.ru'].includes(h)){id=p.match(/^\/(?:video|play\/embed)\/([a-f0-9]{32})\/?$/i)?.[1];if(id)return 'rt:'+id.toLowerCase()}
+ return 'url:'+url;
+}
+function parseInput(raw){
+ let value;
+ if(raw.trimStart().startsWith('<')){const matches=[...raw.matchAll(/<script\b(?=[^>]*\bid\s*=\s*["']dataset["'])(?=[^>]*\btype\s*=\s*["']application\/json["'])[^>]*>([\s\S]*?)<\/script\s*>/gi)];if(matches.length!==1)throw Error('HTML должен содержать ровно один JSON dataset');value=JSON.parse(matches[0][1])}
+ else value=JSON.parse(raw);
+ if(!Array.isArray(value)&&value&&typeof value==='object'){const arrays=['catalog','records','materials','items','library'].filter(k=>Array.isArray(value[k]));if(arrays.length!==1)throw Error('Неоднозначный формат каталога');value=value[arrays[0]]}
+ if(!Array.isArray(value)||!value.length)throw Error('Каталог должен быть непустым массивом');return value;
+}
+function mergeCatalogs(base,incoming){
+ if(!Array.isArray(base)||!base.length||!Array.isArray(incoming)||!incoming.length)throw Error('Необходимы два непустых каталога');
+ const merged=[],keys=new Map(),ids=new Map(),duplicates=[],added=[],aliases=[];
+ function inspect(r,source,index){if(!r||typeof r!=='object'||Array.isArray(r)||typeof r.id!=='string'||!r.id.trim()||r.id!==r.id.trim()||typeof r.title!=='string'||!r.title.trim())throw Error(source+' #'+(index+1)+': отсутствуют корректные id/title');const key=canonical(r.url);if(ids.has(r.id)&&ids.get(r.id)!==key)throw Error('Конфликт ID '+r.id+' для разных материалов');ids.set(r.id,key);return key}
+ base.forEach((r,i)=>{const key=inspect(r,'База',i);if(keys.has(key))throw Error('Дубль в базовом каталоге: '+key);keys.set(key,r);merged.push(r)});
+ incoming.forEach((r,i)=>{const key=inspect(r,'Импорт',i);if(keys.has(key)){const kept=keys.get(key);duplicates.push({canonicalKey:key,keptId:kept.id,incomingIndex:i,incomingRecord:r});if(kept.id!==r.id&&!aliases.some(a=>a.from===r.id))aliases.push({from:r.id,to:kept.id});}else{keys.set(key,r);merged.push(r);added.push({id:r.id,canonicalKey:key,incomingIndex:i})}});
+ if(merged.length!==base.length+added.length||incoming.length!==added.length+duplicates.length||new Set(merged.map(r=>r.id)).size!==merged.length||keys.size!==merged.length)throw Error('Нарушен инвариант слияния');
+ return {catalog:merged,report:{schema:'keep-going-merge-evidence/v1',policy:'base-wins; no inferred editorial upgrades; duplicates retained verbatim in evidence; aliases are advisory, not applied to progress',counts:{base:base.length,incoming:incoming.length,added:added.length,duplicates:duplicates.length,total:merged.length},added,duplicates,aliases}};
+}
+const byId=id=>document.getElementById(id);let result=null,busy=false;
+function reset(){result=null;byId('catalog').disabled=true;byId('report').disabled=true;byId('status').textContent='Выберите два файла и запустите объединение.'}
+for(const id of ['base','incoming'])byId(id).addEventListener('change',reset);
+byId('merge').addEventListener('click',async()=>{if(busy)return;reset();const a=byId('base').files[0],b=byId('incoming').files[0];if(!a||!b){byId('status').textContent='Нужны два файла.';return}busy=true;for(const id of ['merge','base','incoming'])byId(id).disabled=true;try{if(a.size>100000000||b.size>100000000)throw Error('Лимит 100 МБ на файл');result=mergeCatalogs(parseInput(await a.text()),parseInput(await b.text()));result.report.sources={base:a.name,incoming:b.name};const n=result.report.counts;byId('status').textContent=['База: '+n.base,'Импорт: '+n.incoming,'Новые: '+n.added,'Дубли: '+n.duplicates,'Итого: '+n.total,'Качество: не проверялось'].join('\n');byId('catalog').disabled=false;byId('report').disabled=false}catch(e){result=null;byId('status').textContent='Остановлено: '+e.message}finally{busy=false;for(const id of ['merge','base','incoming'])byId(id).disabled=false}});
+function download(name,data){const u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
+byId('catalog').addEventListener('click',()=>{if(result)download('KEEP_GOING_CATALOG_'+result.catalog.length+'.json',result.catalog)});
+byId('report').addEventListener('click',()=>{if(result)download('KEEP_GOING_MERGE_EVIDENCE.json',result.report)});
+</script></body></html>

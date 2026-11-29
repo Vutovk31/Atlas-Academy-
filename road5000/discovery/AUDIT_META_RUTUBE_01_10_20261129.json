@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "inputHead": "68ca27d0d7aab39aedd8484ae83f983315935732",
+  "stagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_10_20261129.json",
+  "stagingBlob": "ac8d3cca9118521878253ee91cfb1050013457e3",
+  "initial": {
+    "records": 911,
+    "rutube": 587,
+    "placeholders": 184,
+    "missingDuration": 566,
+    "missingDate": 585
+  },
+  "final": {
+    "records": 911,
+    "rutube": 587,
+    "placeholders": 1,
+    "missingDuration": 383,
+    "missingDate": 402
+  },
+  "missions": [
+    {
+      "id": "META-RUTUBE-01",
+      "status": "PARTIAL_STAGED",
+      "examined": 18,
+      "updated": 17,
+      "placeholderBefore": 184,
+      "placeholderAfter": 167,
+      "stagingBlob": "f388e2a184a02aebdfe1d50e99ddfd8c3cfaa6aa",
+      "checks": {
+        "baseline": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityAndOrder": true,
+        "unchangedOthers": true,
+        "allTargets": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeysPreserved": true,
+        "unresolvedPreserved": true,
+        "reviewPreserved": true
+      }
+    },
+    {
+      "id": "META-RUTUBE-02",
+      "status": "DONE_STAGED",
+      "examined": 18,
+      "updated": 18,
+      "placeholderBefore": 167,
+      "placeholderAfter": 149,
+      "stagingBlob": "dabc7f40acf4c21ab4c54cc34a2ed5a6f444f1b7",
+      "checks": {
+        "baseline": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityOrder": true,
+        "unchangedOthers": true,
+        "targetAccounting": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeys": true,
+        "canonicalSequence": true,
+        "deferredPreserved": true,
+        "reviewRightsPreserved": true,
+        "sourceEvidence": true
+      }
+    },
+    {
+      "id": "META-RUTUBE-03",
+      "status": "DONE_STAGED",
+      "examined": 18,
+      "updated": 18,
+      "placeholderBefore": 149,
+      "placeholderAfter": 131,
+      "stagingBlob": "652b418731e808bd36f2ffb1dc86372c863e9486",
+      "checks": {
+        "baseline": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityOrder": true,
+        "unchangedOthers": true,
+        "targetAccounting": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeys": true,
+        "canonicalSequence": true,
+        "deferredPreserved": true,
+        "reviewRightsPreserved": true,
+        "sourceEvidence": true,
+        "subMinutePreserved": true
+      }
+    },
+    {
+      "id": "META-RUTUBE-04",
+      "status": "DONE_STAGED",
+      "examined": 18,
+      "updated": 18,
+      "placeholderBefore": 131,
+      "placeholderAfter": 113,
+      "stagingBlob": "a24036871dd5e7d0581286e374525ab84f435642",
+      "checks": {
+        "baseline": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityOrder": true,
+        "unchangedOthers": true,
+        "targetAccounting": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeys": true,
+        "canonicalSequence": true,
+        "deferredPreserved": true,
+        "reviewRightsPreserved": true,
+        "sourceEvidence": true,
+        "provenanceFlags": true
+      }
+    },
+    {
+      "id": "META-RUTUBE-05",
+      "status": "DONE_STAGED",
+      "examined": 18,
+      "updated": 18,
+      "placeholderBefore": 113,
+      "placeholderAfter": 95,
+      "stagingBlob": "ae1f2ecae4f7c3c6055c580c5b163ea158f8853b",
+      "checks": {
+        "baseline": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityOrder": true,
+        "unchangedOthers": true,
+        "targetAccounting": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeys": true,
+        "canonicalSequence": true,
+        "deferredPreserved": true,
+        "reviewRightsPreserved": true,
+        "sourceEvidence": true,
+        "provenanceFlags": true,
+        "duplicateCandidate": true,
+        "candidateEvidence": true
+      }
+    },
+    {
+      "id": "META-RUTUBE-06",
+      "status": "DONE_STAGED",
+      "examined": 18,
+      "updated": 18,
+      "placeholderBefore": 95,
+      "placeholderAfter": 77,
+      "stagingBlob": "171bb7d273415dbe553fd59c5c164c4f94ec4198",
+      "checks": {
+        "baseline": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityOrder": true,
+        "unchangedOthers": true,
+        "targetAccounting": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeys": true,
+        "canonicalSequence": true,
+        "deferredPreserved": true,
+        "reviewRightsPreserved": true,
+        "sourceEvidence": true,
+        "provenanceFlags": true,
+        "candidateEvidence": true,
+        "shortClipEvidence": true
+      }
+    },
+    {
+      "id": "META-RUTUBE-07",
+      "status": "DONE_STAGED",
+      "examined": 18,
+      "updated": 18,
+      "placeholderBefore": 77,
+      "placeholderAfter": 59,
+      "stagingBlob": "4dca1f5d7be33299c98af80065151b983b5f82af",
+      "checks": {
+        "baseline": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityOrder": true,
+        "unchangedOthers": true,
+        "targetAccounting": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeys": true,
+        "canonicalSequence": true,
+        "deferredPreserved": true,
+        "reviewRightsPreserved": true,
+        "sourceEvidence": true,
+        "provenanceFlags": true,
+        "candidateEvidence": true,
+        "titleTruncationPreserved": true
+      }
+    },
+    {
+      "id": "META-RUTUBE-08",
+      "status": "DONE_STAGED",
+      "examined": 18,
+      "updated": 18,
+      "placeholderBefore": 59,
+      "placeholderAfter": 41,
+      "stagingBlob": "d7675445f4814d2fd965ff85e895f42d675c0449",
+      "checks": {
+        "baseline": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityOrder": true,
+        "unchangedOthers": true,
+        "targetAccounting": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeys": true,
+        "canonicalSequence": true,
+        "deferredPreserved": true,
+        "reviewRightsPreserved": true,
+        "sourceEvidence": true,
+        "provenanceFlags": true,
+        "candidateEvidence": true,
+        "commercialReview": true
+      }
+    },
+    {
+      "id": "META-RUTUBE-09",
+      "status": "DONE_STAGED",
+      "examined": 18,
+      "updated": 18,
+      "placeholderBefore": 41,
+      "placeholderAfter": 23,
+      "stagingBlob": "42ab89c19b0a8243f8eae848f3cf5175920952c8",
+      "checks": {
+        "baseline": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityOrder": true,
+        "unchangedOthers": true,
+        "targetAccounting": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeys": true,
+        "canonicalSequence": true,
+        "deferredPreserved": true,
+        "reviewRightsPreserved": true,
+        "sourceEvidence": true,
+        "provenanceFlags": true,
+        "candidateEvidence": true,
+        "truncationPreserved": true
+      }
+    },
+    {
+      "id": "META-RUTUBE-10",
+      "status": "DONE_STAGED",
+      "examined": 22,
+      "updated": 22,
+      "placeholderBefore": 23,
+      "placeholderAfter": 1,
+      "stagingBlob": "ac8d3cca9118521878253ee91cfb1050013457e3",
+      "checks": {
+        "baselineBlob": true,
+        "rcPin": true,
+        "scope": true,
+        "count": true,
+        "identityOrder": true,
+        "unchangedOthers": true,
+        "targetAccounting": true,
+        "uniqueIds": true,
+        "uniqueUrls": true,
+        "canonicalKeys": true,
+        "deferredPreserved": true,
+        "reviewRightsPreserved": true,
+        "sourceEvidence": true,
+        "historicalAccounting": true,
+        "historyChain": true,
+        "wholeCampaignScope": true,
+        "historicalChangeReadback": true,
+        "provenanceFlags": true,
+        "selectQueue": true
+      }
+    }
+  ],
+  "totalAttempted": 184,
+  "totalUpdated": 183,
+  "unresolved": [
+    {
+      "id": "recovered:https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e",
+      "url": "https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e/",
+      "reason": "Direct page retrieval failed; exact ID web search returned no results. Not evidence of deletion.",
+      "retryCondition": "new available source route"
+    }
+  ],
+  "uniqueIds": 911,
+  "uniqueUrls": 911,
+  "canonicalKeys": 911,
+  "provenanceFlags": 53,
+  "normalizedTitleGroups": [
+    {
+      "normalizedTitle": "эндорфины вячеслав дубынин",
+      "records": [
+        {
+          "id": "yt:hn4gT8-he0o",
+          "url": "https://www.youtube.com/watch?v=hn4gT8-he0o",
+          "title": "Эндорфины — Вячеслав Дубынин",
+          "publisher": "ПостНаука",
+          "durationMinutes": 16
+        },
+        {
+          "id": "yt:hon4gT8-he0o",
+          "url": "https://www.youtube.com/watch?v=hon4gT8-he0o",
+          "title": "Эндорфины — Вячеслав Дубынин",
+          "publisher": "ПостНаука",
+          "durationMinutes": null
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    },
+    {
+      "normalizedTitle": "как работает человеческая память",
+      "records": [
+        {
+          "id": "url:a183665c10e03c1a3354",
+          "url": "https://rutube.ru/video/3b2360cd9e1c2f1314ae77f9010e0e76/",
+          "title": "Как работает человеческая память?",
+          "publisher": "Мослекторий · Владимир Алипов",
+          "durationMinutes": 45
+        },
+        {
+          "id": "rt:8755a815f4a76d1e134fc62ea4b04569",
+          "url": "https://rutube.ru/video/8755a815f4a76d1e134fc62ea4b04569/",
+          "title": "Как работает человеческая память?",
+          "publisher": "Мослекторий · Владимир Алипов",
+          "durationMinutes": 45
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    },
+    {
+      "normalizedTitle": "к первой паре основы нейробиологии лекция 9 обучение и память часть 1",
+      "records": [
+        {
+          "id": "recovered:rt:46a9ff9f3fc8a0c0ed0d30bd76173058",
+          "url": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+          "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+          "publisher": "Вышка Онлайн",
+          "durationMinutes": 74
+        },
+        {
+          "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
+          "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
+          "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+          "publisher": "Ремонтное искусство",
+          "durationMinutes": 74
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    },
+    {
+      "normalizedTitle": "claude code для новичков все что нужно знать за 3 часа",
+      "records": [
+        {
+          "id": "recovered:rt:2a55da78983c76a6fcfbfb324313fc4b",
+          "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+          "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+          "publisher": "Владимир Сухов | AI",
+          "durationMinutes": 180
+        },
+        {
+          "id": "recovered:https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4",
+          "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4/",
+          "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+          "publisher": "Владимир Сухов | AI",
+          "durationMinutes": null
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    },
+    {
+      "normalizedTitle": "ии агенты вместо программистов как нейросети пишут код командой",
+      "records": [
+        {
+          "id": "recovered:rt:181105073811efccac1916a0b0a0796b",
+          "url": "https://rutube.ru/video/181105073811efccac1916a0b0a0796b/",
+          "title": "ИИ-агенты вместо программистов? Как нейросети пишут код командой",
+          "publisher": "AI4Dev / Artezio",
+          "durationMinutes": null
+        },
+        {
+          "id": "recovered:rt:db3b7a12582374de4178065531b8fed0",
+          "url": "https://rutube.ru/video/db3b7a12582374de4178065531b8fed0/",
+          "title": "ИИ-агенты вместо программистов? Как нейросети пишут код командой",
+          "publisher": "Департамент Разработки",
+          "durationMinutes": null
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    },
+    {
+      "normalizedTitle": "научите ребенка критическому мышлению всего за 7 минут",
+      "records": [
+        {
+          "id": "recovered:rt:0b3574062954bb9352f87faaf9b2da0f",
+          "url": "https://rutube.ru/video/0b3574062954bb9352f87faaf9b2da0f/",
+          "title": "Научите ребенка критическому мышлению всего за 7 минут",
+          "publisher": "Академия Ukids",
+          "durationMinutes": null
+        },
+        {
+          "id": "recovered:rt:f5f1ca08097db9666d9cf9cee31cbc6d",
+          "url": "https://rutube.ru/video/f5f1ca08097db9666d9cf9cee31cbc6d/",
+          "title": "Научите ребенка критическому мышлению всего за 7 минут",
+          "publisher": "Мамазонка / Карина Рихтере",
+          "durationMinutes": null
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    }
+  ],
+  "externalDuplicateCandidate": {
+    "url": "https://rutube.ru/video/33a5aafdac025369d9bf5cad74bc85f1/",
+    "existing": false,
+    "matchingUrl": "2f6f07f6f27c865f5f2afe6a59242647",
+    "basis": "same title, channel, duration and declared source URL"
+  },
+  "checks": {
+    "baselineBlob": true,
+    "rcPin": true,
+    "scope": true,
+    "count": true,
+    "identityOrder": true,
+    "unchangedOthers": true,
+    "targetAccounting": true,
+    "uniqueIds": true,
+    "uniqueUrls": true,
+    "canonicalKeys": true,
+    "deferredPreserved": true,
+    "reviewRightsPreserved": true,
+    "sourceEvidence": true,
+    "historicalAccounting": true,
+    "historyChain": true,
+    "wholeCampaignScope": true,
+    "historicalChangeReadback": true,
+    "provenanceFlags": true,
+    "selectQueue": true
+  },
+  "limitations": "21 exact watch URLs accessible via web index, one recovered through exact same ID via playlist. Uploader-declared source links are not proof of rights or original media. Playback, fingerprint, editorial quality and historical reserve not tested. Prior campaign evidence audited structurally, not independently re-fetched. Exact title collisions are candidate groups only."
+}

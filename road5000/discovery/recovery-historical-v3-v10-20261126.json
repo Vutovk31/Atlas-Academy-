@@ -1,0 +1,288 @@
+{
+  "schema": "road5000-historical-coverage-v1",
+  "parent_commit": "bfa2644245593d77fa8173363c3a46c391317d0e",
+  "status": "partial_recovery",
+  "baseline_unique": 586,
+  "combined_unique": 586,
+  "coverage": [
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-101859Z-v3.json",
+      "blob_sha": "0ab2aae458d37e93e878e8629bbcd404973236a1",
+      "raw": 309,
+      "unique": 286,
+      "missing": []
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-112611Z-v4.json",
+      "blob_sha": "0bdc362a60b691092631f4cb8b445d688b7ee6fd",
+      "raw": 334,
+      "unique": 311,
+      "missing": []
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-122405Z-v5.json",
+      "blob_sha": "ae277cdcfe1bf442829680006e274b830903e7de",
+      "raw": 358,
+      "unique": 335,
+      "missing": []
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-132006Z-v6.json",
+      "blob_sha": "36e6f07e1960a717f77deaee9deb59af4057089a",
+      "raw": 372,
+      "unique": 349,
+      "missing": []
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-142429Z-v7.json",
+      "blob_sha": "f6208cb3391a3b6d3867dd89a97cc456fe893fb7",
+      "raw": 379,
+      "unique": 356,
+      "missing": []
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-152222Z-v8.json",
+      "blob_sha": "8addee6b5da52eefc2dd250f80800ac732f05ebc",
+      "raw": 388,
+      "unique": 365,
+      "missing": []
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-162527Z-v9.json",
+      "blob_sha": "24f8c8d80920b960e2751f400db1ec993fb34957",
+      "raw": 389,
+      "unique": 366,
+      "missing": []
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-172514Z-v10.json",
+      "blob_sha": "363d3e1a5efaf9b26d0256f8c22fa02cbccb2b03",
+      "raw": 396,
+      "unique": 373,
+      "missing": []
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-2124Z-v61.json",
+      "blob_sha": "30a74e28fd2e94bc1c7020b38badd0c8e5a94dfb",
+      "raw": 629,
+      "unique": 580,
+      "missing": []
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-2225Z-v62.json",
+      "blob_sha": "55ff7373bbd066eb45d613f000778c91b9fdc6f0",
+      "raw": 633,
+      "unique": 584,
+      "missing": []
+    }
+  ],
+  "missing_original_rows": [],
+  "provenance_policy": "All original rows retained by immutable source blob SHA and row index; missing rows copied verbatim.",
+  "identity_policy": "YouTube/Rutube video ID; other URLs conservative fragment/trailing slash normalization; not final canonical count",
+  "remaining": [
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-182723Z-v11.json",
+      "blob_sha": "910c66f8c951c38dd38ebeb7cbd8e5bab0a781f3"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-1926Z-v12.json",
+      "blob_sha": "e2cea76e2b0bfb69c63e73e99aeef1d7f86ae68b"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-2027Z-v13.json",
+      "blob_sha": "0dcc797c9963d504a0d32eac097ede671aa7a1db"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-2118Z-v14.json",
+      "blob_sha": "7b3a4ba75e77ac9f0c8a6d51b65faf086647a264"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-2223Z-v15.json",
+      "blob_sha": "81aa503be1c4dc32ffc635eef9b44ab9869ec355"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261121-2325Z-v16.json",
+      "blob_sha": "831aabc5d82817c7595a6ca4faa019bfd7be31aa"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0022Z-v17.json",
+      "blob_sha": "b717810aecfa0da55b0cd0fc23cc39c41d9c8954"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0125Z-v18.json",
+      "blob_sha": "4a7684eef94d11b69586bac5fd2a9ff40c04d7cf"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0223Z-v19.json",
+      "blob_sha": "48012297cf023abd5f1191d9c57e12140b280f88"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0325Z-v20.json",
+      "blob_sha": "dac76ee23a10bad4f055631af539a14be1760411"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0427Z-v21.json",
+      "blob_sha": "cb91859dfa7e7805ebabc94fa9e6323194439d5a"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0518Z-v22.json",
+      "blob_sha": "99e9a46925a52b83be34cce13bf46f13c78baad4"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0518Z-v22a.json",
+      "blob_sha": "870b87a062c5eede472595c9fa98d325ccc7c15d"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0626Z-v23.json",
+      "blob_sha": "09bcafb3d26f08311f43146ca690e2ee5bac83e8"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0723Z-v24.json",
+      "blob_sha": "2ddb5641137aff8fd9f23038cb53ade843f864d5"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0827Z-v25.json",
+      "blob_sha": "4b4938669cffea545f10f699853ce4fa09ae4458"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-0927Z-v26.json",
+      "blob_sha": "5ec5109e8a6da9978641ac3d1cf5c0e48dae7efd"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-1023Z-v27.json",
+      "blob_sha": "464bee0d30045b373d994358b0e9d3fa437edbd3"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-1219Z-v28.json",
+      "blob_sha": "d51572627a49352aa26ebf65eeba4b387121eb05"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-1219Z-v28a.json",
+      "blob_sha": "8a7c313ff36d1705e3cfd9ac74dc0cb3fb790dbf"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-1319Z-v29.json",
+      "blob_sha": "48eef0707a3fadfd175c99d01c711523ec4928cb"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-1422Z-v30.json",
+      "blob_sha": "7b447da9aa7f36ebe5b2c085b97ad9bdc12ecff0"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-1522Z-v31.json",
+      "blob_sha": "99267310c2c248b432bba78a54992a820822be11"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-1627Z-v32.json",
+      "blob_sha": "7c4e3fb560b59345c71fe4e93d57fb5e9bbd53a5"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-1728Z-v33.json",
+      "blob_sha": "eacf3385986c29062109b75f62de068bfb9f05cd"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-1824Z-v34.json",
+      "blob_sha": "189f293b52e60df73da40919b6b5917c7cfa9ec4"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-1926Z-v35.json",
+      "blob_sha": "0ca4b1f4dcb5374e2a794310c3e9ff0459ccf91a"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-2022Z-v36.json",
+      "blob_sha": "8f21b9bee6776905fdf34f86121f56983af434e6"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261122-2124Z-v37.json",
+      "blob_sha": "7b60d4e5b6e26508cfe31ae0072955f706af0568"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-0029Z-v38.json",
+      "blob_sha": "991230b3a8be68e2a81d461227cf9b4069e4378c"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-0128Z-v39.json",
+      "blob_sha": "4d3b42c05bddfdbe77912c2a7c639a5871831592"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-0152Z-v40.json",
+      "blob_sha": "1d6eb608736abea36b7581ea4814bcd6dd4f16bd"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-0221Z-v41.json",
+      "blob_sha": "3c552b616fa2b54a1451a64809490ce1855267d6"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-0420Z-v43.json",
+      "blob_sha": "ff69e5e1a63d0ef2485626e25f30bff052536330"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-0519Z-v44.json",
+      "blob_sha": "86340867f40a702aa7b8f90b124c816c3f2f78be"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-0627Z-v45.json",
+      "blob_sha": "23a28aa56bf64ec4b6d2fbd77f228e7b62fb4352"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-0719Z-v46.json",
+      "blob_sha": "907abb2a995b6afa14738413bad25ab36e2c1ef2"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-0820Z-v47.json",
+      "blob_sha": "5f6a8f0ba13948b379f09669889e5ca86f763a12"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-0922Z-v48.json",
+      "blob_sha": "85d99d16b3e7b7c0b39b2d7957213120973cf6c4"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-1018Z-v49.json",
+      "blob_sha": "37f45e6de78e0b4aa7d3d89dd9078f56bbbbb4a3"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-1123Z-v50.json",
+      "blob_sha": "8a0000d6eac54d81f9c988c4c9001eb432e94c69"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-1219Z-v51.json",
+      "blob_sha": "a1a21f19c5f1e412411017508cf37f15a283060b"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-1321Z-v52.json",
+      "blob_sha": "3bfcf3b36c6f1ce6347e7b43707c2dbea11a93dd"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-1427Z-v53.json",
+      "blob_sha": "44ed0d645284cdcf9f7fe5a3838b9325cfab21f9"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-1519Z-v54.json",
+      "blob_sha": "702dceaf895262d520178f6342e6669e2f8132c9"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-1622Z-v55.json",
+      "blob_sha": "b102b899464c0c321129bf6f46fa786ce49aa2de"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-1720Z-v56.json",
+      "blob_sha": "326b9e886072a676f277efa79dd96fbfec41953f"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-1820Z-v57.json",
+      "blob_sha": "e8a886336ffc6314f2d0d1480c53509615a3f89b"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-1922Z-v58.json",
+      "blob_sha": "2dc9e555736d53ac58c51b7bd30d090fa1f2a822"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-2018Z-v59.json",
+      "blob_sha": "f24bb2367262526b85a424158acfa03a37bf17d6"
+    },
+    {
+      "path": "road5000/discovery/checkpoint-cycle-20261123-2123Z-v60.json",
+      "blob_sha": "d21d38682d975d112bfde7b2af5805e6db786283"
+    }
+  ]
+}

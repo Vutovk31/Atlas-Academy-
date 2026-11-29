@@ -1,0 +1,4334 @@
+{
+  "schema": "road5000.recovery.unified.v1",
+  "status": "PROVISIONAL_NOT_INTEGRATED",
+  "date": "2026-11-21",
+  "github_raw": 257,
+  "github_unique": 236,
+  "local_raw": 59,
+  "local_unique": 58,
+  "github_local_overlaps": [],
+  "union_unique": 294,
+  "raw_total": 316,
+  "duplicate_occurrences": 22,
+  "baseline_dedupe": "NOT_VERIFIED",
+  "canonical_dedupe": "NOT_VERIFIED",
+  "metadata_note": "Local ZIP full metadata retained in downloadable recovery audit; this checkpoint stores identity and per-cycle provenance",
+  "records": [
+    {
+      "key": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+      "url": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/c0313236ea088afd68edb4aa1a7d6352/",
+      "url": "https://rutube.ru/video/c0313236ea088afd68edb4aa1a7d6352/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/f1505d5933aef47c3cfef65f31cb3230/",
+      "url": "https://rutube.ru/video/f1505d5933aef47c3cfef65f31cb3230/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/f4299ee2a1fec62132443a137f093f73/",
+      "url": "https://rutube.ru/video/f4299ee2a1fec62132443a137f093f73/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/6dedb404fe410e7de4e93c90f944df54/",
+      "url": "https://rutube.ru/video/6dedb404fe410e7de4e93c90f944df54/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/37fb9629254b7fcc88f8212c1b779dbd/",
+      "url": "https://rutube.ru/video/37fb9629254b7fcc88f8212c1b779dbd/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d13e23f29bb44030c526ea50fbcf2896/",
+      "url": "https://rutube.ru/video/d13e23f29bb44030c526ea50fbcf2896/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/7b19b15519a9c56b1f76af61ef2ec516/",
+      "url": "https://rutube.ru/video/7b19b15519a9c56b1f76af61ef2ec516/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/dfe2b7c7c6611b0c6236b576fbbbe304/",
+      "url": "https://rutube.ru/video/dfe2b7c7c6611b0c6236b576fbbbe304/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/4f3a10a786419e100fb6ece57c2dad9a/",
+      "url": "https://rutube.ru/video/4f3a10a786419e100fb6ece57c2dad9a/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e/",
+      "url": "https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/7cb3b14593788bf23bf4b3b86cdd11d3/",
+      "url": "https://rutube.ru/video/7cb3b14593788bf23bf4b3b86cdd11d3/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/fdf0c28c6070e32cbd86c3b1863988c1/",
+      "url": "https://rutube.ru/video/fdf0c28c6070e32cbd86c3b1863988c1/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2b57af85c45166425ce131746bc0821d/",
+      "url": "https://rutube.ru/video/2b57af85c45166425ce131746bc0821d/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/6fd4a9bb1d053b056d73791ed59413ff/",
+      "url": "https://rutube.ru/video/6fd4a9bb1d053b056d73791ed59413ff/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/94de39457721ca31bd8111549371f3c6/",
+      "url": "https://rutube.ru/video/94de39457721ca31bd8111549371f3c6/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/3f2c6cc71bd7b0a756e58b3237bcce14/",
+      "url": "https://rutube.ru/video/3f2c6cc71bd7b0a756e58b3237bcce14/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/bd7a5771ebdff9d71507142588bba360/",
+      "url": "https://rutube.ru/video/bd7a5771ebdff9d71507142588bba360/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/3c8f783cec13209fc1a890801ebc45af/",
+      "url": "https://rutube.ru/video/3c8f783cec13209fc1a890801ebc45af/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/bcae70bd99944c297373a95443072812/",
+      "url": "https://rutube.ru/video/bcae70bd99944c297373a95443072812/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/95989ee6865c72143f8b1532bf1bee26/",
+      "url": "https://rutube.ru/video/95989ee6865c72143f8b1532bf1bee26/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://www.youtube.com/watch?v=BspDBzAmd0g",
+      "url": "https://www.youtube.com/watch?v=BspDBzAmd0g",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/75754a360a9122c195b8a41bf26e77e4/",
+      "url": "https://rutube.ru/video/75754a360a9122c195b8a41bf26e77e4/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/46288efa644fe2bdf0d8be0f8b7ee7fd/",
+      "url": "https://rutube.ru/video/46288efa644fe2bdf0d8be0f8b7ee7fd/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/9209eebb62ba5df7f6ef60962aca5fba/",
+      "url": "https://rutube.ru/video/9209eebb62ba5df7f6ef60962aca5fba/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/528589b416592d670cf908681bbbe116/",
+      "url": "https://rutube.ru/video/528589b416592d670cf908681bbbe116/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/96ef19141f04dbb5b1e6ffb2fdd9bfe7/",
+      "url": "https://rutube.ru/video/96ef19141f04dbb5b1e6ffb2fdd9bfe7/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2c2d0bda24b7af56e0a6c4d4a310e041/",
+      "url": "https://rutube.ru/video/2c2d0bda24b7af56e0a6c4d4a310e041/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/b7c628fafd9c2e37c17bea0fa0d101c4/",
+      "url": "https://rutube.ru/video/b7c628fafd9c2e37c17bea0fa0d101c4/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/70da312995d1501fd6b235f8374d2104/",
+      "url": "https://rutube.ru/video/70da312995d1501fd6b235f8374d2104/",
+      "title": "Что такое ИИ-агенты и MCP?",
+      "channel": "Всё возможное",
+      "primary_topic": "ИИ",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json",
+        "staging-2026-11-21-cycle90.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/efef0bd4dcb79a795fa6aa1c3dfdff86/",
+      "url": "https://rutube.ru/video/efef0bd4dcb79a795fa6aa1c3dfdff86/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/af58b097d525e93ab7c2f2255cd77967/",
+      "url": "https://rutube.ru/video/af58b097d525e93ab7c2f2255cd77967/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d3077632cb46b0411426b23eb8eb1133/",
+      "url": "https://rutube.ru/video/d3077632cb46b0411426b23eb8eb1133/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/7895b518da84091f26c1e648a78b6538/",
+      "url": "https://rutube.ru/video/7895b518da84091f26c1e648a78b6538/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/1759b0c70715cf659ad15e640abb831a/",
+      "url": "https://rutube.ru/video/1759b0c70715cf659ad15e640abb831a/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/e3e6ebc34aeb64ea1f686517cd27901d/",
+      "url": "https://rutube.ru/video/e3e6ebc34aeb64ea1f686517cd27901d/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/721d26f74ca5bdc7357593d2c7386087/",
+      "url": "https://rutube.ru/video/721d26f74ca5bdc7357593d2c7386087/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2148617bc118fd128019a29a1bdfb346/",
+      "url": "https://rutube.ru/video/2148617bc118fd128019a29a1bdfb346/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/794006e4b241a3e0e3634d0bfbc651c5/",
+      "url": "https://rutube.ru/video/794006e4b241a3e0e3634d0bfbc651c5/",
+      "title": "RipGrep + связка EDT - Git - MCP - ИИ агент",
+      "channel": "Специалисты по ремонту",
+      "primary_topic": "инженерия",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json",
+        "staging-2026-11-21-cycle90.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/fadfc51d2494ea881ab4023bb2360006/",
+      "url": "https://rutube.ru/video/fadfc51d2494ea881ab4023bb2360006/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/b824c0c24d035445da5e7fe2f3876624/",
+      "url": "https://rutube.ru/video/b824c0c24d035445da5e7fe2f3876624/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/3feffb657ed3047f0903da0ed17302f3/",
+      "url": "https://rutube.ru/video/3feffb657ed3047f0903da0ed17302f3/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/effb983161a092481b3aa8c1b336f3e1/",
+      "url": "https://rutube.ru/video/effb983161a092481b3aa8c1b336f3e1/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/3f5cdf260df59e5452b214fb9a8a59e9/",
+      "url": "https://rutube.ru/video/3f5cdf260df59e5452b214fb9a8a59e9/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/f258815b8231fc851a138fd6dc29b214/",
+      "url": "https://rutube.ru/video/f258815b8231fc851a138fd6dc29b214/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/3718d1309421bcc66460a0eb7ca76e8e/",
+      "url": "https://rutube.ru/video/3718d1309421bcc66460a0eb7ca76e8e/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/176bab54eebee380bdf1bc9a4cbe1dc3/",
+      "url": "https://rutube.ru/video/176bab54eebee380bdf1bc9a4cbe1dc3/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/c03f4b2266be549cfa659759d86e0441/",
+      "url": "https://rutube.ru/video/c03f4b2266be549cfa659759d86e0441/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/49d7a645ffd1a53e69b30cef2b67a056/",
+      "url": "https://rutube.ru/video/49d7a645ffd1a53e69b30cef2b67a056/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/f6cf8a550f2ca562ce65d119684c1608/",
+      "url": "https://rutube.ru/video/f6cf8a550f2ca562ce65d119684c1608/",
+      "title": "MCP-серверы для 1С: одна строка вместо ТЗ на три экрана",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json",
+        "staging-2026-11-20-cycle86.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/c1843c67b83142f496fd351827a0f188/",
+      "url": "https://rutube.ru/video/c1843c67b83142f496fd351827a0f188/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/9a7b0613422d6ae267dc8e6dba7e07db/",
+      "url": "https://rutube.ru/video/9a7b0613422d6ae267dc8e6dba7e07db/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/842efc7c7d44ae51903c2cd2c59cab64/",
+      "url": "https://rutube.ru/video/842efc7c7d44ae51903c2cd2c59cab64/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/4246052548509a0fb929cc5828e8588a/",
+      "url": "https://rutube.ru/video/4246052548509a0fb929cc5828e8588a/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/fe6cde6a435cce4f1b7ad48a44478316/",
+      "url": "https://rutube.ru/video/fe6cde6a435cce4f1b7ad48a44478316/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/b8300e558d9bc24cc224d55b9b646c0d/",
+      "url": "https://rutube.ru/video/b8300e558d9bc24cc224d55b9b646c0d/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/7f6a7e609ad69cbc36fdea21a10d3cb5/",
+      "url": "https://rutube.ru/video/7f6a7e609ad69cbc36fdea21a10d3cb5/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d3aa13f38ba9137cca2b3568d1b73550/",
+      "url": "https://rutube.ru/video/d3aa13f38ba9137cca2b3568d1b73550/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/287f935faffb2140f333293069be6fa9/",
+      "url": "https://rutube.ru/video/287f935faffb2140f333293069be6fa9/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/ac6ac7a1dfc97a959f447cf89427503a/",
+      "url": "https://rutube.ru/video/ac6ac7a1dfc97a959f447cf89427503a/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d80d93d1295c8381eaed5b0fd077ec86/",
+      "url": "https://rutube.ru/video/d80d93d1295c8381eaed5b0fd077ec86/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/da34df592bbd3abe5bb407d844379fcb/",
+      "url": "https://rutube.ru/video/da34df592bbd3abe5bb407d844379fcb/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/a9d869a500d38ef55cb5126ac9e74b78/",
+      "url": "https://rutube.ru/video/a9d869a500d38ef55cb5126ac9e74b78/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/b04445880669739c649150ecb0e94c4d/",
+      "url": "https://rutube.ru/video/b04445880669739c649150ecb0e94c4d/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
+      "url": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2c8b0938a00f340915311ce5987192ab/",
+      "url": "https://rutube.ru/video/2c8b0938a00f340915311ce5987192ab/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
+      "url": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
+      "url": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
+      "url": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8d4ed18828910f59243640326da7ed04/",
+      "url": "https://rutube.ru/video/8d4ed18828910f59243640326da7ed04/",
+      "title": "Создаем первого ИИ-агента за 90 минут: автоматизируем реальную рабочую задачу с Claude Code",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json",
+        "staging-2026-11-20-cycle86.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/f33cf2556b5eed3d58a870a86266276e/",
+      "url": "https://rutube.ru/video/f33cf2556b5eed3d58a870a86266276e/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/5e2a8937b69a039391350f67401bc223/",
+      "url": "https://rutube.ru/video/5e2a8937b69a039391350f67401bc223/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
+      "url": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/481662d805d312f76865862b0be852ee/",
+      "url": "https://rutube.ru/video/481662d805d312f76865862b0be852ee/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/fab9c210143ae6489c3aa324172ba31e/",
+      "url": "https://rutube.ru/video/fab9c210143ae6489c3aa324172ba31e/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/27d07afac88d61905d15b3a476b1b83a/",
+      "url": "https://rutube.ru/video/27d07afac88d61905d15b3a476b1b83a/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2e03cbaf9c43583f1630d64a0d7fe0c7/",
+      "url": "https://rutube.ru/video/2e03cbaf9c43583f1630d64a0d7fe0c7/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+      "url": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/f8f79b097269afdb08e2d184b26f0bdd/",
+      "url": "https://rutube.ru/video/f8f79b097269afdb08e2d184b26f0bdd/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/1b549cb7b5ae83509e3c6ec8edffa26f/",
+      "url": "https://rutube.ru/video/1b549cb7b5ae83509e3c6ec8edffa26f/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+      "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/c41fa2d46fbf14e0cdb75d48b578b6d6/",
+      "url": "https://rutube.ru/video/c41fa2d46fbf14e0cdb75d48b578b6d6/",
+      "title": null,
+      "channel": null,
+      "primary_topic": null,
+      "source_files": [
+        "catalog-merge-urls-2026-11-20.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/a0184793e366ea045e4febcc350e13c3/",
+      "url": "https://rutube.ru/video/a0184793e366ea045e4febcc350e13c3/",
+      "title": "Изучи 80% Claude Code за 36 минут",
+      "channel": "marketograf",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/4f72c837e3c0b3f7efde70f1b8d840bb/",
+      "url": "https://rutube.ru/video/4f72c837e3c0b3f7efde70f1b8d840bb/",
+      "title": "AI-агенты в React-разработке: Claude Code + Pencil.dev",
+      "channel": "PurpleSchool",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/bbc75987f9a21169eb901beaf22f0d22/",
+      "url": "https://rutube.ru/video/bbc75987f9a21169eb901beaf22f0d22/",
+      "title": "Оптимизация запросов 1С с ИИ — Claude Code",
+      "channel": "xAdmin",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/5c19c4aed2a4950d2ebd50a0700ef1b9/",
+      "url": "https://rutube.ru/video/5c19c4aed2a4950d2ebd50a0700ef1b9/",
+      "title": "Dynamic Workflows в Claude Code",
+      "channel": "Sukhov_Live_AI",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/74f11add72687708d52a20d1cd42779f/",
+      "url": "https://rutube.ru/video/74f11add72687708d52a20d1cd42779f/",
+      "title": "Нейросети для риелторов, строителей и застройщиков",
+      "channel": "marketograf",
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/a943af2a9477233b47a457e3b84a28ea/",
+      "url": "https://rutube.ru/video/a943af2a9477233b47a457e3b84a28ea/",
+      "title": "Контекстное окно Claude Code / Antigravity / Codex",
+      "channel": "Острая Прошивка",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json",
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/aa9e20f7e4e2174172a2edf3904d830b/",
+      "url": "https://rutube.ru/video/aa9e20f7e4e2174172a2edf3904d830b/",
+      "title": "Бесплатный курс Claude Code для новичков — урок 1",
+      "channel": "Марк Николаев",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d0410763ce4069f34491f5f570f71527/",
+      "url": "https://rutube.ru/video/d0410763ce4069f34491f5f570f71527/",
+      "title": "N8N, AI-агенты и вайб-кодинг — будущее автоматизации",
+      "channel": "Агатов Борис",
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/46fbb9864692b7090cc8b4f9b364d799/",
+      "url": "https://rutube.ru/video/46fbb9864692b7090cc8b4f9b364d799/",
+      "title": "Как AI-агенты меняют бизнес быстрее, чем ChatGPT",
+      "channel": "Агатов Борис",
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/3533f54438cb15cccb0ccfd8d233d0ec/",
+      "url": "https://rutube.ru/video/3533f54438cb15cccb0ccfd8d233d0ec/",
+      "title": "Практика #3 RAG: продвинутые техники",
+      "channel": "Технический университет",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/a2d9429d92d620ee7c1d60fe02b0cc55/",
+      "url": "https://rutube.ru/video/a2d9429d92d620ee7c1d60fe02b0cc55/",
+      "title": "Архитектура на естественном языке",
+      "channel": "justAdmin83",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/e4c04208f251ce2a3b3cf8dd0af625df/",
+      "url": "https://rutube.ru/video/e4c04208f251ce2a3b3cf8dd0af625df/",
+      "title": "RAG на 1С:Элементе: от документа к ответу LLM",
+      "channel": "Александр Бабинок",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/ffcec2d7d8f1bf6ca4a3cb0fd9a0158f/",
+      "url": "https://rutube.ru/video/ffcec2d7d8f1bf6ca4a3cb0fd9a0158f/",
+      "title": "ИИ-агент n8n: парсинг конкурентов и Reels",
+      "channel": "Владимир Сухов | AI",
+      "primary_topic": "marketing",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/e40b1d1bf1db955bd3429c041507f922/",
+      "url": "https://rutube.ru/video/e40b1d1bf1db955bd3429c041507f922/",
+      "title": "Почему AI-агентам нужны Skills, RAG и MCP",
+      "channel": "AI Практика Pro",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/435455c945068da07bca1b7686995cf4/",
+      "url": "https://rutube.ru/video/435455c945068da07bca1b7686995cf4/",
+      "title": "HIL-тестирование, MCP и ИИ-агенты в энергетике",
+      "channel": "Центр НТИ МЭИ",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/4bf3178d61407b2a9ee05362fb3f6bee/",
+      "url": "https://rutube.ru/video/4bf3178d61407b2a9ee05362fb3f6bee/",
+      "title": "ИИ-агенты: экономика и стоимость токенов",
+      "channel": "Кибер-Миша",
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/6914de1d52cbbb82d7f166bfbe43c847/",
+      "url": "https://rutube.ru/video/6914de1d52cbbb82d7f166bfbe43c847/",
+      "title": "Практика #1 No-code старт: локальные модели",
+      "channel": "Бытовая археология",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle76.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/df8e451ae62db75950994b3235278e8f/",
+      "url": "https://rutube.ru/video/df8e451ae62db75950994b3235278e8f/",
+      "title": "ИИ-агенты и RAG-агенты в бизнесе",
+      "channel": "Борис Агатов",
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d8ba86e84319a13a0ab16a02f6131d56/",
+      "url": "https://rutube.ru/video/d8ba86e84319a13a0ab16a02f6131d56/",
+      "title": "Как строить RAG-агента правильно: от кода до оценки качества",
+      "channel": "AI.Dialogs",
+      "primary_topic": "artificial_intelligence",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/f5362b9b849bf19111ed468b837493ed/",
+      "url": "https://rutube.ru/video/f5362b9b849bf19111ed468b837493ed/",
+      "title": "LangGraph: строим мультиагентные системы с LLM",
+      "channel": "Технический бар",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json",
+        "staging-2026-11-21-cycle90.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/3917d2139a3612d779099505c1acd406/",
+      "url": "https://rutube.ru/video/3917d2139a3612d779099505c1acd406/",
+      "title": "Введение в AI Agents на базе LangGraph",
+      "channel": "Бытовые волшебники",
+      "primary_topic": "artificial_intelligence",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json",
+        "staging-2026-11-20-cycle78.json",
+        "staging-2026-11-21-cycle90.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/20361708ed9f053c27371816a41ffd8a/",
+      "url": "https://rutube.ru/video/20361708ed9f053c27371816a41ffd8a/",
+      "title": "AEO-SEO-GEO AI мультиагентный пайплайн",
+      "channel": "Пишем Скрипты",
+      "primary_topic": "marketing",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json",
+        "staging-2026-11-20-cycle88.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/5ff647bff20f54c61ae2d80b0dcc899c/",
+      "url": "https://rutube.ru/video/5ff647bff20f54c61ae2d80b0dcc899c/",
+      "title": "ИИ в 1С: оптимизация контекста с Code Index",
+      "channel": "Ремонтные гениальности",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/7f8d393b577944b87cf6190161eebf4a/",
+      "url": "https://rutube.ru/video/7f8d393b577944b87cf6190161eebf4a/",
+      "title": "Как MCP делает LLM умнее: память, файлы и интернет",
+      "channel": "Техническая волшебница",
+      "primary_topic": "artificial_intelligence",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/079e556d6735eec14214379cf708dd19/",
+      "url": "https://rutube.ru/video/079e556d6735eec14214379cf708dd19/",
+      "title": "От Junior до Senior: ML/AI роадмап",
+      "channel": "Ремонтный куб",
+      "primary_topic": "career",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json",
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/e56a78b8dc985b61eb7766ac58ee7558/",
+      "url": "https://rutube.ru/video/e56a78b8dc985b61eb7766ac58ee7558/",
+      "title": "Wordstat + ChatGPT MCP-агент: семантическое ядро",
+      "channel": "Нейросети для работы и бизнеса / Ковчег",
+      "primary_topic": "marketing",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8fc464be0772d1690d794fad52726b9f/",
+      "url": "https://rutube.ru/video/8fc464be0772d1690d794fad52726b9f/",
+      "title": "Microsoft Foundry: технический обзор ИИ-экосистемы",
+      "channel": "В мире Утилиты",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json",
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/a9bd7c1429ce0f1464b2684241e6e41d/",
+      "url": "https://rutube.ru/video/a9bd7c1429ce0f1464b2684241e6e41d/",
+      "title": "Мультиагентные системы для решения сложных задач",
+      "channel": "AI.Dialogs",
+      "primary_topic": "artificial_intelligence",
+      "source_files": [
+        "staging-2026-11-20-cycle77.json",
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/3225f3c93fd9641a0bb7717df4ac08e9/",
+      "url": "https://rutube.ru/video/3225f3c93fd9641a0bb7717df4ac08e9/",
+      "title": "Pi Coding Agent + Archon: AI coding workflow",
+      "channel": "AI Практика Pro",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json",
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/05e650e745ee4bd3a34d7dbbec9f5e82/",
+      "url": "https://rutube.ru/video/05e650e745ee4bd3a34d7dbbec9f5e82/",
+      "title": "6 команд для ИИ-агентов: память и контекст",
+      "channel": "Igor Zuevich",
+      "primary_topic": "artificial_intelligence",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json",
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d8fa3e0820abd27d83ed542f9aec60d2/",
+      "url": "https://rutube.ru/video/d8fa3e0820abd27d83ed542f9aec60d2/",
+      "title": "Obsidian + Claude Code: агент-библиотекарь",
+      "channel": "Igor Zuevich",
+      "primary_topic": "artificial_intelligence",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json",
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/1114d58d2f2e4c952586e51fcf3cbb10/",
+      "url": "https://rutube.ru/video/1114d58d2f2e4c952586e51fcf3cbb10/",
+      "title": "Agent Teams в Claude Code",
+      "channel": "Igor Zuevich",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json",
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/971ca8ccd15eb71ba53bfa8668544fff/",
+      "url": "https://rutube.ru/video/971ca8ccd15eb71ba53bfa8668544fff/",
+      "title": "Открытая лекция по Context Engineering",
+      "channel": "Паша и Апдейт",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/804c09efbe3612c4a65c36a1f3d780a8/",
+      "url": "https://rutube.ru/video/804c09efbe3612c4a65c36a1f3d780a8/",
+      "title": "Вайб-кодинг в CRM-решениях",
+      "channel": "Ингруппа",
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/b016b19e071086bf5998b0da291075e8/",
+      "url": "https://rutube.ru/video/b016b19e071086bf5998b0da291075e8/",
+      "title": "Полный курс LangGraph для начинающих",
+      "channel": "Kitsune",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json",
+        "staging-2026-11-21-cycle90.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/77bd09fa8c126a48fd61b4b076c1ab6b/",
+      "url": "https://rutube.ru/video/77bd09fa8c126a48fd61b4b076c1ab6b/",
+      "title": "Карьера в эпоху ИИ — ODS",
+      "channel": "Гармоничное сочетание",
+      "primary_topic": "career_productivity",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/0900da7438f3441afee3cc267a7364a2/",
+      "url": "https://rutube.ru/video/0900da7438f3441afee3cc267a7364a2/",
+      "title": "CrewAI: полный курс",
+      "channel": "Электронная хирургия",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/a053caf4eb3eade0a70f588b025556c9/",
+      "url": "https://rutube.ru/video/a053caf4eb3eade0a70f588b025556c9/",
+      "title": "Context Engineering и Context Rot",
+      "channel": "Ремонтные гениальные идеи",
+      "primary_topic": "artificial_intelligence",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/c38d6074a388e0331b24dfa7ecff54a0/",
+      "url": "https://rutube.ru/video/c38d6074a388e0331b24dfa7ecff54a0/",
+      "title": "AI Mindset: экспертно об ИИ и автоматизации",
+      "channel": "Юниверс Дата",
+      "primary_topic": "critical_thinking",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/b2957145ea931f58a0f5fbe1de485598/",
+      "url": "https://rutube.ru/video/b2957145ea931f58a0f5fbe1de485598/",
+      "title": "Claude Code в разработке 1С: практический опыт",
+      "channel": "ПРАКТИКА ИИ-БИЗНЕСА Алексея Кудинова",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2edb093922599d17912659987de94fcc/",
+      "url": "https://rutube.ru/video/2edb093922599d17912659987de94fcc/",
+      "title": "Промпт- и контекст-инжиниринг в 2026",
+      "channel": "Уголок Апдейта",
+      "primary_topic": "artificial_intelligence",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/fd40d7f9b152e6de918ae6fd64a7ce51/",
+      "url": "https://rutube.ru/video/fd40d7f9b152e6de918ae6fd64a7ce51/",
+      "title": "Как сделать промпт-инжиниринг навыком сотрудника",
+      "channel": "TEAMLY",
+      "primary_topic": "management",
+      "source_files": [
+        "staging-2026-11-20-cycle78.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/",
+      "url": "https://rutube.ru/video/886d89904a7a2179f88e81fa03e18efb/",
+      "title": "Мозг + компьютер",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/",
+      "url": "https://rutube.ru/video/3e222f58eaa2e315efb45d65b227d826/",
+      "title": "Физиология сенсорных систем",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/9ad01966b6a81ba24e7eaff4d65a91bf/",
+      "url": "https://rutube.ru/video/9ad01966b6a81ba24e7eaff4d65a91bf/",
+      "title": "Нарушение корпоративного договора",
+      "channel": null,
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/",
+      "url": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/",
+      "title": "Нейробиология взросления",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/",
+      "url": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/",
+      "title": "Негативные эмоции",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/",
+      "url": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/",
+      "title": "Нейрофизиология воображения",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/",
+      "url": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/",
+      "title": "Стресс и пищевое поведение",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle79.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/56af77da7d9cfea1963f49887139ce5c/",
+      "url": "https://rutube.ru/video/56af77da7d9cfea1963f49887139ce5c/",
+      "title": "Claude Code Skills — всё, что нужно знать",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/5d907f7ab071b6ecc94d75a7836c8a73/",
+      "url": "https://rutube.ru/video/5d907f7ab071b6ecc94d75a7836c8a73/",
+      "title": "Claude Code Skills: полный разбор за 40 минут",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/cb681a22a5a187aacc892d8eb222d0a3/",
+      "url": "https://rutube.ru/video/cb681a22a5a187aacc892d8eb222d0a3/",
+      "title": "Skills — секретное оружие вайб-кодинга",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/118282e8fe66e6a40a556f960294d4de/",
+      "url": "https://rutube.ru/video/118282e8fe66e6a40a556f960294d4de/",
+      "title": "Claude Code Skills за 15 минут",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/cb3dc692751151d944fbce9cbdb54c37/",
+      "url": "https://rutube.ru/video/cb3dc692751151d944fbce9cbdb54c37/",
+      "title": "Лекция Корень конфликта",
+      "channel": null,
+      "primary_topic": "psychology",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json",
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d843fe49330365461d8e884c1945bd27/",
+      "url": "https://rutube.ru/video/d843fe49330365461d8e884c1945bd27/",
+      "title": "Claude Code: полный гайд 2026",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/dd7efb0e5c9c9a1617efef23713583b0/",
+      "url": "https://rutube.ru/video/dd7efb0e5c9c9a1617efef23713583b0/",
+      "title": "Продвинутый Claude Code: разработка с AI-агентом",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/58d2162216cb3dcc269f12a8cf7b136c/",
+      "url": "https://rutube.ru/video/58d2162216cb3dcc269f12a8cf7b136c/",
+      "title": "Что такое MCP для AI-агентов и n8n",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/b119774f8d4aa0a50023311078b69f14/",
+      "url": "https://rutube.ru/video/b119774f8d4aa0a50023311078b69f14/",
+      "title": "n8n + Claude Code: интеграция и AI-инженер",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/40f74375b14e4b751b4ad9e6ac17c60b/",
+      "url": "https://rutube.ru/video/40f74375b14e4b751b4ad9e6ac17c60b/",
+      "title": "Claude Code как персональная операционная система",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/94040053b8895a391377949d1a88c531/",
+      "url": "https://rutube.ru/video/94040053b8895a391377949d1a88c531/",
+      "title": "Когнитивная психология и переговоры в международных отношениях",
+      "channel": null,
+      "primary_topic": "negotiations",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json",
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/bd4a6af58c38e9ed2bf12f6c0c8a6ef8/",
+      "url": "https://rutube.ru/video/bd4a6af58c38e9ed2bf12f6c0c8a6ef8/",
+      "title": "AI-агенты в Claude Code: MCP Skills архитектура",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/247bf6d315d625abfc434e1d97563811/",
+      "url": "https://rutube.ru/video/247bf6d315d625abfc434e1d97563811/",
+      "title": "Создание агентов с Claude Cursor Flowise Python и n8n",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json",
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
+      "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
+      "title": "Основы нейробиологии: обучение и память, часть 1 (републикация)",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/f301bb4979f28375658ba33c8f59a1f8/",
+      "url": "https://rutube.ru/video/f301bb4979f28375658ba33c8f59a1f8/",
+      "title": "Основы нейробиологии: обучение и память, часть 2 (републикация)",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/5b4e726e27516b35ad68145e75c52da2/",
+      "url": "https://rutube.ru/video/5b4e726e27516b35ad68145e75c52da2/",
+      "title": "Пишем ИИ-агента на Python LangChain GigaChat",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/6a858aab4ada17575ce68951ec2fb315/",
+      "url": "https://rutube.ru/video/6a858aab4ada17575ce68951ec2fb315/",
+      "title": "Агентные фреймворки 2026: функционал и безопасность",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/559b2c47f212a5df29e7cb951e4c771d/",
+      "url": "https://rutube.ru/video/559b2c47f212a5df29e7cb951e4c771d/",
+      "title": "Безопасность AI-систем: Next Generation Security",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/59b459744bc7227a88eda45b3a3692d3/",
+      "url": "https://rutube.ru/video/59b459744bc7227a88eda45b3a3692d3/",
+      "title": "Нейробиология мотивации и обучения",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/86f83df700e553a88e5ab00489505a3a/",
+      "url": "https://rutube.ru/video/86f83df700e553a88e5ab00489505a3a/",
+      "title": "Нейробиология ошибок",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/9849dfa87b193371c7c023fd512e66b4/",
+      "url": "https://rutube.ru/video/9849dfa87b193371c7c023fd512e66b4/",
+      "title": "Разнообразие клеток и сетей мозга",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/759af52c5208befcc98f0666b7ad82da/",
+      "url": "https://rutube.ru/video/759af52c5208befcc98f0666b7ad82da/",
+      "title": "Полина Кривых: нейробиология обучения",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/4ab341b462f7728b5564b056ec4e3337/",
+      "url": "https://rutube.ru/video/4ab341b462f7728b5564b056ec4e3337/",
+      "title": "Сергей Азимов: продажи, переговоры, возражения",
+      "channel": null,
+      "primary_topic": "sales",
+      "source_files": [
+        "staging-2026-11-20-cycle80.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2b89a406080a8f237bd73330f5558bb8/",
+      "url": "https://rutube.ru/video/2b89a406080a8f237bd73330f5558bb8/",
+      "title": "Нейробиология, эго, тревога, осознанность",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/e7b7a9c2e2139f907ac20dfeb48739e6/",
+      "url": "https://rutube.ru/video/e7b7a9c2e2139f907ac20dfeb48739e6/",
+      "title": "Claude Code без API ключа: агент на подписке Pro",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/92c2c8fa86e212b432a2441e35811cd6/",
+      "url": "https://rutube.ru/video/92c2c8fa86e212b432a2441e35811cd6/",
+      "title": "Нейробиология обучения 1. Вводная лекция",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/710d0ecef29d2826ff3d2420187a572b/",
+      "url": "https://rutube.ru/video/710d0ecef29d2826ff3d2420187a572b/",
+      "title": "17 фишек Claude Code",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/92fa884ee46d096711e60c689b86c275/",
+      "url": "https://rutube.ru/video/92fa884ee46d096711e60c689b86c275/",
+      "title": "Claude Code для начинающих: реальный проект",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/330e33e57dd2ce9b7394a72e03c92612/",
+      "url": "https://rutube.ru/video/330e33e57dd2ce9b7394a72e03c92612/",
+      "title": "Нейробиология. Лекция 1. Бихевиоризм",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/17892fd9ea7bd953bef666c4a567b368/",
+      "url": "https://rutube.ru/video/17892fd9ea7bd953bef666c4a567b368/",
+      "title": "Критическое мышление и когнитивные искажения — Василий Сабиров",
+      "channel": null,
+      "primary_topic": "critical_thinking",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/7d32501e2a53722182bf2aba852f596b/",
+      "url": "https://rutube.ru/video/7d32501e2a53722182bf2aba852f596b/",
+      "title": "Как работает дипломатия?",
+      "channel": null,
+      "primary_topic": "negotiations",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d3a392b636e62da2a7a6895db0c7a744/",
+      "url": "https://rutube.ru/video/d3a392b636e62da2a7a6895db0c7a744/",
+      "title": "Логика и логические ошибки — лекция 8",
+      "channel": null,
+      "primary_topic": "critical_thinking",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/eb21eba9c6e35cfcaffa9dc8b3ca25f7/",
+      "url": "https://rutube.ru/video/eb21eba9c6e35cfcaffa9dc8b3ca25f7/",
+      "title": "Юридическая конфликтология: переговоры как механизм урегулирования разногласий",
+      "channel": null,
+      "primary_topic": "negotiations",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/71151a74234533276b264859aba635fd/",
+      "url": "https://rutube.ru/video/71151a74234533276b264859aba635fd/",
+      "title": "Orca IDE: параллельная работа AI-агентов",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle81.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d4eb5c87d1e020301286ffdca79972aa/",
+      "url": "https://rutube.ru/video/d4eb5c87d1e020301286ffdca79972aa/",
+      "title": "Claude Code с нуля — урок 1",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/1b4571a8c61222619b5b39778bdbb64b/",
+      "url": "https://rutube.ru/video/1b4571a8c61222619b5b39778bdbb64b/",
+      "title": "Плагины Claude Code — урок 7",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/567648805317b344570f421e77494f81/",
+      "url": "https://rutube.ru/video/567648805317b344570f421e77494f81/",
+      "title": "Оптимизация контекста в Claude Code",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/17478af2b9a69f8836f23eadd0f799ff/",
+      "url": "https://rutube.ru/video/17478af2b9a69f8836f23eadd0f799ff/",
+      "title": "Что останется программисту, когда код пишет AI",
+      "channel": null,
+      "primary_topic": "career",
+      "source_files": [
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/50698bdd3b49166e60baf2139c083913/",
+      "url": "https://rutube.ru/video/50698bdd3b49166e60baf2139c083913/",
+      "title": "Локальная память Claude через MCP",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/725d6a43f437f83bfd80380a892f945f/",
+      "url": "https://rutube.ru/video/725d6a43f437f83bfd80380a892f945f/",
+      "title": "ИИ создаёт рекламу ВК — урок 13",
+      "channel": null,
+      "primary_topic": "marketing",
+      "source_files": [
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/4e1ec2cdddc287216bf5b627de099947/",
+      "url": "https://rutube.ru/video/4e1ec2cdddc287216bf5b627de099947/",
+      "title": "Психология в отношениях",
+      "channel": null,
+      "primary_topic": "psychology",
+      "source_files": [
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/9da6dfb97f2af578f89ee4a1ec4c4728/",
+      "url": "https://rutube.ru/video/9da6dfb97f2af578f89ee4a1ec4c4728/",
+      "title": "Нейробиология: строение больших полушарий",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/0aa9b7b8f2baaea777dca3b79fb0e66b/",
+      "url": "https://rutube.ru/video/0aa9b7b8f2baaea777dca3b79fb0e66b/",
+      "title": "Нейробиология восприятия: глаз",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle82.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/c582c7cabe35f941a8636079323bb4a8/",
+      "url": "https://rutube.ru/video/c582c7cabe35f941a8636079323bb4a8/",
+      "title": "MCP сервер и ИИ агенты WB OZON Яндекс Маркет",
+      "channel": null,
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-cycle83.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/bf9a82d615aa3c285aee06d6d9e72e85/",
+      "url": "https://rutube.ru/video/bf9a82d615aa3c285aee06d6d9e72e85/",
+      "title": "Внедрение разработки с ИИ в командах",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle83.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/5995a6b19ba34c34f503f873e6999ddc/",
+      "url": "https://rutube.ru/video/5995a6b19ba34c34f503f873e6999ddc/",
+      "title": "Архитектура AI-агентов MCP Function Calling",
+      "channel": "Ремонтная любовь",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle83.json",
+        "staging-2026-11-21-cycle90.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/57e896ba379febeac7f768486e16780b/",
+      "url": "https://rutube.ru/video/57e896ba379febeac7f768486e16780b/",
+      "title": "Contract First API OpenAPI AsyncAPI MCP",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle83.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/9d5185536d0b1d4d659a4db4b8586b1e/",
+      "url": "https://rutube.ru/video/9d5185536d0b1d4d659a4db4b8586b1e/",
+      "title": "LangChain LangGraph Python RAG введение",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle83.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/35f3753decda86408f075eb6bd7d4225/",
+      "url": "https://rutube.ru/video/35f3753decda86408f075eb6bd7d4225/",
+      "title": "Интеграция ИИ-агентов в рабочую разработку",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle83.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d5c9273354e255adb7a47795dc94f7c9/",
+      "url": "https://rutube.ru/video/d5c9273354e255adb7a47795dc94f7c9/",
+      "title": "Пишу MCP-сервер с помощью Claude Code для 1С",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle84.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/86d98f2515c25e65364264d129c2b45b/",
+      "url": "https://rutube.ru/video/86d98f2515c25e65364264d129c2b45b/",
+      "title": "Мозг человека в эпоху ИИ: нейробиология обучения",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle84.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/f8973507b39ad8f74c2a7093e263116d/",
+      "url": "https://rutube.ru/video/f8973507b39ad8f74c2a7093e263116d/",
+      "title": "Нейробиология внутреннего конфликта",
+      "channel": null,
+      "primary_topic": "neuroscience",
+      "source_files": [
+        "staging-2026-11-20-cycle84.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/c68582631e74344733594b97e94b53b9/",
+      "url": "https://rutube.ru/video/c68582631e74344733594b97e94b53b9/",
+      "title": "Skills RalphLoop и SuperPowers",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/fbcca3c5fc1d50131e160f8c03b921a8/",
+      "url": "https://rutube.ru/video/fbcca3c5fc1d50131e160f8c03b921a8/",
+      "title": "Вайб-кодинг в CRM-решениях",
+      "channel": null,
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/d32fff2756dc4428cdc3e0270e4c51de/",
+      "url": "https://rutube.ru/video/d32fff2756dc4428cdc3e0270e4c51de/",
+      "title": "Как защитить LLM-агентов от атак и утечек",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/e7e222c83d5ba7d27459d79ddde177ef/",
+      "url": "https://rutube.ru/video/e7e222c83d5ba7d27459d79ddde177ef/",
+      "title": "Как контролировать ИИ-агентов",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/919dadd3884cc89bba2dd3841073df11/",
+      "url": "https://rutube.ru/video/919dadd3884cc89bba2dd3841073df11/",
+      "title": "PWNAI: безопасность AI и OWASP",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/84970a9ae6971b72e2c256aedead3714/",
+      "url": "https://rutube.ru/video/84970a9ae6971b72e2c256aedead3714/",
+      "title": "CyberED: безопасность ИИ-агентов",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/320425055b06da5aa9831fe0d921c73a/",
+      "url": "https://rutube.ru/video/320425055b06da5aa9831fe0d921c73a/",
+      "title": "MCP для Cursor: свой MCP-сервер",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/ac0f67e6ddf451b26bd1422f5094a9bf/",
+      "url": "https://rutube.ru/video/ac0f67e6ddf451b26bd1422f5094a9bf/",
+      "title": "Савви 2.0: голосовые агенты и MCP",
+      "channel": null,
+      "primary_topic": "sales/service",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/7fbb34b518c826259a48a012c2ca7ec6/",
+      "url": "https://rutube.ru/video/7fbb34b518c826259a48a012c2ca7ec6/",
+      "title": "Telegram-бот голосом через Claude Code",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2c56921d3a0c4cd110f62ba5e381bfe3/",
+      "url": "https://rutube.ru/video/2c56921d3a0c4cd110f62ba5e381bfe3/",
+      "title": "LidFly Claude Desktop и Яндекс Директ",
+      "channel": null,
+      "primary_topic": "marketing",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/49a19e095f7a33dfb443662ac17d2682/",
+      "url": "https://rutube.ru/video/49a19e095f7a33dfb443662ac17d2682/",
+      "title": "Манипуляции в переговорах — Александр Суровов",
+      "channel": null,
+      "primary_topic": "negotiations/communication",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/437066273e34e80732cba700994f42d2/",
+      "url": "https://rutube.ru/video/437066273e34e80732cba700994f42d2/",
+      "title": "Ораторское мастерство: лекция 1",
+      "channel": null,
+      "primary_topic": "negotiations/communication",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8168b5b10ff4197a5b1c0064f2976ab2/",
+      "url": "https://rutube.ru/video/8168b5b10ff4197a5b1c0064f2976ab2/",
+      "title": "Переход от промптов к AI-агентам",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8f2879d8f4cdbe5a4c7130df868bed7c/",
+      "url": "https://rutube.ru/video/8f2879d8f4cdbe5a4c7130df868bed7c/",
+      "title": "ИИ-агенты от новичка до PRO",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/5e95a75958519f104eb52b011128e5da/",
+      "url": "https://rutube.ru/video/5e95a75958519f104eb52b011128e5da/",
+      "title": "ИИ в онлайн-образовании",
+      "channel": null,
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/76b7c5ddfa24688461130fb8c699af00/",
+      "url": "https://rutube.ru/video/76b7c5ddfa24688461130fb8c699af00/",
+      "title": "200 часов на ИИ: практические выводы",
+      "channel": null,
+      "primary_topic": "career/productivity",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/a69a6b6d7a448d2e136603a9a2beeee7/",
+      "url": "https://rutube.ru/video/a69a6b6d7a448d2e136603a9a2beeee7/",
+      "title": "ИИ-трансформация бизнеса",
+      "channel": null,
+      "primary_topic": "management",
+      "source_files": [
+        "staging-2026-11-20-cycle85.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/13970f36fa0e0ca69cf26043445a9aab/",
+      "url": "https://rutube.ru/video/13970f36fa0e0ca69cf26043445a9aab/",
+      "title": "Claude Code с нуля — урок 5: субагенты",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8289937502870a51a077fdec2e8990e6/",
+      "url": "https://rutube.ru/video/8289937502870a51a077fdec2e8990e6/",
+      "title": "Урок 1: подготовка приложения с Claude Code",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/58085517fe1617b1ea6b320bae5fd993/",
+      "url": "https://rutube.ru/video/58085517fe1617b1ea6b320bae5fd993/",
+      "title": "Claude Code как агент для разработки — урок 101",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/9d9fe523c0a80e59a30b17b3e4090dc6/",
+      "url": "https://rutube.ru/video/9d9fe523c0a80e59a30b17b3e4090dc6/",
+      "title": "Агентный цикл Claude Code — урок 101",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8b92b9939e7fd89a58ea44e2712cfdba/",
+      "url": "https://rutube.ru/video/8b92b9939e7fd89a58ea44e2712cfdba/",
+      "title": "Чекпоинты Claude Code: откат",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8267d493afcdd81545e78ec8c46fec45/",
+      "url": "https://rutube.ru/video/8267d493afcdd81545e78ec8c46fec45/",
+      "title": "Claude Code с нуля: практический курс",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/a80c34d2a55763a45117757ba3011d55/",
+      "url": "https://rutube.ru/video/a80c34d2a55763a45117757ba3011d55/",
+      "title": "Топ-5 репозиториев GitHub для Claude Code",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/0ba4db4562e62d9b9aa4c77d988c4b37/",
+      "url": "https://rutube.ru/video/0ba4db4562e62d9b9aa4c77d988c4b37/",
+      "title": "Продвинутый курс Claude Code",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8a4c2fbacc01d1bd30c0026ca5352e77/",
+      "url": "https://rutube.ru/video/8a4c2fbacc01d1bd30c0026ca5352e77/",
+      "title": "Claude Code: приложение будущего и метод Карпати",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/e9eec4c57660e2e17c46df77a942445d/",
+      "url": "https://rutube.ru/video/e9eec4c57660e2e17c46df77a942445d/",
+      "title": "ИИ-агент для 1С: Harness Claude Code",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/74925e173a153af2bfc72f7ab067c04b/",
+      "url": "https://rutube.ru/video/74925e173a153af2bfc72f7ab067c04b/",
+      "title": "ИИ-агент для анализа звонков на LangGraph",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/988fbdf185c1c47636e511ca6eb8f046/",
+      "url": "https://rutube.ru/video/988fbdf185c1c47636e511ca6eb8f046/",
+      "title": "Cursor 3: управление параллельными агентами",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/bb980966a310bcc817e87bf770f055c2/",
+      "url": "https://rutube.ru/video/bb980966a310bcc817e87bf770f055c2/",
+      "title": "MCP-сервер ChatGPT для автопостинга",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8aad113e41cdb26930e5b7bc842be337/",
+      "url": "https://rutube.ru/video/8aad113e41cdb26930e5b7bc842be337/",
+      "title": "AI + OData + 1С: архитектура корпоративных данных",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/fecfbd26b2dcff80f034449e03519a5b/",
+      "url": "https://rutube.ru/video/fecfbd26b2dcff80f034449e03519a5b/",
+      "title": "Семантическое ядро как OS спроса с Claude",
+      "channel": null,
+      "primary_topic": "marketing",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/77c1c04b588eff3be14dac143bb92baa/",
+      "url": "https://rutube.ru/video/77c1c04b588eff3be14dac143bb92baa/",
+      "title": "Orca, T3 Code, Herdr: сравнение AI-агентных IDE",
+      "channel": null,
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/b9f80d9350974b7ec1876492a6884ebb/",
+      "url": "https://rutube.ru/video/b9f80d9350974b7ec1876492a6884ebb/",
+      "title": "Cursor AI: приложение на собственном сервере",
+      "channel": null,
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle87.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/825a90c17189f970e604658ea573cefe/",
+      "url": "https://rutube.ru/video/825a90c17189f970e604658ea573cefe/",
+      "title": "Как превратить Claude Code в умного ассистента — полный гайд MCP 2026",
+      "channel": "Ремонтный кумир",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle88.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/7d6de9f1548b9245360ffcfbff582cd4/",
+      "url": "https://rutube.ru/video/7d6de9f1548b9245360ffcfbff582cd4/",
+      "title": "Claude Code — полный курс. От первого промпта до субагентов и скиллов",
+      "channel": "Владилен Минин",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-20-cycle88.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/bdf7f7755f468db443db6fdba1b30ce7/",
+      "url": "https://rutube.ru/video/bdf7f7755f468db443db6fdba1b30ce7/",
+      "title": "Полный гайд Claude Code: С Нуля до SaaS | MCP, Sub-Агенты, Custom Commands",
+      "channel": "AlexeyTripleA",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-20-cycle88.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4/",
+      "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4/",
+      "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+      "channel": "Владимир Сухов | AI",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-cycle88.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/9bc4a4999f6814408c71177cf51e6453/",
+      "url": "https://rutube.ru/video/9bc4a4999f6814408c71177cf51e6453/",
+      "title": "MCP-сервер для 1С на всю команду: установка",
+      "channel": "1С PRO: Интеграция + ИИ | NIZAMOV.SCHOOL",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-21-cycle89.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/9cc0ca14d2861367909b9fa7a9602c0c/",
+      "url": "https://rutube.ru/video/9cc0ca14d2861367909b9fa7a9602c0c/",
+      "title": "Sampling в MCP: схема работы клиента и сервера",
+      "channel": "Академия Anthropic (название канала; не подтвержден официальный статус)",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-21-cycle89.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8f7a95e873ff7b3e07f6d182586a985e/",
+      "url": "https://rutube.ru/video/8f7a95e873ff7b3e07f6d182586a985e/",
+      "title": "MCP меняет мир автоматизации. Обзор на примере Make",
+      "channel": "Нейросети для работы и бизнеса / Ковчег",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-21-cycle89.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/f5a2bc0927d6f238a5d814c6c4dae845/",
+      "url": "https://rutube.ru/video/f5a2bc0927d6f238a5d814c6c4dae845/",
+      "title": "Сказ о том, как мы с Qwen'ом кривые данные Яндекс доставки на ФИАС мэтчили",
+      "channel": "Диджитализируй!",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-21-cycle89.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/12fe57327c449af2d92b330d62ab38b3/",
+      "url": "https://rutube.ru/video/12fe57327c449af2d92b330d62ab38b3/",
+      "title": "MCP-клиенты: обмен сообщениями и вызов инструментов",
+      "channel": "Академия Anthropic (название канала; не подтвержден официальный статус)",
+      "primary_topic": "engineering",
+      "source_files": [
+        "staging-2026-11-21-cycle89.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/a679dba643f930007794b1aed4f05d42/",
+      "url": "https://rutube.ru/video/a679dba643f930007794b1aed4f05d42/",
+      "title": "Claude Code: полный гайд по разработке с ИИ агентом",
+      "channel": "PurpleSchool",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-21-cycle89.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/b44c93a7f5857a2f9a3607a27cbb1a38/",
+      "url": "https://rutube.ru/video/b44c93a7f5857a2f9a3607a27cbb1a38/",
+      "title": "Основы Claude Code за 3 часа",
+      "channel": "PurpleSchool",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-21-cycle89.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/bcef0f93e3f9ba597adc4c0e1d325fc3/",
+      "url": "https://rutube.ru/video/bcef0f93e3f9ba597adc4c0e1d325fc3/",
+      "title": "Идеальный дизайн с Claude Code или Codex с помощью Pencil",
+      "channel": "PurpleSchool",
+      "primary_topic": "programming",
+      "source_files": [
+        "staging-2026-11-21-cycle89.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/8ad7d56e099ad54ca55f4f15df70e610/",
+      "url": "https://rutube.ru/video/8ad7d56e099ad54ca55f4f15df70e610/",
+      "title": "ТОП-6 скиллов для ИИ-агентов: Claude, Codex, Gemini",
+      "channel": "PurpleSchool",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-21-cycle89.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://rutube.ru/video/7102c5912f609dbf97a9e97388e0bdce/",
+      "url": "https://rutube.ru/video/7102c5912f609dbf97a9e97388e0bdce/",
+      "title": "Claude Design — полный обзор AI-инструмента для дизайна",
+      "channel": "PurpleSchool",
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-21-cycle89.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://www.youtube.com/watch?v=j4WSktB5Ni0",
+      "url": "https://www.youtube.com/watch?v=j4WSktB5Ni0",
+      "title": "AI Safety (CS 2881) Fall 2026: Introduction",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-harvard-cs2881.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://www.youtube.com/watch?v=Lp_e8Ts5-nE",
+      "url": "https://www.youtube.com/watch?v=Lp_e8Ts5-nE",
+      "title": "AI Safety (CS 2881) Fall 2026: Modern LLM Training and Inference",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-harvard-cs2881.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://www.youtube.com/watch?v=iezRKFkyjVY",
+      "url": "https://www.youtube.com/watch?v=iezRKFkyjVY",
+      "title": "AI Safety (CS 2881) Fall 2026: Economic Impact of AI",
+      "channel": null,
+      "primary_topic": "business",
+      "source_files": [
+        "staging-2026-11-20-harvard-cs2881.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://www.youtube.com/watch?v=0L-DGRn52Q0",
+      "url": "https://www.youtube.com/watch?v=0L-DGRn52Q0",
+      "title": "AI Safety (CS 2881) Fall 2026: Open Language Models (Nathan Lambert)",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-harvard-cs2881.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "https://www.youtube.com/watch?v=zAiSb2K-bNo",
+      "url": "https://www.youtube.com/watch?v=zAiSb2K-bNo",
+      "title": "AI Safety (CS 2881) Fall 2026: AI Welfare (Jeff Sebo)",
+      "channel": null,
+      "primary_topic": "AI",
+      "source_files": [
+        "staging-2026-11-20-harvard-cs2881.json"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:721d26f74ca5bdc7357593d2c7386087",
+      "url": "https://rutube.ru/video/721d26f74ca5bdc7357593d2c7386087/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle91_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:1759b0c70715cf659ad15e640abb831a",
+      "url": "https://rutube.ru/video/1759b0c70715cf659ad15e640abb831a/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle91_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:7d85bdb3abdf47b9d69dc384e132f579",
+      "url": "https://rutube.ru/video/7d85bdb3abdf47b9d69dc384e132f579/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle91_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:6a858aab4ada17575ce68951ec2fb315",
+      "url": "https://rutube.ru/video/6a858aab4ada17575ce68951ec2fb315/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle91_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "youtube:k2SDf7sdUPI",
+      "url": "https://www.youtube.com/watch?v=k2SDf7sdUPI",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle91_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "youtube:BTofNemKJJI",
+      "url": "https://www.youtube.com/watch?v=BTofNemKJJI",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle91_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "youtube:1FkkdZGSFvY",
+      "url": "https://www.youtube.com/watch?v=1FkkdZGSFvY",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle91_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:a3bb69144347dd1ab73ac90430a3560b",
+      "url": "https://rutube.ru/video/a3bb69144347dd1ab73ac90430a3560b/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:d843fe49330365461d8e884c1945bd27",
+      "url": "https://rutube.ru/video/d843fe49330365461d8e884c1945bd27/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:a9d869a500d38ef55cb5126ac9e74b78",
+      "url": "https://rutube.ru/video/a9d869a500d38ef55cb5126ac9e74b78/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip",
+        "road5000_cycle96_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:8f2879d8f4cdbe5a4c7130df868bed7c",
+      "url": "https://rutube.ru/video/8f2879d8f4cdbe5a4c7130df868bed7c/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:720f6a53a6fb4923c3e553ac4b6c2c47",
+      "url": "https://rutube.ru/video/720f6a53a6fb4923c3e553ac4b6c2c47/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:2f6f07f6f27c865f5f2afe6a59242647",
+      "url": "https://rutube.ru/video/2f6f07f6f27c865f5f2afe6a59242647/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:fb3225caf1dcfcbd11b9a2f1f986d323",
+      "url": "https://rutube.ru/video/fb3225caf1dcfcbd11b9a2f1f986d323/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:5b484315e5f0d76dde04597ac3d06dfb",
+      "url": "https://rutube.ru/video/5b484315e5f0d76dde04597ac3d06dfb/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:bf78bef605e6599d597e5f2d769e37f6",
+      "url": "https://rutube.ru/video/bf78bef605e6599d597e5f2d769e37f6/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:de857f5a2a6b45f0894e6f19c76b6f19",
+      "url": "https://rutube.ru/video/de857f5a2a6b45f0894e6f19c76b6f19/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:7e824762da09209ce1b310f9f346a4a1",
+      "url": "https://rutube.ru/video/7e824762da09209ce1b310f9f346a4a1/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle92_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:2c8b0938a00f340915311ce5987192ab",
+      "url": "https://rutube.ru/video/2c8b0938a00f340915311ce5987192ab/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle93_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:528589b416592d670cf908681bbbe116",
+      "url": "https://rutube.ru/video/528589b416592d670cf908681bbbe116/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle93_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:af0552c3b7436508d59b792df21f2682",
+      "url": "https://rutube.ru/video/af0552c3b7436508d59b792df21f2682/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle93_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:d8ba86e84319a13a0ab16a02f6131d56",
+      "url": "https://rutube.ru/video/d8ba86e84319a13a0ab16a02f6131d56/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle93_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:9209eebb62ba5df7f6ef60962aca5fba",
+      "url": "https://rutube.ru/video/9209eebb62ba5df7f6ef60962aca5fba/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle93_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:5b4e726e27516b35ad68145e75c52da2",
+      "url": "https://rutube.ru/video/5b4e726e27516b35ad68145e75c52da2/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle93_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:f5c950725b3ff4fa5c63afdfb360ad73",
+      "url": "https://rutube.ru/video/f5c950725b3ff4fa5c63afdfb360ad73/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle93_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:0bec7577c95e73b53f1ee8fe59d73680",
+      "url": "https://rutube.ru/video/0bec7577c95e73b53f1ee8fe59d73680/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle93_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:ebf1174f00712ced1483ccb36e917009",
+      "url": "https://rutube.ru/video/ebf1174f00712ced1483ccb36e917009/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle93_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:64d2e9a709bf311080fccac5a7a04ea4",
+      "url": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle93_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:a9bd7c1429ce0f1464b2684241e6e41d",
+      "url": "https://rutube.ru/video/a9bd7c1429ce0f1464b2684241e6e41d/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle94_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:079e556d6735eec14214379cf708dd19",
+      "url": "https://rutube.ru/video/079e556d6735eec14214379cf708dd19/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle94_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:0900da7438f3441afee3cc267a7364a2",
+      "url": "https://rutube.ru/video/0900da7438f3441afee3cc267a7364a2/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle94_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:8fc464be0772d1690d794fad52726b9f",
+      "url": "https://rutube.ru/video/8fc464be0772d1690d794fad52726b9f/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle94_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:1158af70051ba10c238bf6b3b0647cfb",
+      "url": "https://rutube.ru/video/1158af70051ba10c238bf6b3b0647cfb/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle95_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:bd81701f87f1db9531b43cf66b17abc0",
+      "url": "https://rutube.ru/video/bd81701f87f1db9531b43cf66b17abc0/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle95_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:6f723b278a3cdfad62cfe577629b9e44",
+      "url": "https://rutube.ru/video/6f723b278a3cdfad62cfe577629b9e44/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle95_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:a1cf399a75f288fe505cee9435b862b2",
+      "url": "https://rutube.ru/video/a1cf399a75f288fe505cee9435b862b2/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle95_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "youtube:BGRZ0DJI3mY",
+      "url": "https://www.youtube.com/watch?v=BGRZ0DJI3mY",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle96_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "youtube:ldJkdyJvWo0",
+      "url": "https://www.youtube.com/watch?v=ldJkdyJvWo0",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle96_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:af58b097d525e93ab7c2f2255cd77967",
+      "url": "https://rutube.ru/video/af58b097d525e93ab7c2f2255cd77967/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "youtube:JM1qvzLbjx8",
+      "url": "https://www.youtube.com/watch?v=JM1qvzLbjx8",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "youtube:7toDgSozmEs",
+      "url": "https://www.youtube.com/watch?v=7toDgSozmEs",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:6c5d217c11d96d49fe73cbca4f400253",
+      "url": "https://rutube.ru/video/6c5d217c11d96d49fe73cbca4f400253/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:887a5db9d44c5778ff790f0f201042e9",
+      "url": "https://rutube.ru/video/887a5db9d44c5778ff790f0f201042e9/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:8bd83f946e03ef76c72f3d04ae402a8a",
+      "url": "https://rutube.ru/video/8bd83f946e03ef76c72f3d04ae402a8a/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:05e0085b4278c6e51e1a380cac6c4604",
+      "url": "https://rutube.ru/video/05e0085b4278c6e51e1a380cac6c4604/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:9191318109f7d4483675a58ad37ed795",
+      "url": "https://rutube.ru/video/9191318109f7d4483675a58ad37ed795/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:a718f0c8554516af014bf2181c6fb2c2",
+      "url": "https://rutube.ru/video/a718f0c8554516af014bf2181c6fb2c2/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:876a4dabcc56ec2d105f3717d276f490",
+      "url": "https://rutube.ru/video/876a4dabcc56ec2d105f3717d276f490/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:22ce8d7e9ee97afe5cf16a3369a7b23d",
+      "url": "https://rutube.ru/video/22ce8d7e9ee97afe5cf16a3369a7b23d/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle97_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:3718d1309421bcc66460a0eb7ca76e8e",
+      "url": "https://rutube.ru/video/3718d1309421bcc66460a0eb7ca76e8e/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle98_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:c582c7cabe35f941a8636079323bb4a8",
+      "url": "https://rutube.ru/video/c582c7cabe35f941a8636079323bb4a8/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle98_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:70da312995d1501fd6b235f8374d2104",
+      "url": "https://rutube.ru/video/70da312995d1501fd6b235f8374d2104/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle98_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:794006e4b241a3e0e3634d0bfbc651c5",
+      "url": "https://rutube.ru/video/794006e4b241a3e0e3634d0bfbc651c5/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle98_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:74925e173a153af2bfc72f7ab067c04b",
+      "url": "https://rutube.ru/video/74925e173a153af2bfc72f7ab067c04b/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle98_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:20361708ed9f053c27371816a41ffd8a",
+      "url": "https://rutube.ru/video/20361708ed9f053c27371816a41ffd8a/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle98_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:cb3321ffd77ee1ab7140348bb5ddffa9",
+      "url": "https://rutube.ru/video/cb3321ffd77ee1ab7140348bb5ddffa9/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle98_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:2ae1f8b2110b4de4495d277a92d060b4",
+      "url": "https://rutube.ru/video/2ae1f8b2110b4de4495d277a92d060b4/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle98_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    },
+    {
+      "key": "rutube:fa8c8e44ecbdc72bd8102038ad5d2675",
+      "url": "https://rutube.ru/video/fa8c8e44ecbdc72bd8102038ad5d2675/",
+      "source_files": [],
+      "local_source_files": [
+        "road5000_cycle98_handoff.zip"
+      ],
+      "discovered": true,
+      "metadata_verified": false,
+      "playback_verified": false,
+      "accepted": false,
+      "published": false
+    }
+  ]
+}

@@ -1062,7 +1062,7 @@
     {
       "id": "SELECT-EVIDENCE-01",
       "priority": "P1",
-      "status": "READY",
+      "status": "PARTIAL_STAGED",
       "deliverable": "source-based evidence and review queue; no fabricated human acceptance",
       "provenanceReviewEvidence": [
         "road5000/discovery/EVIDENCE_META_RUTUBE_04_20261128.json",
@@ -1073,9 +1073,20 @@
         "road5000/discovery/EVIDENCE_META_RUTUBE_09_20261129.json",
         "road5000/discovery/EVIDENCE_META_RUTUBE_10_20261129.json"
       ],
-      "reviewQueue": "road5000/discovery/SELECT_EVIDENCE_01_REVIEW_QUEUE_20261129.json",
+      "reviewQueue": "road5000/discovery/SELECT_EVIDENCE_01_REVIEW_QUEUE_V2_20261129.json",
       "audit": "road5000/discovery/AUDIT_META_RUTUBE_01_10_20261129.json",
-      "reviewCount": 73
+      "reviewCount": 73,
+      "triaged": 12,
+      "remainingInitialTriage": 61,
+      "evidence": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+    },
+    {
+      "id": "SELECT-EVIDENCE-02",
+      "priority": "P1",
+      "status": "READY",
+      "reviewQueue": "road5000/discovery/SELECT_EVIDENCE_01_REVIEW_QUEUE_V2_20261129.json",
+      "deliverable": "Review next untriaged provenance candidates; do not repeat six groups without new evidence; maintain editorial approval gate",
+      "remainingInitialTriage": 61
     },
     {
       "id": "QA-STATIC-01",
@@ -10896,5 +10907,17 @@
     "remainingUnattempted": 0,
     "unresolved": 1,
     "audit": "road5000/discovery/AUDIT_META_RUTUBE_01_10_20261129.json"
+  },
+  "selectCampaign": {
+    "status": "PARTIAL_STAGED",
+    "inputHead": "b84215c2a63b1800e181d38aa3e6baed61b87ed0",
+    "stagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_10_20261129.json",
+    "stagingBlob": "ac8d3cca9118521878253ee91cfb1050013457e3",
+    "reviewQueue": "road5000/discovery/SELECT_EVIDENCE_01_REVIEW_QUEUE_V2_20261129.json",
+    "evidence": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json",
+    "triaged": 12,
+    "remainingInitialTriage": 61,
+    "editoriallyApproved": 0,
+    "nextRecommended": "SELECT-EVIDENCE-02"
   }
 }

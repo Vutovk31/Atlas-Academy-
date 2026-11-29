@@ -1,0 +1,1402 @@
+{
+  "schemaVersion": 1,
+  "mission": "SELECT-EVIDENCE-01",
+  "status": "PARTIAL_STAGED",
+  "stagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_10_20261129.json",
+  "stagingBlob": "ac8d3cca9118521878253ee91cfb1050013457e3",
+  "reviewCount": 73,
+  "reviewItems": [
+    {
+      "id": "recovered:https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e",
+      "url": "https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e/",
+      "title": "Название требует проверки",
+      "publisher": "Автор не проверен",
+      "priority": 0,
+      "reasons": [
+        "unresolved_metadata"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4",
+      "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4/",
+      "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+      "publisher": "Владимир Сухов | AI",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-04",
+        "status": "PREFERRED_LINK_INVALID_ALTERNATE",
+        "role": "recommend_hold_from_SELECT",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "recovered:rt:024a7bd92f3cffd6749b54e731a4c8c8",
+      "url": "https://rutube.ru/video/024a7bd92f3cffd6749b54e731a4c8c8/",
+      "title": "Что такое RAG в LLM и причём тут векторные базы данных",
+      "publisher": "Ремонтный союз",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:07da081f4819acb5c45501ebdf3567ef",
+      "url": "https://rutube.ru/video/07da081f4819acb5c45501ebdf3567ef/",
+      "title": "Александр Свет Глубокое погружение Claude Code",
+      "publisher": "channel79660480",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:0aa9b7b8f2baaea777dca3b79fb0e66b",
+      "url": "https://rutube.ru/video/0aa9b7b8f2baaea777dca3b79fb0e66b/",
+      "title": "Нейробиология восприятия. Лекция 1. Глаз",
+      "publisher": "Ремонтный босс",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:0b3574062954bb9352f87faaf9b2da0f",
+      "url": "https://rutube.ru/video/0b3574062954bb9352f87faaf9b2da0f/",
+      "title": "Научите ребенка критическому мышлению всего за 7 минут",
+      "publisher": "Академия Ukids",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-06",
+        "status": "KEEP_BOTH_PENDING_CONTENT_REVIEW",
+        "role": "retain_pending_content_review",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "recovered:rt:0ba4db4562e62d9b9aa4c77d988c4b37",
+      "url": "https://rutube.ru/video/0ba4db4562e62d9b9aa4c77d988c4b37/",
+      "title": "Официальный курс Anthropic по Claude Code (продвинутый)",
+      "publisher": "AI из первых уст",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
+      "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
+      "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+      "publisher": "Ремонтное искусство",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate",
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-03",
+        "status": "PROBABLE_REPUBLICATION",
+        "role": "recommend_hold_from_SELECT",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "recovered:rt:13970f36fa0e0ca69cf26043445a9aab",
+      "url": "https://rutube.ru/video/13970f36fa0e0ca69cf26043445a9aab/",
+      "title": "CLAUDE CODE с нуля / Урок #5 — Субагенты и их возможности",
+      "publisher": "Технический фольклор",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:17892fd9ea7bd953bef666c4a567b368",
+      "url": "https://rutube.ru/video/17892fd9ea7bd953bef666c4a567b368/",
+      "title": "Лекция Василия Сабирова про когнитивные искажения и критическое мышление",
+      "publisher": "Украшения своими руками из проволоки",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:181105073811efccac1916a0b0a0796b",
+      "url": "https://rutube.ru/video/181105073811efccac1916a0b0a0796b/",
+      "title": "ИИ-агенты вместо программистов? Как нейросети пишут код командой",
+      "publisher": "AI4Dev / Artezio",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-05",
+        "status": "PROBABLE_REPUBLICATION",
+        "role": "preferred_candidate",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "recovered:rt:18ccce50ef2a902aee6d259ee3159c42",
+      "url": "https://rutube.ru/video/18ccce50ef2a902aee6d259ee3159c42/",
+      "title": "Негативные эмоции: нейробиология боли и отвращения",
+      "publisher": "Бытовые миссии",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:22ce8d7e9ee97afe5cf16a3369a7b23d",
+      "url": "https://rutube.ru/video/22ce8d7e9ee97afe5cf16a3369a7b23d/",
+      "title": "Observability Conf. Трек TechnoHardcore",
+      "publisher": "Лаборатория Числитель",
+      "priority": 1,
+      "reasons": [
+        "alternative_source_or_duplicate_candidate",
+        "format_claim_or_editorial_review"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:247bf6d315d625abfc434e1d97563811",
+      "url": "https://rutube.ru/video/247bf6d315d625abfc434e1d97563811/",
+      "title": "Арнольд Оберлейтер Создание агентов с помощью Claude, Cursor, Flowise, Python и n8n",
+      "publisher": "channel79914868",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:2a55da78983c76a6fcfbfb324313fc4b",
+      "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+      "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+      "publisher": "Владимир Сухов | AI",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-04",
+        "status": "PREFERRED_LINK_INVALID_ALTERNATE",
+        "role": "preferred_candidate",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "recovered:rt:2b49440c1bff9e13773f9192d80e7ef9",
+      "url": "https://rutube.ru/video/2b49440c1bff9e13773f9192d80e7ef9/",
+      "title": "Стресс, агрессия и пищевое поведение",
+      "publisher": "Уютные квартиры",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:2b89a406080a8f237bd73330f5558bb8",
+      "url": "https://rutube.ru/video/2b89a406080a8f237bd73330f5558bb8/",
+      "title": "Лекция | Нейробиология, эго, тревога, осознанность",
+      "publisher": "Ремонт бытовых устройств",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:2f6f07f6f27c865f5f2afe6a59242647",
+      "url": "https://rutube.ru/video/2f6f07f6f27c865f5f2afe6a59242647/",
+      "title": "LLM + RAG: ингредиенты приготовления умного ИИ-ассистента",
+      "publisher": "Collaboration with Muse",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:330e33e57dd2ce9b7394a72e03c92612",
+      "url": "https://rutube.ru/video/330e33e57dd2ce9b7394a72e03c92612/",
+      "title": "Нейробиология. Лекция 1. Бихевиоризм.",
+      "publisher": "Сила в движении",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:35f3753decda86408f075eb6bd7d4225",
+      "url": "https://rutube.ru/video/35f3753decda86408f075eb6bd7d4225/",
+      "title": "Интеграция ИИ-агентов в рабочую разработку // «ИИ-агенты: продвинутое внедрение и использование»",
+      "publisher": "Иван. Апдейт",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:3f4b0e75c7442c368b996b19abc38bab",
+      "url": "https://rutube.ru/video/3f4b0e75c7442c368b996b19abc38bab/",
+      "title": "Нейрофизиология воображения | Лекция Льва Яковлева",
+      "publisher": "Профессиональные руки",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:46a9ff9f3fc8a0c0ed0d30bd76173058",
+      "url": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+      "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+      "publisher": "Вышка Онлайн",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-03",
+        "status": "PROBABLE_REPUBLICATION",
+        "role": "preferred_candidate",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "recovered:rt:4ab341b462f7728b5564b056ec4e3337",
+      "url": "https://rutube.ru/video/4ab341b462f7728b5564b056ec4e3337/",
+      "title": "Сергей Азимов. Продажи. Переговоры. Обработка возражений. Первая сделка. Почему не костюм?",
+      "publisher": "Вопросы и лекция",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:4ac5b54def244d0d1d561d43057ed15a",
+      "url": "https://rutube.ru/video/4ac5b54def244d0d1d561d43057ed15a/",
+      "title": "Мультимодальный RAG: как LLM работают с текстами, картинками и документами // «LLM-инженер»",
+      "publisher": "Паша и Установка",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:50698bdd3b49166e60baf2139c083913",
+      "url": "https://rutube.ru/video/50698bdd3b49166e60baf2139c083913/",
+      "title": "AI-Аутист, который помнит всё: Claude перестал забывать тебя после каждого нового чата",
+      "publisher": "Ремонтное искусство",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:517c7782affdae115b6de9525b1fe177",
+      "url": "https://rutube.ru/video/517c7782affdae115b6de9525b1fe177/",
+      "title": "СПбГУ -- 2025.12.11 -- Проблемы LLM и их решения",
+      "publisher": "Мастер-специалист по ремонту бытовой техники",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:53455dac19655ffff63c34f87c3d4009",
+      "url": "https://rutube.ru/video/53455dac19655ffff63c34f87c3d4009/",
+      "title": "Пять схем от Anthropic, и твои ИИ-агенты в Claude Code больше НИКОГДА не будут тупить",
+      "publisher": "Бытовая техника в крутых руках",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:56af77da7d9cfea1963f49887139ce5c",
+      "url": "https://rutube.ru/video/56af77da7d9cfea1963f49887139ce5c/",
+      "title": "CLAUDE CODE SKILLS - ВСЁ, ЧТО НУЖНО ЗНАТЬ",
+      "publisher": "Жиза про Установку",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:58085517fe1617b1ea6b320bae5fd993",
+      "url": "https://rutube.ru/video/58085517fe1617b1ea6b320bae5fd993/",
+      "title": "Claude Code как агент для разработки | Урок Claude Code 101",
+      "publisher": "Академия Anthropic",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:59b459744bc7227a88eda45b3a3692d3",
+      "url": "https://rutube.ru/video/59b459744bc7227a88eda45b3a3692d3/",
+      "title": "НЕЙРОБИОЛОГИЯ мотивации: как перестать СКРОЛИТЬ и научить мозг получать удовольствие от ОБУЧЕНИЯ?",
+      "publisher": "Домашняя технология",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:5b484315e5f0d76dde04597ac3d06dfb",
+      "url": "https://rutube.ru/video/5b484315e5f0d76dde04597ac3d06dfb/",
+      "title": "LLM + RAG: QnA-боты, которые знают все для РЖД, МФЦ и RUTUBE",
+      "publisher": "Collaboration with Muse",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:5d907f7ab071b6ecc94d75a7836c8a73",
+      "url": "https://rutube.ru/video/5d907f7ab071b6ecc94d75a7836c8a73/",
+      "title": "Claude code skills: полный разбор за 40 минут",
+      "publisher": "Быстрая Прошивка",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:64d2e9a709bf311080fccac5a7a04ea4",
+      "url": "https://rutube.ru/video/64d2e9a709bf311080fccac5a7a04ea4/",
+      "title": "Урок 1.2. LLM, RAG и агенты без магии | ИИ-инициатива",
+      "publisher": "Бытовая техника в качестве",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:6c5d217c11d96d49fe73cbca4f400253",
+      "url": "https://rutube.ru/video/6c5d217c11d96d49fe73cbca4f400253/",
+      "title": "Как мы используем MCP в разработке игр и работе с API / Иван Шаматов",
+      "publisher": "Простой ремонт",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:71151a74234533276b264859aba635fd",
+      "url": "https://rutube.ru/video/71151a74234533276b264859aba635fd/",
+      "title": "Orca — IDE, где 5 AI-агентов кодят параллельно",
+      "publisher": "Технический бар",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:720f6a53a6fb4923c3e553ac4b6c2c47",
+      "url": "https://rutube.ru/video/720f6a53a6fb4923c3e553ac4b6c2c47/",
+      "title": "06. Чекпоинты и потоки — создание AI-агентов для продакшена на LangGraph: полное практическое рук...",
+      "publisher": "Бытовая техника в ремонте",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "format_claim_or_editorial_review"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:725d6a43f437f83bfd80380a892f945f",
+      "url": "https://rutube.ru/video/725d6a43f437f83bfd80380a892f945f/",
+      "title": "УРОК 13. Ваш ИИ (Claude или ChatGTP) создаёт рекламу в ВК сам: таргет, креативы и цели за 30 минут",
+      "publisher": "Ремонтная акула",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:75e7c2d233ec1e7ded56913202d4695b",
+      "url": "https://rutube.ru/video/75e7c2d233ec1e7ded56913202d4695b/",
+      "title": "Нейробиология взросления",
+      "publisher": "Домашняя техника",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:77c1c04b588eff3be14dac143bb92baa",
+      "url": "https://rutube.ru/video/77c1c04b588eff3be14dac143bb92baa/",
+      "title": "Orca, T3 Code, Herdr. Где лучше работать с AI-агентами?",
+      "publisher": "Ремонтное сообщество",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:7d32501e2a53722182bf2aba852f596b",
+      "url": "https://rutube.ru/video/7d32501e2a53722182bf2aba852f596b/",
+      "title": "Как работает дипломатия? Лекция Клюева Данила для Омского Умного Клуба",
+      "publisher": "Электрический волшебник",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:86d98f2515c25e65364264d129c2b45b",
+      "url": "https://rutube.ru/video/86d98f2515c25e65364264d129c2b45b/",
+      "title": "Мозг человека в эпоху ИИ: Нейробиология обучения и практики для развития",
+      "publisher": "Всё возможное",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:86f83df700e553a88e5ab00489505a3a",
+      "url": "https://rutube.ru/video/86f83df700e553a88e5ab00489505a3a/",
+      "title": "6 Ловкость: Нейробиология Ошибок",
+      "publisher": "Ремонт бытовых приборов",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:8a4c2fbacc01d1bd30c0026ca5352e77",
+      "url": "https://rutube.ru/video/8a4c2fbacc01d1bd30c0026ca5352e77/",
+      "title": "Claude Code: делаем приложение будущего. Метод Андрея Карпатого.",
+      "publisher": "Эксперты бытовых дел",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:8aad113e41cdb26930e5b7bc842be337",
+      "url": "https://rutube.ru/video/8aad113e41cdb26930e5b7bc842be337/",
+      "title": "AI + OData + 1С: выдержит ли рабочая база AI-аналитику? | LLM, BI, DWH и данные 1С",
+      "publisher": "Бытовая техника в полной силе",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:9191318109f7d4483675a58ad37ed795",
+      "url": "https://rutube.ru/video/9191318109f7d4483675a58ad37ed795/",
+      "title": "UsabilityLab: исследование ИИ-ботов в банках, доверие которое нельзя автоматизировать, Дмитрий Сатин",
+      "publisher": "Электронные хирурги",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:92c2c8fa86e212b432a2441e35811cd6",
+      "url": "https://rutube.ru/video/92c2c8fa86e212b432a2441e35811cd6/",
+      "title": "Нейробиология обучения 1. Вводная лекция.",
+      "publisher": "Золотые торжества",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:94040053b8895a391377949d1a88c531",
+      "url": "https://rutube.ru/video/94040053b8895a391377949d1a88c531/",
+      "title": "Лекция А.Г.Хачикяна «Когнитивная психология и переговоры в международных отношениях»",
+      "publisher": "Технологии отдыха",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:9849dfa87b193371c7c023fd512e66b4",
+      "url": "https://rutube.ru/video/9849dfa87b193371c7c023fd512e66b4/",
+      "title": "Почему мозг такой сложный: разнообразие клеток и сетей",
+      "publisher": "Уютные дома",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:9d9fe523c0a80e59a30b17b3e4090dc6",
+      "url": "https://rutube.ru/video/9d9fe523c0a80e59a30b17b3e4090dc6/",
+      "title": "Агентный цикл Claude Code | Урок Claude Code 101",
+      "publisher": "Академия Anthropic",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:a69a6b6d7a448d2e136603a9a2beeee7",
+      "url": "https://rutube.ru/video/a69a6b6d7a448d2e136603a9a2beeee7/",
+      "title": "ИИ-трансформация бизнеса: инструмент или новая среда управления?",
+      "publisher": "Электротехника для всех",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:a80c34d2a55763a45117757ba3011d55",
+      "url": "https://rutube.ru/video/a80c34d2a55763a45117757ba3011d55/",
+      "title": "Топ-5 репозиториев GitHub за месяц для Claude Code",
+      "publisher": "Ремонтные хиты",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:bd4a6af58c38e9ed2bf12f6c0c8a6ef8",
+      "url": "https://rutube.ru/video/bd4a6af58c38e9ed2bf12f6c0c8a6ef8/",
+      "title": "ПОЛНЫЙ гайд по AI-Агентам в Claude Code за 36 минут: MCP, Skills и своя архитектура",
+      "publisher": "Ремонтные волшебства",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:bf78bef605e6599d597e5f2d769e37f6",
+      "url": "https://rutube.ru/video/bf78bef605e6599d597e5f2d769e37f6/",
+      "title": "LLM + RAG для QnA-ботов꞉ секреты разработки",
+      "publisher": "Collaboration with Muse",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:cb681a22a5a187aacc892d8eb222d0a3",
+      "url": "https://rutube.ru/video/cb681a22a5a187aacc892d8eb222d0a3/",
+      "title": "Skills - секретное оружие вайб-кодинга | Разница шокирует",
+      "publisher": "Высокое качество",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:db3b7a12582374de4178065531b8fed0",
+      "url": "https://rutube.ru/video/db3b7a12582374de4178065531b8fed0/",
+      "title": "ИИ-агенты вместо программистов? Как нейросети пишут код командой",
+      "publisher": "Департамент Разработки",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-05",
+        "status": "PROBABLE_REPUBLICATION",
+        "role": "recommend_hold_from_SELECT",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "recovered:rt:de857f5a2a6b45f0894e6f19c76b6f19",
+      "url": "https://rutube.ru/video/de857f5a2a6b45f0894e6f19c76b6f19/",
+      "title": "Инженерный взгляд на RAG: сравнение векторных баз и алгоритмов",
+      "publisher": "Collaboration with Muse",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:eb21eba9c6e35cfcaffa9dc8b3ca25f7",
+      "url": "https://rutube.ru/video/eb21eba9c6e35cfcaffa9dc8b3ca25f7/",
+      "title": "Юридическое консультирование. Модуль 5. Лекция 5. Лебедев М.Ю.",
+      "publisher": "Бытовая помощница",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:f301bb4979f28375658ba33c8f59a1f8",
+      "url": "https://rutube.ru/video/f301bb4979f28375658ba33c8f59a1f8/",
+      "title": "К первой паре / Основы нейробиологии. Лекция 10. Обучение и память. Часть 2",
+      "publisher": "Технический рай",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:f5f1ca08097db9666d9cf9cee31cbc6d",
+      "url": "https://rutube.ru/video/f5f1ca08097db9666d9cf9cee31cbc6d/",
+      "title": "Научите ребенка критическому мышлению всего за 7 минут",
+      "publisher": "Мамазонка / Карина Рихтере",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-06",
+        "status": "KEEP_BOTH_PENDING_CONTENT_REVIEW",
+        "role": "retain_pending_content_review",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "recovered:rt:f6130f7560637d040fe665d0d9d3fa02",
+      "url": "https://rutube.ru/video/f6130f7560637d040fe665d0d9d3fa02/",
+      "title": "Как учиться в 3 раза быстрее: нейробиология памяти и гиппокампа",
+      "publisher": "Бытовая техника в руках профессионалов -",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "format_claim_or_editorial_review"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:fb3225caf1dcfcbd11b9a2f1f986d323",
+      "url": "https://rutube.ru/video/fb3225caf1dcfcbd11b9a2f1f986d323/",
+      "title": "Продвинутая разработка на LangGraph: Human-in-the-Loop и реальные кейсы",
+      "publisher": "Collaboration with Muse",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:fbcca3c5fc1d50131e160f8c03b921a8",
+      "url": "https://rutube.ru/video/fbcca3c5fc1d50131e160f8c03b921a8/",
+      "title": "Прямой эфир | вайб-кодинг в CRM-решениях",
+      "publisher": "Экономим Роуминги",
+      "priority": 1,
+      "reasons": [
+        "publisher_provenance",
+        "alternative_source_or_duplicate_candidate"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "rt:8755a815f4a76d1e134fc62ea4b04569",
+      "url": "https://rutube.ru/video/8755a815f4a76d1e134fc62ea4b04569/",
+      "title": "Как работает человеческая память?",
+      "publisher": "Мослекторий · Владимир Алипов",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-02",
+        "status": "PROBABLE_REPUBLICATION",
+        "role": "preferred_candidate",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "url:a183665c10e03c1a3354",
+      "url": "https://rutube.ru/video/3b2360cd9e1c2f1314ae77f9010e0e76/",
+      "title": "Как работает человеческая память?",
+      "publisher": "Мослекторий · Владимир Алипов",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-02",
+        "status": "PROBABLE_REPUBLICATION",
+        "role": "recommend_hold_from_SELECT",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "yt:hn4gT8-he0o",
+      "url": "https://www.youtube.com/watch?v=hn4gT8-he0o",
+      "title": "Эндорфины — Вячеслав Дубынин",
+      "publisher": "ПостНаука",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-01",
+        "status": "PREFERRED_LINK_INVALID_ALTERNATE",
+        "role": "preferred_candidate",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "yt:hon4gT8-he0o",
+      "url": "https://www.youtube.com/watch?v=hon4gT8-he0o",
+      "title": "Эндорфины — Вячеслав Дубынин",
+      "publisher": "ПостНаука",
+      "priority": 1,
+      "reasons": [
+        "normalized_title_collision"
+      ],
+      "status": "METADATA_TRIAGED_PENDING_EDITORIAL",
+      "editorialApproval": false,
+      "duplicateReview": {
+        "groupId": "DUP-01",
+        "status": "PREFERRED_LINK_INVALID_ALTERNATE",
+        "role": "recommend_hold_from_SELECT",
+        "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+      }
+    },
+    {
+      "id": "recovered:rt:876a4dabcc56ec2d105f3717d276f490",
+      "url": "https://rutube.ru/video/876a4dabcc56ec2d105f3717d276f490/",
+      "title": "Быстрее, больше, точнее: решение каких задач помогает оптимизировать ИИ-аналитика соцмедиа",
+      "publisher": "Brand Analytics",
+      "priority": 2,
+      "reasons": [
+        "format_claim_or_editorial_review"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:9d5185536d0b1d4d659a4db4b8586b1e",
+      "url": "https://rutube.ru/video/9d5185536d0b1d4d659a4db4b8586b1e/",
+      "title": "LangChain/LangGraph — Создание AI Агентов на Python + RAG",
+      "publisher": "Stepik | Онлайн-курсы",
+      "priority": 2,
+      "reasons": [
+        "format_claim_or_editorial_review"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:ac0f67e6ddf451b26bd1422f5094a9bf",
+      "url": "https://rutube.ru/video/ac0f67e6ddf451b26bd1422f5094a9bf/",
+      "title": "Савви 2.0: голосовые агенты, самообучение и MCP-сервер — разбираем главный релиз года",
+      "publisher": "Савви - AI-боты для отделов продаж",
+      "priority": 2,
+      "reasons": [
+        "format_claim_or_editorial_review"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:bf9a82d615aa3c285aee06d6d9e72e85",
+      "url": "https://rutube.ru/video/bf9a82d615aa3c285aee06d6d9e72e85/",
+      "title": "Интро к курсу \"Внедрение разработки с ИИ в командах\"",
+      "publisher": "ВайбКодинг, ИИ Агенты, Роботизация",
+      "priority": 2,
+      "reasons": [
+        "format_claim_or_editorial_review"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:e7b7a9c2e2139f907ac20dfeb48739e6",
+      "url": "https://rutube.ru/video/e7b7a9c2e2139f907ac20dfeb48739e6/",
+      "title": "Claude Code без API ключа: как я запустил агента только на подписке Pro",
+      "publisher": "Igor Zuevich",
+      "priority": 2,
+      "reasons": [
+        "format_claim_or_editorial_review"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:f6cf8a550f2ca562ce65d119684c1608",
+      "url": "https://rutube.ru/video/f6cf8a550f2ca562ce65d119684c1608/",
+      "title": "MCP-серверы для 1С: одна строка вместо ТЗ на три экрана",
+      "publisher": "ВайбКодинг, ИИ Агенты, Роботизация",
+      "priority": 2,
+      "reasons": [
+        "format_claim_or_editorial_review"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    },
+    {
+      "id": "recovered:rt:f8973507b39ad8f74c2a7093e263116d",
+      "url": "https://rutube.ru/video/f8973507b39ad8f74c2a7093e263116d/",
+      "title": "Нейробиология внутреннего конфликта: что должно произойти в мозге, чтобы изменения...",
+      "publisher": "МИПОПП",
+      "priority": 2,
+      "reasons": [
+        "format_claim_or_editorial_review"
+      ],
+      "status": "PENDING_REVIEW",
+      "editorialApproval": false
+    }
+  ],
+  "normalizedTitleGroups": [
+    {
+      "normalizedTitle": "эндорфины вячеслав дубынин",
+      "records": [
+        {
+          "id": "yt:hn4gT8-he0o",
+          "url": "https://www.youtube.com/watch?v=hn4gT8-he0o",
+          "title": "Эндорфины — Вячеслав Дубынин",
+          "publisher": "ПостНаука",
+          "durationMinutes": 16
+        },
+        {
+          "id": "yt:hon4gT8-he0o",
+          "url": "https://www.youtube.com/watch?v=hon4gT8-he0o",
+          "title": "Эндорфины — Вячеслав Дубынин",
+          "publisher": "ПостНаука",
+          "durationMinutes": null
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    },
+    {
+      "normalizedTitle": "как работает человеческая память",
+      "records": [
+        {
+          "id": "url:a183665c10e03c1a3354",
+          "url": "https://rutube.ru/video/3b2360cd9e1c2f1314ae77f9010e0e76/",
+          "title": "Как работает человеческая память?",
+          "publisher": "Мослекторий · Владимир Алипов",
+          "durationMinutes": 45
+        },
+        {
+          "id": "rt:8755a815f4a76d1e134fc62ea4b04569",
+          "url": "https://rutube.ru/video/8755a815f4a76d1e134fc62ea4b04569/",
+          "title": "Как работает человеческая память?",
+          "publisher": "Мослекторий · Владимир Алипов",
+          "durationMinutes": 45
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    },
+    {
+      "normalizedTitle": "к первой паре основы нейробиологии лекция 9 обучение и память часть 1",
+      "records": [
+        {
+          "id": "recovered:rt:46a9ff9f3fc8a0c0ed0d30bd76173058",
+          "url": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+          "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+          "publisher": "Вышка Онлайн",
+          "durationMinutes": 74
+        },
+        {
+          "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
+          "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
+          "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+          "publisher": "Ремонтное искусство",
+          "durationMinutes": 74
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    },
+    {
+      "normalizedTitle": "claude code для новичков все что нужно знать за 3 часа",
+      "records": [
+        {
+          "id": "recovered:rt:2a55da78983c76a6fcfbfb324313fc4b",
+          "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+          "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+          "publisher": "Владимир Сухов | AI",
+          "durationMinutes": 180
+        },
+        {
+          "id": "recovered:https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4",
+          "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4/",
+          "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+          "publisher": "Владимир Сухов | AI",
+          "durationMinutes": null
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    },
+    {
+      "normalizedTitle": "ии агенты вместо программистов как нейросети пишут код командой",
+      "records": [
+        {
+          "id": "recovered:rt:181105073811efccac1916a0b0a0796b",
+          "url": "https://rutube.ru/video/181105073811efccac1916a0b0a0796b/",
+          "title": "ИИ-агенты вместо программистов? Как нейросети пишут код командой",
+          "publisher": "AI4Dev / Artezio",
+          "durationMinutes": null
+        },
+        {
+          "id": "recovered:rt:db3b7a12582374de4178065531b8fed0",
+          "url": "https://rutube.ru/video/db3b7a12582374de4178065531b8fed0/",
+          "title": "ИИ-агенты вместо программистов? Как нейросети пишут код командой",
+          "publisher": "Департамент Разработки",
+          "durationMinutes": null
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    },
+    {
+      "normalizedTitle": "научите ребенка критическому мышлению всего за 7 минут",
+      "records": [
+        {
+          "id": "recovered:rt:0b3574062954bb9352f87faaf9b2da0f",
+          "url": "https://rutube.ru/video/0b3574062954bb9352f87faaf9b2da0f/",
+          "title": "Научите ребенка критическому мышлению всего за 7 минут",
+          "publisher": "Академия Ukids",
+          "durationMinutes": null
+        },
+        {
+          "id": "recovered:rt:f5f1ca08097db9666d9cf9cee31cbc6d",
+          "url": "https://rutube.ru/video/f5f1ca08097db9666d9cf9cee31cbc6d/",
+          "title": "Научите ребенка критическому мышлению всего за 7 минут",
+          "publisher": "Мамазонка / Карина Рихтере",
+          "durationMinutes": null
+        }
+      ],
+      "disposition": "candidate_only_review_before_SELECT"
+    }
+  ],
+  "rule": "Do not admit automatically; verify original publisher, access/playback, duplicate relationships, educational usefulness and relevant claims; preserve archive and log owner/editorial disposition. No release approval.",
+  "unresolved": [
+    {
+      "id": "recovered:https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e",
+      "url": "https://rutube.ru/video/5a1af69ad40fa9452789069c2b5667e/",
+      "reason": "Direct page retrieval failed; exact ID web search returned no results. Not evidence of deletion.",
+      "retryCondition": "new available source route"
+    }
+  ],
+  "triaged": 12,
+  "remainingInitialTriage": 61,
+  "editoriallyApproved": 0,
+  "duplicateGroupDecisions": [
+    {
+      "groupId": "DUP-01",
+      "normalizedTitle": "эндорфины вячеслав дубынин",
+      "status": "PREFERRED_LINK_INVALID_ALTERNATE",
+      "confidence": "high_for_url_defect",
+      "preferredId": "yt:hn4gT8-he0o",
+      "recommendedHoldIds": [
+        "yt:hon4gT8-he0o"
+      ],
+      "observations": [
+        {
+          "id": "yt:hn4gT8-he0o",
+          "url": "https://www.youtube.com/watch?v=hn4gT8-he0o",
+          "title": "Эндорфины — Вячеслав Дубынин",
+          "publisher": "ПостНаука",
+          "durationMinutes": 16,
+          "page": "indexed",
+          "durationSeconds": null,
+          "detail": "Exact YouTube result from verified publisher; direct fetch failed",
+          "sourceUrl": "https://www.youtube.com/watch?v=hn4gT8-he0o"
+        },
+        {
+          "id": "yt:hon4gT8-he0o",
+          "url": "https://www.youtube.com/watch?v=hon4gT8-he0o",
+          "title": "Эндорфины — Вячеслав Дубынин",
+          "publisher": "ПостНаука",
+          "durationMinutes": null,
+          "page": "fetch_failed",
+          "detail": "12-character YouTube video ID; expected 11",
+          "sourceUrl": "https://www.youtube.com/watch?v=hon4gT8-he0o"
+        }
+      ],
+      "supportingSources": [
+        "https://postnauka.org/video/70610",
+        "https://postnauka.org/courses/78076"
+      ],
+      "basis": "Official educational publisher site corroborates title and lecturer; exact valid ID appears in verified channel index. Malformed alternative not established as a real video.",
+      "educationalPotential": {
+        "potential": "high",
+        "basis": "Physiology lecture by university professor, supported by publisher course page",
+        "limits": "No viewing or independent scientific review"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    },
+    {
+      "groupId": "DUP-02",
+      "normalizedTitle": "как работает человеческая память",
+      "status": "PROBABLE_REPUBLICATION",
+      "confidence": "high_metadata_only",
+      "preferredId": "rt:8755a815f4a76d1e134fc62ea4b04569",
+      "recommendedHoldIds": [
+        "url:a183665c10e03c1a3354"
+      ],
+      "observations": [
+        {
+          "id": "url:a183665c10e03c1a3354",
+          "url": "https://rutube.ru/video/3b2360cd9e1c2f1314ae77f9010e0e76/",
+          "title": "Как работает человеческая память?",
+          "publisher": "Мослекторий",
+          "durationMinutes": 45,
+          "page": "indexed",
+          "date": "2024-06-21",
+          "durationSeconds": 2699,
+          "sourceUrl": "https://rutube.ru/video/3b2360cd9e1c2f1314ae77f9010e0e76/"
+        },
+        {
+          "id": "rt:8755a815f4a76d1e134fc62ea4b04569",
+          "url": "https://rutube.ru/video/8755a815f4a76d1e134fc62ea4b04569/",
+          "title": "Как работает человеческая память?",
+          "publisher": "Мослекторий",
+          "durationMinutes": 45,
+          "page": "indexed",
+          "date": "2024-06-14",
+          "durationSeconds": 2700,
+          "sourceUrl": "https://rutube.ru/video/8755a815f4a76d1e134fc62ea4b04569/"
+        }
+      ],
+      "supportingSources": [
+        "https://rutube.ru/channel/25023818/"
+      ],
+      "basis": "Same displayed title, channel label, speaker and matching introductory description; duration difference 1 second. Prefer earlier publication; alternative has chapter timestamps useful for review.",
+      "educationalPotential": {
+        "potential": "high",
+        "basis": "Structured lecture on memory, hippocampus and retrieval",
+        "limits": "Scientific accuracy and video equality untested"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    },
+    {
+      "groupId": "DUP-03",
+      "normalizedTitle": "к первой паре основы нейробиологии лекция 9 обучение и память часть 1",
+      "status": "PROBABLE_REPUBLICATION",
+      "confidence": "high_metadata_only",
+      "preferredId": "recovered:rt:46a9ff9f3fc8a0c0ed0d30bd76173058",
+      "recommendedHoldIds": [
+        "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98"
+      ],
+      "observations": [
+        {
+          "id": "recovered:rt:46a9ff9f3fc8a0c0ed0d30bd76173058",
+          "url": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+          "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+          "publisher": "Вышка Онлайн",
+          "durationMinutes": 74,
+          "page": "indexed",
+          "date": "2025-03-03",
+          "durationSeconds": 4450,
+          "sourceUrl": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/"
+        },
+        {
+          "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
+          "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
+          "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+          "publisher": "Ремонтное искусство",
+          "durationMinutes": 74,
+          "page": "indexed",
+          "date": "2026-10-22",
+          "durationSeconds": 4448,
+          "sourceUrl": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/"
+        }
+      ],
+      "supportingSources": [
+        "https://biology.hse.ru/news/1014068601.html",
+        "https://www.hse.ru/ba/neuroscience/students/news/1008011971.html",
+        "https://www.youtube.com/watch?v=A_tLoccYdnY"
+      ],
+      "basis": "Matching title and lecture description, same lecturer, duration difference 2 seconds; university confirms course and distribution via HSE Online.",
+      "educationalPotential": {
+        "potential": "high",
+        "basis": "University undergraduate neuroscience course; synaptic plasticity and memory",
+        "limits": "No viewing, rights or media fingerprint verification"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    },
+    {
+      "groupId": "DUP-04",
+      "normalizedTitle": "claude code для новичков все что нужно знать за 3 часа",
+      "status": "PREFERRED_LINK_INVALID_ALTERNATE",
+      "confidence": "high_for_url_defect",
+      "preferredId": "recovered:rt:2a55da78983c76a6fcfbfb324313fc4b",
+      "recommendedHoldIds": [
+        "recovered:https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4"
+      ],
+      "observations": [
+        {
+          "id": "recovered:rt:2a55da78983c76a6fcfbfb324313fc4b",
+          "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+          "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+          "publisher": "Владимир Сухов | AI",
+          "durationMinutes": 180,
+          "page": "indexed",
+          "date": "2026-04-05",
+          "durationSeconds": 10801,
+          "sourceUrl": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/"
+        },
+        {
+          "id": "recovered:https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4",
+          "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4/",
+          "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+          "publisher": "Владимир Сухов | AI",
+          "durationMinutes": null,
+          "page": "fetch_failed",
+          "detail": "31-character RUTUBE video ID; expected 32; prefix of accessible ID",
+          "sourceUrl": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4/"
+        }
+      ],
+      "supportingSources": [],
+      "basis": "Full ID opens exact titled course, incomplete ID cannot be retrieved; no assertion of independent media identity.",
+      "educationalPotential": {
+        "potential": "medium",
+        "basis": "Detailed beginner curriculum and chapters covering installation, authentication and environment",
+        "limits": "Tool versions, prices, commands and instructional quality require review"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    },
+    {
+      "groupId": "DUP-05",
+      "normalizedTitle": "ии агенты вместо программистов как нейросети пишут код командой",
+      "status": "PROBABLE_REPUBLICATION",
+      "confidence": "moderate_metadata_only",
+      "preferredId": "recovered:rt:181105073811efccac1916a0b0a0796b",
+      "recommendedHoldIds": [
+        "recovered:rt:db3b7a12582374de4178065531b8fed0"
+      ],
+      "observations": [
+        {
+          "id": "recovered:rt:181105073811efccac1916a0b0a0796b",
+          "url": "https://rutube.ru/video/181105073811efccac1916a0b0a0796b/",
+          "title": "ИИ-агенты вместо программистов? Как нейросети пишут код командой",
+          "publisher": "AI4Dev — AI for development /Artezio",
+          "durationMinutes": null,
+          "page": "indexed",
+          "date": "2026-09-04",
+          "durationSeconds": 3870,
+          "sourceUrl": "https://rutube.ru/video/181105073811efccac1916a0b0a0796b/"
+        },
+        {
+          "id": "recovered:rt:db3b7a12582374de4178065531b8fed0",
+          "url": "https://rutube.ru/video/db3b7a12582374de4178065531b8fed0/",
+          "title": "ИИ-агенты вместо программистов? Как нейросети пишут код командой",
+          "publisher": "Департамент Разработки",
+          "durationMinutes": null,
+          "page": "indexed",
+          "date": "2026-09-02",
+          "durationSeconds": 3836,
+          "sourceUrl": "https://rutube.ru/video/db3b7a12582374de4178065531b8fed0/"
+        }
+      ],
+      "supportingSources": [],
+      "basis": "Identical full title and announcement description explicitly names AI4Dev as host, 34-second difference. Other upload date predates stated event date (2026-09-03); date anomaly unresolved. Prefer host channel provisionally.",
+      "educationalPotential": {
+        "potential": "high",
+        "basis": "Discussion agenda includes orchestration, roles, context, parallel change conflicts, human review, security and token cost",
+        "limits": "Actual discussion, event date and claims unverified"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    },
+    {
+      "groupId": "DUP-06",
+      "normalizedTitle": "научите ребенка критическому мышлению всего за 7 минут",
+      "status": "KEEP_BOTH_PENDING_CONTENT_REVIEW",
+      "confidence": "insufficient_for_merge",
+      "preferredId": null,
+      "recommendedHoldIds": [],
+      "observations": [
+        {
+          "id": "recovered:rt:0b3574062954bb9352f87faaf9b2da0f",
+          "url": "https://rutube.ru/video/0b3574062954bb9352f87faaf9b2da0f/",
+          "title": "Научите ребенка критическому мышлению всего за 7 минут",
+          "publisher": "Академия Ukids (Юкидс)",
+          "durationMinutes": null,
+          "page": "indexed",
+          "date": "2025-02-24",
+          "durationSeconds": 926,
+          "sourceUrl": "https://rutube.ru/video/0b3574062954bb9352f87faaf9b2da0f/"
+        },
+        {
+          "id": "recovered:rt:f5f1ca08097db9666d9cf9cee31cbc6d",
+          "url": "https://rutube.ru/video/f5f1ca08097db9666d9cf9cee31cbc6d/",
+          "title": "Научите ребенка критическому мышлению всего за 7 минут",
+          "publisher": "Мамазонка. Канал про воспитание детей",
+          "durationMinutes": null,
+          "page": "indexed",
+          "date": "2025-05-18",
+          "durationSeconds": 622,
+          "sourceUrl": "https://rutube.ru/video/f5f1ca08097db9666d9cf9cee31cbc6d/"
+        }
+      ],
+      "supportingSources": [],
+      "basis": "Same full title but different publishers, different descriptions and 304-second duration difference; cannot infer same media.",
+      "educationalPotential": {
+        "potential": "conditional",
+        "basis": "Parent-oriented critical thinking exercises; descriptions mention questioning and evaluating information",
+        "limits": "7-minute claim is not validated, educational evidence and actual content unreviewed"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    }
+  ],
+  "previousReviewQueue": "road5000/discovery/SELECT_EVIDENCE_01_REVIEW_QUEUE_20261129.json",
+  "previousReviewBlob": "4b9d14ebb1f89197f3be179732360286757972e0",
+  "evidencePath": "road5000/discovery/EVIDENCE_SELECT_01_DUPLICATE_TRIAGE_20261129.json"
+}

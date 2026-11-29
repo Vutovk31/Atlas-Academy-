@@ -1,0 +1,331 @@
+{
+  "mission": "SELECT-EVIDENCE-01",
+  "phase": "DUPLICATE_TRIAGE",
+  "status": "PARTIAL_STAGED",
+  "inputHead": "b84215c2a63b1800e181d38aa3e6baed61b87ed0",
+  "stagingPath": "road5000/discovery/KEEP_GOING_STAGING_META_RUTUBE_10_20261129.json",
+  "stagingBlob": "ac8d3cca9118521878253ee91cfb1050013457e3",
+  "reviewInputPath": "road5000/discovery/SELECT_EVIDENCE_01_REVIEW_QUEUE_20261129.json",
+  "reviewInputBlob": "4b9d14ebb1f89197f3be179732360286757972e0",
+  "auditPath": "road5000/discovery/AUDIT_META_RUTUBE_01_10_20261129.json",
+  "auditBlob": "c379b23a7e3a3bf5d8610220412d6faf58e11c2a",
+  "groupDecisions": [
+    {
+      "groupId": "DUP-01",
+      "normalizedTitle": "эндорфины вячеслав дубынин",
+      "status": "PREFERRED_LINK_INVALID_ALTERNATE",
+      "confidence": "high_for_url_defect",
+      "preferredId": "yt:hn4gT8-he0o",
+      "recommendedHoldIds": [
+        "yt:hon4gT8-he0o"
+      ],
+      "observations": [
+        {
+          "id": "yt:hn4gT8-he0o",
+          "url": "https://www.youtube.com/watch?v=hn4gT8-he0o",
+          "title": "Эндорфины — Вячеслав Дубынин",
+          "publisher": "ПостНаука",
+          "durationMinutes": 16,
+          "page": "indexed",
+          "durationSeconds": null,
+          "detail": "Exact YouTube result from verified publisher; direct fetch failed",
+          "sourceUrl": "https://www.youtube.com/watch?v=hn4gT8-he0o"
+        },
+        {
+          "id": "yt:hon4gT8-he0o",
+          "url": "https://www.youtube.com/watch?v=hon4gT8-he0o",
+          "title": "Эндорфины — Вячеслав Дубынин",
+          "publisher": "ПостНаука",
+          "durationMinutes": null,
+          "page": "fetch_failed",
+          "detail": "12-character YouTube video ID; expected 11",
+          "sourceUrl": "https://www.youtube.com/watch?v=hon4gT8-he0o"
+        }
+      ],
+      "supportingSources": [
+        "https://postnauka.org/video/70610",
+        "https://postnauka.org/courses/78076"
+      ],
+      "basis": "Official educational publisher site corroborates title and lecturer; exact valid ID appears in verified channel index. Malformed alternative not established as a real video.",
+      "educationalPotential": {
+        "potential": "high",
+        "basis": "Physiology lecture by university professor, supported by publisher course page",
+        "limits": "No viewing or independent scientific review"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    },
+    {
+      "groupId": "DUP-02",
+      "normalizedTitle": "как работает человеческая память",
+      "status": "PROBABLE_REPUBLICATION",
+      "confidence": "high_metadata_only",
+      "preferredId": "rt:8755a815f4a76d1e134fc62ea4b04569",
+      "recommendedHoldIds": [
+        "url:a183665c10e03c1a3354"
+      ],
+      "observations": [
+        {
+          "id": "url:a183665c10e03c1a3354",
+          "url": "https://rutube.ru/video/3b2360cd9e1c2f1314ae77f9010e0e76/",
+          "title": "Как работает человеческая память?",
+          "publisher": "Мослекторий",
+          "durationMinutes": 45,
+          "page": "indexed",
+          "date": "2024-06-21",
+          "durationSeconds": 2699,
+          "sourceUrl": "https://rutube.ru/video/3b2360cd9e1c2f1314ae77f9010e0e76/"
+        },
+        {
+          "id": "rt:8755a815f4a76d1e134fc62ea4b04569",
+          "url": "https://rutube.ru/video/8755a815f4a76d1e134fc62ea4b04569/",
+          "title": "Как работает человеческая память?",
+          "publisher": "Мослекторий",
+          "durationMinutes": 45,
+          "page": "indexed",
+          "date": "2024-06-14",
+          "durationSeconds": 2700,
+          "sourceUrl": "https://rutube.ru/video/8755a815f4a76d1e134fc62ea4b04569/"
+        }
+      ],
+      "supportingSources": [
+        "https://rutube.ru/channel/25023818/"
+      ],
+      "basis": "Same displayed title, channel label, speaker and matching introductory description; duration difference 1 second. Prefer earlier publication; alternative has chapter timestamps useful for review.",
+      "educationalPotential": {
+        "potential": "high",
+        "basis": "Structured lecture on memory, hippocampus and retrieval",
+        "limits": "Scientific accuracy and video equality untested"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    },
+    {
+      "groupId": "DUP-03",
+      "normalizedTitle": "к первой паре основы нейробиологии лекция 9 обучение и память часть 1",
+      "status": "PROBABLE_REPUBLICATION",
+      "confidence": "high_metadata_only",
+      "preferredId": "recovered:rt:46a9ff9f3fc8a0c0ed0d30bd76173058",
+      "recommendedHoldIds": [
+        "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98"
+      ],
+      "observations": [
+        {
+          "id": "recovered:rt:46a9ff9f3fc8a0c0ed0d30bd76173058",
+          "url": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/",
+          "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+          "publisher": "Вышка Онлайн",
+          "durationMinutes": 74,
+          "page": "indexed",
+          "date": "2025-03-03",
+          "durationSeconds": 4450,
+          "sourceUrl": "https://rutube.ru/video/46a9ff9f3fc8a0c0ed0d30bd76173058/"
+        },
+        {
+          "id": "recovered:rt:1363e28ba5a055fe8ea8b7b8c1c60f98",
+          "url": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/",
+          "title": "К первой паре / Основы нейробиологии. Лекция 9. Обучение и память. Часть 1",
+          "publisher": "Ремонтное искусство",
+          "durationMinutes": 74,
+          "page": "indexed",
+          "date": "2026-10-22",
+          "durationSeconds": 4448,
+          "sourceUrl": "https://rutube.ru/video/1363e28ba5a055fe8ea8b7b8c1c60f98/"
+        }
+      ],
+      "supportingSources": [
+        "https://biology.hse.ru/news/1014068601.html",
+        "https://www.hse.ru/ba/neuroscience/students/news/1008011971.html",
+        "https://www.youtube.com/watch?v=A_tLoccYdnY"
+      ],
+      "basis": "Matching title and lecture description, same lecturer, duration difference 2 seconds; university confirms course and distribution via HSE Online.",
+      "educationalPotential": {
+        "potential": "high",
+        "basis": "University undergraduate neuroscience course; synaptic plasticity and memory",
+        "limits": "No viewing, rights or media fingerprint verification"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    },
+    {
+      "groupId": "DUP-04",
+      "normalizedTitle": "claude code для новичков все что нужно знать за 3 часа",
+      "status": "PREFERRED_LINK_INVALID_ALTERNATE",
+      "confidence": "high_for_url_defect",
+      "preferredId": "recovered:rt:2a55da78983c76a6fcfbfb324313fc4b",
+      "recommendedHoldIds": [
+        "recovered:https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4"
+      ],
+      "observations": [
+        {
+          "id": "recovered:rt:2a55da78983c76a6fcfbfb324313fc4b",
+          "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/",
+          "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+          "publisher": "Владимир Сухов | AI",
+          "durationMinutes": 180,
+          "page": "indexed",
+          "date": "2026-04-05",
+          "durationSeconds": 10801,
+          "sourceUrl": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4b/"
+        },
+        {
+          "id": "recovered:https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4",
+          "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4/",
+          "title": "Claude Code Для Новичков: Все Что Нужно Знать за 3 Часа",
+          "publisher": "Владимир Сухов | AI",
+          "durationMinutes": null,
+          "page": "fetch_failed",
+          "detail": "31-character RUTUBE video ID; expected 32; prefix of accessible ID",
+          "sourceUrl": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4/"
+        }
+      ],
+      "supportingSources": [],
+      "basis": "Full ID opens exact titled course, incomplete ID cannot be retrieved; no assertion of independent media identity.",
+      "educationalPotential": {
+        "potential": "medium",
+        "basis": "Detailed beginner curriculum and chapters covering installation, authentication and environment",
+        "limits": "Tool versions, prices, commands and instructional quality require review"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    },
+    {
+      "groupId": "DUP-05",
+      "normalizedTitle": "ии агенты вместо программистов как нейросети пишут код командой",
+      "status": "PROBABLE_REPUBLICATION",
+      "confidence": "moderate_metadata_only",
+      "preferredId": "recovered:rt:181105073811efccac1916a0b0a0796b",
+      "recommendedHoldIds": [
+        "recovered:rt:db3b7a12582374de4178065531b8fed0"
+      ],
+      "observations": [
+        {
+          "id": "recovered:rt:181105073811efccac1916a0b0a0796b",
+          "url": "https://rutube.ru/video/181105073811efccac1916a0b0a0796b/",
+          "title": "ИИ-агенты вместо программистов? Как нейросети пишут код командой",
+          "publisher": "AI4Dev — AI for development /Artezio",
+          "durationMinutes": null,
+          "page": "indexed",
+          "date": "2026-09-04",
+          "durationSeconds": 3870,
+          "sourceUrl": "https://rutube.ru/video/181105073811efccac1916a0b0a0796b/"
+        },
+        {
+          "id": "recovered:rt:db3b7a12582374de4178065531b8fed0",
+          "url": "https://rutube.ru/video/db3b7a12582374de4178065531b8fed0/",
+          "title": "ИИ-агенты вместо программистов? Как нейросети пишут код командой",
+          "publisher": "Департамент Разработки",
+          "durationMinutes": null,
+          "page": "indexed",
+          "date": "2026-09-02",
+          "durationSeconds": 3836,
+          "sourceUrl": "https://rutube.ru/video/db3b7a12582374de4178065531b8fed0/"
+        }
+      ],
+      "supportingSources": [],
+      "basis": "Identical full title and announcement description explicitly names AI4Dev as host, 34-second difference. Other upload date predates stated event date (2026-09-03); date anomaly unresolved. Prefer host channel provisionally.",
+      "educationalPotential": {
+        "potential": "high",
+        "basis": "Discussion agenda includes orchestration, roles, context, parallel change conflicts, human review, security and token cost",
+        "limits": "Actual discussion, event date and claims unverified"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    },
+    {
+      "groupId": "DUP-06",
+      "normalizedTitle": "научите ребенка критическому мышлению всего за 7 минут",
+      "status": "KEEP_BOTH_PENDING_CONTENT_REVIEW",
+      "confidence": "insufficient_for_merge",
+      "preferredId": null,
+      "recommendedHoldIds": [],
+      "observations": [
+        {
+          "id": "recovered:rt:0b3574062954bb9352f87faaf9b2da0f",
+          "url": "https://rutube.ru/video/0b3574062954bb9352f87faaf9b2da0f/",
+          "title": "Научите ребенка критическому мышлению всего за 7 минут",
+          "publisher": "Академия Ukids (Юкидс)",
+          "durationMinutes": null,
+          "page": "indexed",
+          "date": "2025-02-24",
+          "durationSeconds": 926,
+          "sourceUrl": "https://rutube.ru/video/0b3574062954bb9352f87faaf9b2da0f/"
+        },
+        {
+          "id": "recovered:rt:f5f1ca08097db9666d9cf9cee31cbc6d",
+          "url": "https://rutube.ru/video/f5f1ca08097db9666d9cf9cee31cbc6d/",
+          "title": "Научите ребенка критическому мышлению всего за 7 минут",
+          "publisher": "Мамазонка. Канал про воспитание детей",
+          "durationMinutes": null,
+          "page": "indexed",
+          "date": "2025-05-18",
+          "durationSeconds": 622,
+          "sourceUrl": "https://rutube.ru/video/f5f1ca08097db9666d9cf9cee31cbc6d/"
+        }
+      ],
+      "supportingSources": [],
+      "basis": "Same full title but different publishers, different descriptions and 304-second duration difference; cannot infer same media.",
+      "educationalPotential": {
+        "potential": "conditional",
+        "basis": "Parent-oriented critical thinking exercises; descriptions mention questioning and evaluating information",
+        "limits": "7-minute claim is not validated, educational evidence and actual content unreviewed"
+      },
+      "mediaEquality": "not_tested",
+      "playback": "not_tested",
+      "rights": "not_verified",
+      "editorialApproval": false,
+      "checkedDate": "2026-11-29"
+    }
+  ],
+  "reviewCount": 73,
+  "triaged": 12,
+  "remainingInitialTriage": 61,
+  "editoriallyApproved": 0,
+  "preferredCandidates": 5,
+  "recommendedHoldCount": 5,
+  "malformed": [
+    {
+      "id": "yt:hon4gT8-he0o",
+      "url": "https://www.youtube.com/watch?v=hon4gT8-he0o",
+      "idLength": 12
+    },
+    {
+      "id": "recovered:https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4",
+      "url": "https://rutube.ru/video/2a55da78983c76a6fcfbfb324313fc4/",
+      "idLength": 31
+    }
+  ],
+  "checks": {
+    "liveScope": true,
+    "stagingPin": true,
+    "rcPin": true,
+    "records": true,
+    "canonicalKeys": true,
+    "reviewCount": true,
+    "reviewIdentity": true,
+    "groupCoverage": true,
+    "noEditorialApproval": true,
+    "untriagedPreserved": true,
+    "holdScope": true,
+    "malformedIds": true,
+    "noCatalogWrite": true,
+    "metadataTriage": true
+  },
+  "limitations": "12 watch URLs attempted: 9 indexed RUTUBE pages retrieved, one YouTube indexed result recovered, two malformed IDs not retrieved. Sources accessed through web index, not direct player. No media fingerprints, rights verification or playback. Preferences and holds are recommendations only, not applied to runtime SELECT. Deferred original inaccessible record not retried absent new route.",
+  "nextRecommended": "SELECT-EVIDENCE-02"
+}

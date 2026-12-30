@@ -1,0 +1,44 @@
+✔ P0: inbox form has submit control (10.599891ms)
+✔ P0: search updates on input (0.397871ms)
+✔ P0: route completion is interactive (0.215646ms)
+✔ P0: persistence rolls back failed writes (0.520215ms)
+✔ P0: external links reject embedded credentials (12.180036ms)
+✔ P0: feedback survives rerender (12.098063ms)
+✔ P0: controller exports (3.521546ms)
+✔ normalizes HTTPS tracking and identifies exact platform domain (2.379682ms)
+✔ candidate intake refuses duplicates and starts unverified (1.415517ms)
+✔ catalog query combines filters (0.902583ms)
+✔ routes include approved relevant material only (0.487506ms)
+✔ editor cannot approve without evidence and rights (6.762108ms)
+✔ learning state immutable and scoped by resource (0.640447ms)
+✔ catalog keeps IDs and rejects duplicate and unsafe source (10.693462ms)
+✔ candidate approval requires evidence and rights (1.349687ms)
+✔ skill path never recommends pending or unverified (1.915352ms)
+✔ inbox import rejects duplicates and resets claimed approval (0.627908ms)
+✔ export contains version and sanitized progress (4.078106ms)
+✔ routes require feature flag and preserve native fallback (1.801579ms)
+✔ research opt-in is explicit and never implies remote fetch (1.526355ms)
+✔ editorial queue only pending and flags missing evidence/rights (0.382818ms)
+✔ integration status requires auth, healthcheck and verified scope (0.948852ms)
+✔ import preview never overwrites conflicts or writes progress (1.95406ms)
+✔ pilot returns at most five distinct valid records without approval claims (17.937408ms)
+✔ 1: preview defaults and malformed storage recover without modifying native progress (10.859072ms)
+✔ 2: scoped state persists and restores without using Progress v24 key (4.246701ms)
+✔ 3: invalid section is rejected and storage is not mutated (0.219732ms)
+✔ 4: URL validation rejects unsafe sources (29.514097ms)
+✔ 5: ROAD pilot is bounded to five (28.299329ms)
+✔ 6: import preview never writes (1.47055ms)
+✔ latest data actually passes original Warm Beta taxonomy and duration normalization (1.990314ms)
+✔ personal book accepted with unverified status (2.314434ms)
+✔ repeat URL rejected, malicious scheme rejected (2.609629ms)
+✔ legacy progress remains valid with original identity (0.92111ms)
+✔ progress validator rejects unknown identity and unsafe key (0.410619ms)
+✔ original progress commit refuses concurrent change (3.865705ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1387.086654

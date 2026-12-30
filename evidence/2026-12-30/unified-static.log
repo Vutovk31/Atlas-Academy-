@@ -1,0 +1,48 @@
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /keep-going.html HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /core-personal.html HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /unified-navigation.js HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /prompt-vn/workspace.html HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /prompt-vn/index.html?atlas=1 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /prompt-vn/graph.json HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /prompt-vn/golden.html HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /prompt-vn/roadmap-50.json HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /prompt-vn/versions/rc16/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /prompt-vn/beta/SKILL.md HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] code 404, message File not found
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /../methodology/MASTER_CONSOLIDATED.md HTTP/1.1" 404 -
+127.0.0.1 - - [30/Dec/2026 10:30:09] code 403, message Directory listing disabled
+127.0.0.1 - - [30/Dec/2026 10:30:09] "GET /prompt-vn/standards/ HTTP/1.1" 403 -
+PASS: index.html inline JS parse
+PASS: keep-going.html inline JS parse
+PASS: core-personal.html inline JS parse
+PASS: prompt-vn/index.html inline JS parse
+PASS: prompt-vn/workspace.html inline JS parse
+PASS: prompt-vn/golden.html inline JS parse
+PASS: prompt-vn/golden-control-original.html inline JS parse
+PASS: unified-navigation.js JS parse
+PASS: keep-going-owner.js JS parse
+PASS: core-personal.js JS parse
+PASS: 911 historical records
+PASS: 911 distinct IDs
+PASS: 911 distinct URLs
+PASS: original native catalog preserved
+PASS: original graph counts
+PASS: three integrated routes
+PASS: historical learning views retained
+PASS: historical projects retained
+PASS: HTTP local index
+PASS: HTTP local keep-going.html
+PASS: HTTP local core-personal.html
+PASS: HTTP local unified-navigation.js
+PASS: HTTP local prompt-vn/workspace.html
+PASS: HTTP local prompt-vn/index.html?atlas=1
+PASS: HTTP local prompt-vn/graph.json
+PASS: HTTP local prompt-vn/golden.html
+PASS: HTTP local prompt-vn/roadmap-50.json
+PASS: HTTP local prompt-vn/versions/rc16/index.html
+PASS: HTTP local prompt-vn/beta/SKILL.md
+PASS: server blocks ../methodology/MASTER_CONSOLIDATED.md
+PASS: server blocks /prompt-vn/standards/
+PASS: missing original PDF guard exact
+PASS: 17 original restored files SHA256

@@ -1,0 +1,233 @@
+{
+  "matches": [
+    {
+      "archive": "Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip",
+      "archive_sha256": "82fde8295f2c4116cbdc065a67592dc938fcb858fcda791a65b47809d5467712",
+      "member": "labs/atlas-automation-reliability-v48.zip",
+      "target": "preview/labs/atlas-automation-reliability-v48.zip",
+      "sha256": "ef70951701abdda1869dfa414a79f87baef543a62969071b80538e83eaa44525",
+      "bytes": 4804
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip",
+      "archive_sha256": "82fde8295f2c4116cbdc065a67592dc938fcb858fcda791a65b47809d5467712",
+      "member": "labs/atlas-codex-first-win-v61.zip",
+      "target": "preview/labs/atlas-codex-first-win-v61.zip",
+      "sha256": "3387aa9242e9df54598ec282c56c4fb01d2c952d09cb51a9aa498da2ae6ac5e5",
+      "bytes": 7544
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip",
+      "archive_sha256": "82fde8295f2c4116cbdc065a67592dc938fcb858fcda791a65b47809d5467712",
+      "member": "labs/atlas-git-first-commit-v54.zip",
+      "target": "preview/labs/atlas-git-first-commit-v54.zip",
+      "sha256": "1fadecb537d97ffb24a074e81515850324147ba80459211a5bd03176710afa91",
+      "bytes": 3252
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip",
+      "archive_sha256": "82fde8295f2c4116cbdc065a67592dc938fcb858fcda791a65b47809d5467712",
+      "member": "labs/atlas-progress-audit-v45.zip",
+      "target": "preview/labs/atlas-progress-audit-v45.zip",
+      "sha256": "ea3b7a0293643481cb4911fdf1b232598e60b26afa2d9c539f2cd63433912b2d",
+      "bytes": 6123
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip",
+      "archive_sha256": "82fde8295f2c4116cbdc065a67592dc938fcb858fcda791a65b47809d5467712",
+      "member": "labs/atlas-quality-gates-v40.zip",
+      "target": "preview/labs/atlas-quality-gates-v40.zip",
+      "sha256": "d72bb99fbea687af648e575a8bf0baee6e8daf0db14a4a12eec8346fb4d8231e",
+      "bytes": 4164
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip",
+      "archive_sha256": "82fde8295f2c4116cbdc065a67592dc938fcb858fcda791a65b47809d5467712",
+      "member": "labs/atlas-responsive-audit-v55.zip",
+      "target": "preview/labs/atlas-responsive-audit-v55.zip",
+      "sha256": "317b43c2e9e31d70e0ef2bc3adbe15a2d1b71d78c8aa8efe26cfaab4057e0a1f",
+      "bytes": 5328
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip",
+      "archive_sha256": "82fde8295f2c4116cbdc065a67592dc938fcb858fcda791a65b47809d5467712",
+      "member": "starter-kits/atlas-clover-starter-v30.zip",
+      "target": "preview/starter-kits/atlas-clover-starter-v30.zip",
+      "sha256": "9792204301e19c7f7f6a16c6a919a6629f91dee1cd5a8fd7b85d28987081b982",
+      "bytes": 8428
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip",
+      "archive_sha256": "82fde8295f2c4116cbdc065a67592dc938fcb858fcda791a65b47809d5467712",
+      "member": "starter-kits/atlas-codex-quest-starter-v30.zip",
+      "target": "preview/starter-kits/atlas-codex-quest-starter-v30.zip",
+      "sha256": "b2063590fbb57a86a3915586e0c16ec3e2fefb296454db6dbacfea0060f2424f",
+      "bytes": 9570
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_TRACK_UNSAVED_RETRY_GUARD_20261030.zip",
+      "archive_sha256": "82fde8295f2c4116cbdc065a67592dc938fcb858fcda791a65b47809d5467712",
+      "member": "starter-kits/atlas-focus-board-starter-v30.zip",
+      "target": "preview/starter-kits/atlas-focus-board-starter-v30.zip",
+      "sha256": "564fd4122843cd20c61cf1b2565359ee638b71b0fcb5fcf9742a4c5783d0e1f6",
+      "bytes": 9131
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_PREFLIGHT_ARIA_LABEL_GUARD_20261031.zip",
+      "archive_sha256": "f392e69ef0f8f42d9d4b04b7e108ab689f2a3e01649d7dadbe5267e35da82aa6",
+      "member": "labs/atlas-automation-reliability-v48.zip",
+      "target": "preview/labs/atlas-automation-reliability-v48.zip",
+      "sha256": "ef70951701abdda1869dfa414a79f87baef543a62969071b80538e83eaa44525",
+      "bytes": 4804
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_PREFLIGHT_ARIA_LABEL_GUARD_20261031.zip",
+      "archive_sha256": "f392e69ef0f8f42d9d4b04b7e108ab689f2a3e01649d7dadbe5267e35da82aa6",
+      "member": "labs/atlas-codex-first-win-v61.zip",
+      "target": "preview/labs/atlas-codex-first-win-v61.zip",
+      "sha256": "3387aa9242e9df54598ec282c56c4fb01d2c952d09cb51a9aa498da2ae6ac5e5",
+      "bytes": 7544
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_PREFLIGHT_ARIA_LABEL_GUARD_20261031.zip",
+      "archive_sha256": "f392e69ef0f8f42d9d4b04b7e108ab689f2a3e01649d7dadbe5267e35da82aa6",
+      "member": "labs/atlas-git-first-commit-v54.zip",
+      "target": "preview/labs/atlas-git-first-commit-v54.zip",
+      "sha256": "1fadecb537d97ffb24a074e81515850324147ba80459211a5bd03176710afa91",
+      "bytes": 3252
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_PREFLIGHT_ARIA_LABEL_GUARD_20261031.zip",
+      "archive_sha256": "f392e69ef0f8f42d9d4b04b7e108ab689f2a3e01649d7dadbe5267e35da82aa6",
+      "member": "labs/atlas-progress-audit-v45.zip",
+      "target": "preview/labs/atlas-progress-audit-v45.zip",
+      "sha256": "ea3b7a0293643481cb4911fdf1b232598e60b26afa2d9c539f2cd63433912b2d",
+      "bytes": 6123
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_PREFLIGHT_ARIA_LABEL_GUARD_20261031.zip",
+      "archive_sha256": "f392e69ef0f8f42d9d4b04b7e108ab689f2a3e01649d7dadbe5267e35da82aa6",
+      "member": "labs/atlas-quality-gates-v40.zip",
+      "target": "preview/labs/atlas-quality-gates-v40.zip",
+      "sha256": "d72bb99fbea687af648e575a8bf0baee6e8daf0db14a4a12eec8346fb4d8231e",
+      "bytes": 4164
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_PREFLIGHT_ARIA_LABEL_GUARD_20261031.zip",
+      "archive_sha256": "f392e69ef0f8f42d9d4b04b7e108ab689f2a3e01649d7dadbe5267e35da82aa6",
+      "member": "labs/atlas-responsive-audit-v55.zip",
+      "target": "preview/labs/atlas-responsive-audit-v55.zip",
+      "sha256": "317b43c2e9e31d70e0ef2bc3adbe15a2d1b71d78c8aa8efe26cfaab4057e0a1f",
+      "bytes": 5328
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_PREFLIGHT_ARIA_LABEL_GUARD_20261031.zip",
+      "archive_sha256": "f392e69ef0f8f42d9d4b04b7e108ab689f2a3e01649d7dadbe5267e35da82aa6",
+      "member": "starter-kits/atlas-clover-starter-v30.zip",
+      "target": "preview/starter-kits/atlas-clover-starter-v30.zip",
+      "sha256": "9792204301e19c7f7f6a16c6a919a6629f91dee1cd5a8fd7b85d28987081b982",
+      "bytes": 8428
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_PREFLIGHT_ARIA_LABEL_GUARD_20261031.zip",
+      "archive_sha256": "f392e69ef0f8f42d9d4b04b7e108ab689f2a3e01649d7dadbe5267e35da82aa6",
+      "member": "starter-kits/atlas-codex-quest-starter-v30.zip",
+      "target": "preview/starter-kits/atlas-codex-quest-starter-v30.zip",
+      "sha256": "b2063590fbb57a86a3915586e0c16ec3e2fefb296454db6dbacfea0060f2424f",
+      "bytes": 9570
+    },
+    {
+      "archive": "Atlas_Academy_TAS_P0A_PREFLIGHT_ARIA_LABEL_GUARD_20261031.zip",
+      "archive_sha256": "f392e69ef0f8f42d9d4b04b7e108ab689f2a3e01649d7dadbe5267e35da82aa6",
+      "member": "starter-kits/atlas-focus-board-starter-v30.zip",
+      "target": "preview/starter-kits/atlas-focus-board-starter-v30.zip",
+      "sha256": "564fd4122843cd20c61cf1b2565359ee638b71b0fcb5fcf9742a4c5783d0e1f6",
+      "bytes": 9131
+    },
+    {
+      "archive": "GPT_Codex_Atlas_Academy_v24_release.zip",
+      "archive_sha256": "33a739813e21cabde60d1349be198ed86ff887a6dc9d0567bf904425ad4b4e71",
+      "member": "print/GPT_Codex_Atlas_A3_Chapters_v23.pdf",
+      "target": "preview/print/GPT_Codex_Atlas_A3_Chapters_v23.pdf",
+      "sha256": "4730503eae9250fddf2434f0c148f0026a2d8de5f585c46df035fcc1d69a8beb",
+      "bytes": 121694
+    },
+    {
+      "archive": "GPT_Codex_Atlas_Academy_v49_release.zip",
+      "archive_sha256": "1d46ef22b050958b81a00c39e76055835c99f4fd5cb68541f9204e67c037b387",
+      "member": "print/GPT_Codex_Atlas_A1_Editorial_v27.pdf",
+      "target": "preview/print/GPT_Codex_Atlas_A1_Editorial_v27.pdf",
+      "sha256": "403a44fdc627fbe246dccb2945446c25dec5cf0f05bbdc621ed837ee5ba538a8",
+      "bytes": 90011
+    },
+    {
+      "archive": "GPT_Codex_Atlas_Academy_v49_release.zip",
+      "archive_sha256": "1d46ef22b050958b81a00c39e76055835c99f4fd5cb68541f9204e67c037b387",
+      "member": "print/GPT_Codex_Atlas_A1_First_Win_v49.pdf",
+      "target": "preview/print/GPT_Codex_Atlas_A1_First_Win_v49.pdf",
+      "sha256": "4981908e257f5baf058016228188a567c9bb90c2f0ddda3088db3bc25a5519df",
+      "bytes": 55163
+    },
+    {
+      "archive": "GPT_Codex_Atlas_Academy_v49_release.zip",
+      "archive_sha256": "1d46ef22b050958b81a00c39e76055835c99f4fd5cb68541f9204e67c037b387",
+      "member": "print/GPT_Codex_Atlas_A1_Overview_v37.pdf",
+      "target": "preview/print/GPT_Codex_Atlas_A1_Overview_v37.pdf",
+      "sha256": "f4b364e6605847caddca8684c20b1d97a4e11323efb988812ea1e16a23b6141f",
+      "bytes": 94193
+    },
+    {
+      "archive": "GPT_Codex_Atlas_Academy_v49_release.zip",
+      "archive_sha256": "1d46ef22b050958b81a00c39e76055835c99f4fd5cb68541f9204e67c037b387",
+      "member": "print/GPT_Codex_Atlas_A1_Print_3mm_v37.pdf",
+      "target": "preview/print/GPT_Codex_Atlas_A1_Print_3mm_v37.pdf",
+      "sha256": "00cc35765effe7dcf55ff04e637705b90c31ffea0673cc92656ba81c910b6520",
+      "bytes": 88503
+    },
+    {
+      "archive": "GPT_Codex_Atlas_Academy_v49_release.zip",
+      "archive_sha256": "1d46ef22b050958b81a00c39e76055835c99f4fd5cb68541f9204e67c037b387",
+      "member": "print/GPT_Codex_Atlas_A3_Chapters_v23.pdf",
+      "target": "preview/print/GPT_Codex_Atlas_A3_Chapters_v23.pdf",
+      "sha256": "4730503eae9250fddf2434f0c148f0026a2d8de5f585c46df035fcc1d69a8beb",
+      "bytes": 121694
+    },
+    {
+      "archive": "GPT_Codex_Atlas_Academy_v49_release.zip",
+      "archive_sha256": "1d46ef22b050958b81a00c39e76055835c99f4fd5cb68541f9204e67c037b387",
+      "member": "print/GPT_Codex_Atlas_A4_Mission_00_v29.pdf",
+      "target": "preview/print/GPT_Codex_Atlas_A4_Mission_00_v29.pdf",
+      "sha256": "95b7d3267058b3ccb707ae1edc0e834843a55baa06149d186437b976a609e800",
+      "bytes": 57194
+    },
+    {
+      "archive": "GPT_Codex_Atlas_Academy_v49_release.zip",
+      "archive_sha256": "1d46ef22b050958b81a00c39e76055835c99f4fd5cb68541f9204e67c037b387",
+      "member": "print/GPT_Codex_Atlas_A4_QA_Passport_v30.pdf",
+      "target": "preview/print/GPT_Codex_Atlas_A4_QA_Passport_v30.pdf",
+      "sha256": "2fb3b31b87398be77b93436ee884624cad250fe5eb06642abb53be53a97454c6",
+      "bytes": 38277
+    },
+    {
+      "archive": "GPT_Codex_Atlas_Academy_v49_release.zip",
+      "archive_sha256": "1d46ef22b050958b81a00c39e76055835c99f4fd5cb68541f9204e67c037b387",
+      "member": "print/GPT_Codex_Atlas_A4_Starter_Guide_v27.pdf",
+      "target": "preview/print/GPT_Codex_Atlas_A4_Starter_Guide_v27.pdf",
+      "sha256": "c74966ec1d35170e6c86b7032ff1a0306d14a37fc556b8a4c13a71b94a53a46f",
+      "bytes": 44706
+    }
+  ],
+  "missing": [
+    "GPT_Codex_Atlas_A1_Compact_10x10_Print_3mm_v109.pdf",
+    "GPT_Codex_Atlas_A1_Compact_10x10_v109.pdf",
+    "GPT_Codex_Atlas_A1_Field_Guide_Print_3mm_v109.pdf",
+    "GPT_Codex_Atlas_A1_Field_Guide_v109.pdf",
+    "GPT_Codex_Atlas_A1_Monochrome_v109.pdf",
+    "GPT_Codex_Atlas_A1_Readable_Print_3mm_v109.pdf",
+    "GPT_Codex_Atlas_A1_Readable_v109.pdf",
+    "GPT_Codex_Atlas_A4_Checklist_100_v109.pdf",
+    "GPT_Codex_Atlas_A4_Codex_Handoff_v109.pdf",
+    "GPT_Codex_Atlas_A4_Workbook_100_v109.pdf",
+    "GPT_Codex_Atlas_Capstone_10_Gates_v109.pdf"
+  ]
+}

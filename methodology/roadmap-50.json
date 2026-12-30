@@ -1,0 +1,314 @@
+{
+  "source": "Рабочая консолидация по контексту проекта. Названия и порядок требуют сверки с первичным реестром.",
+  "original_registry": "UNVERIFIED",
+  "policy": "ZERO LOSS",
+  "scope": "Снимок для сопоставления. Не заменяет исходный реестр и не запускает задачи.",
+  "directions": [
+    {
+      "position": 1,
+      "label": "Prompt VN Golden Core",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 2,
+      "label": "MAESTRO Master Control",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 3,
+      "label": "AES",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 4,
+      "label": "SKYNET",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 5,
+      "label": "ACI",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 6,
+      "label": "ARE",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 7,
+      "label": "EVE",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 8,
+      "label": "OIG",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 9,
+      "label": "OSI",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 10,
+      "label": "RCC",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 11,
+      "label": "VN Foundry",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 12,
+      "label": "MATS",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 13,
+      "label": "SynapseGrid",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 14,
+      "label": "SELECTRON",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 15,
+      "label": "NextCycle",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 16,
+      "label": "Federation Broker",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 17,
+      "label": "Восстановление незавершённых задач",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 18,
+      "label": "Контроль конкурентного исполнения",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 19,
+      "label": "Защита от повторного выполнения",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 20,
+      "label": "Автоматическое завершение циклов",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 21,
+      "label": "Universal MCP Gateway",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 22,
+      "label": "MCP Connection Center",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 23,
+      "label": "OpenRouter",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 24,
+      "label": "OmniRoute",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 25,
+      "label": "Ollama",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 26,
+      "label": "Agent Harness",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 27,
+      "label": "Cross-Model Context Recovery",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 28,
+      "label": "Quota Intelligence",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 29,
+      "label": "Natur Nexus Community Edition",
+      "priority_hint": "P2",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 30,
+      "label": "Sleepy Token",
+      "priority_hint": "P2",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 31,
+      "label": "Global Tool Radar",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 32,
+      "label": "Graphify",
+      "priority_hint": "P2",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 33,
+      "label": "AgentSkills",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 34,
+      "label": "Ponytail",
+      "priority_hint": "P2",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 35,
+      "label": "IDNS Rust",
+      "priority_hint": "P2",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 36,
+      "label": "База идей «Инструкция не прилагалась»",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 37,
+      "label": "Доказательная база знаний",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 38,
+      "label": "Portable Skills",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 39,
+      "label": "Оптимизация контекста и ресурсов",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 40,
+      "label": "Единый реестр идей",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 41,
+      "label": "Workflow Studio",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 42,
+      "label": "Interactive Architecture Atlas",
+      "priority_hint": "P1",
+      "disposition": "PRESERVE",
+      "limit": "Только стабилизация. Разработка игры исключена."
+    },
+    {
+      "position": 43,
+      "label": "Adaptive Semantic Zoom",
+      "priority_hint": "P2",
+      "disposition": "PRESERVE",
+      "limit": "Только стабилизация. Разработка игры исключена."
+    },
+    {
+      "position": 44,
+      "label": "Graphics Engine",
+      "priority_hint": "P2",
+      "disposition": "PRESERVE",
+      "limit": "Только стабилизация. Разработка игры исключена."
+    },
+    {
+      "position": 45,
+      "label": "Atlas Tower",
+      "priority_hint": "P2",
+      "disposition": "PRESERVE",
+      "limit": "Только стабилизация. Разработка игры исключена."
+    },
+    {
+      "position": 46,
+      "label": "Интерактивный Владимир",
+      "priority_hint": "P2",
+      "disposition": "PRESERVE",
+      "limit": "Только стабилизация. Разработка игры исключена."
+    },
+    {
+      "position": 47,
+      "label": "Atlas Academy",
+      "priority_hint": "P2",
+      "disposition": "PRESERVE",
+      "limit": "Только стабилизация. Разработка игры исключена."
+    },
+    {
+      "position": 48,
+      "label": "Центр доказательств и приёмки",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 49,
+      "label": "Production Release & Recovery",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    },
+    {
+      "position": 50,
+      "label": "V-Hunter и прикладная валидация",
+      "priority_hint": "P0",
+      "disposition": "PRESERVE"
+    }
+  ]
+}
